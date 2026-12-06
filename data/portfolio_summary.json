@@ -1,8 +1,8 @@
 {
-  "last_sync": "2026-11-29",
-  "current_bankroll": 11228.28,
-  "net_profit": 1228.28,
-  "total_trades": 336,
+  "last_sync": "2026-12-06",
+  "current_bankroll": 11265.41,
+  "net_profit": 1265.41,
+  "total_trades": 342,
   "history": [
     {
       "Datum": "2026-07-20",
@@ -35,50 +35,50 @@
     {
       "Datum": "2026-07-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": -413.71,
-      "Nuvarande Kassa (kr)": 9586.29,
+      "Total Vinst/Förlust (kr)": -506.1,
+      "Nuvarande Kassa (kr)": 9493.9,
       "Antal Spelade Matcher": 5
     },
     {
       "Datum": "2026-07-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": -212.49,
-      "Nuvarande Kassa (kr)": 9787.51,
+      "Total Vinst/Förlust (kr)": -618.41,
+      "Nuvarande Kassa (kr)": 9381.59,
       "Antal Spelade Matcher": 6
     },
     {
       "Datum": "2026-07-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": -372.99,
-      "Nuvarande Kassa (kr)": 9627.01,
+      "Total Vinst/Förlust (kr)": -417.19,
+      "Nuvarande Kassa (kr)": 9582.81,
       "Antal Spelade Matcher": 7
     },
     {
       "Datum": "2026-07-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": -306.02,
-      "Nuvarande Kassa (kr)": 9693.98,
+      "Total Vinst/Förlust (kr)": -577.69,
+      "Nuvarande Kassa (kr)": 9422.31,
       "Antal Spelade Matcher": 8
     },
     {
       "Datum": "2026-07-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": -450.99,
-      "Nuvarande Kassa (kr)": 9549.01,
+      "Total Vinst/Förlust (kr)": -722.66,
+      "Nuvarande Kassa (kr)": 9277.34,
       "Antal Spelade Matcher": 9
     },
     {
       "Datum": "2026-07-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": -342.19,
-      "Nuvarande Kassa (kr)": 9657.81,
+      "Total Vinst/Förlust (kr)": -613.86,
+      "Nuvarande Kassa (kr)": 9386.14,
       "Antal Spelade Matcher": 10
     },
     {
       "Datum": "2026-07-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 162.1,
-      "Nuvarande Kassa (kr)": 10162.1,
+      "Total Vinst/Förlust (kr)": -109.57,
+      "Nuvarande Kassa (kr)": 9890.43,
       "Antal Spelade Matcher": 11
     },
     {
@@ -98,8 +98,8 @@
     {
       "Datum": "2026-07-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": -140.42,
-      "Nuvarande Kassa (kr)": 9859.58,
+      "Total Vinst/Förlust (kr)": 348.64,
+      "Nuvarande Kassa (kr)": 10348.64,
       "Antal Spelade Matcher": 14
     },
     {
@@ -168,85 +168,85 @@
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 448.69,
-      "Nuvarande Kassa (kr)": 10448.69,
+      "Total Vinst/Förlust (kr)": 390.73,
+      "Nuvarande Kassa (kr)": 10390.73,
       "Antal Spelade Matcher": 24
     },
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 442.61,
-      "Nuvarande Kassa (kr)": 10442.61,
+      "Total Vinst/Förlust (kr)": 397.49,
+      "Nuvarande Kassa (kr)": 10397.49,
       "Antal Spelade Matcher": 25
     },
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 479.09,
-      "Nuvarande Kassa (kr)": 10479.09,
+      "Total Vinst/Förlust (kr)": 449.37,
+      "Nuvarande Kassa (kr)": 10449.37,
       "Antal Spelade Matcher": 26
     },
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 428.54,
-      "Nuvarande Kassa (kr)": 10428.54,
+      "Total Vinst/Förlust (kr)": 485.85,
+      "Nuvarande Kassa (kr)": 10485.85,
       "Antal Spelade Matcher": 27
     },
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 475.59,
-      "Nuvarande Kassa (kr)": 10475.59,
+      "Total Vinst/Förlust (kr)": 435.3,
+      "Nuvarande Kassa (kr)": 10435.3,
       "Antal Spelade Matcher": 28
     },
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 509.37,
-      "Nuvarande Kassa (kr)": 10509.37,
+      "Total Vinst/Förlust (kr)": 482.35,
+      "Nuvarande Kassa (kr)": 10482.35,
       "Antal Spelade Matcher": 29
     },
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 464.12,
-      "Nuvarande Kassa (kr)": 10464.12,
+      "Total Vinst/Förlust (kr)": 516.13,
+      "Nuvarande Kassa (kr)": 10516.13,
       "Antal Spelade Matcher": 30
     },
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 402.43,
-      "Nuvarande Kassa (kr)": 10402.43,
+      "Total Vinst/Förlust (kr)": 470.88,
+      "Nuvarande Kassa (kr)": 10470.88,
       "Antal Spelade Matcher": 31
     },
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 354.71,
-      "Nuvarande Kassa (kr)": 10354.71,
+      "Total Vinst/Förlust (kr)": 409.19,
+      "Nuvarande Kassa (kr)": 10409.19,
       "Antal Spelade Matcher": 32
     },
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 392.25,
-      "Nuvarande Kassa (kr)": 10392.25,
+      "Total Vinst/Förlust (kr)": 361.47,
+      "Nuvarande Kassa (kr)": 10361.47,
       "Antal Spelade Matcher": 33
     },
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 415.5,
-      "Nuvarande Kassa (kr)": 10415.5,
+      "Total Vinst/Förlust (kr)": 399.01,
+      "Nuvarande Kassa (kr)": 10399.01,
       "Antal Spelade Matcher": 34
     },
     {
       "Datum": "2026-07-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 369.9,
-      "Nuvarande Kassa (kr)": 10369.9,
+      "Total Vinst/Förlust (kr)": 422.26,
+      "Nuvarande Kassa (kr)": 10422.26,
       "Antal Spelade Matcher": 35
     },
     {
@@ -273,8 +273,8 @@
     {
       "Datum": "2026-07-25",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 422.87,
-      "Nuvarande Kassa (kr)": 10422.87,
+      "Total Vinst/Förlust (kr)": 381.69,
+      "Nuvarande Kassa (kr)": 10381.69,
       "Antal Spelade Matcher": 39
     },
     {
@@ -287,43 +287,43 @@
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 455.3,
-      "Nuvarande Kassa (kr)": 10455.3,
+      "Total Vinst/Förlust (kr)": 384.26,
+      "Nuvarande Kassa (kr)": 10384.26,
       "Antal Spelade Matcher": 41
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 535.34,
-      "Nuvarande Kassa (kr)": 10535.34,
+      "Total Vinst/Förlust (kr)": 522.51,
+      "Nuvarande Kassa (kr)": 10522.51,
       "Antal Spelade Matcher": 42
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 466.5,
-      "Nuvarande Kassa (kr)": 10466.5,
+      "Total Vinst/Förlust (kr)": 433.42,
+      "Nuvarande Kassa (kr)": 10433.42,
       "Antal Spelade Matcher": 43
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 710.18,
-      "Nuvarande Kassa (kr)": 10710.18,
+      "Total Vinst/Förlust (kr)": 677.1,
+      "Nuvarande Kassa (kr)": 10677.1,
       "Antal Spelade Matcher": 44
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 621.09,
-      "Nuvarande Kassa (kr)": 10621.09,
+      "Total Vinst/Förlust (kr)": 757.14,
+      "Nuvarande Kassa (kr)": 10757.14,
       "Antal Spelade Matcher": 45
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 759.34,
-      "Nuvarande Kassa (kr)": 10759.34,
+      "Total Vinst/Förlust (kr)": 730.45,
+      "Nuvarande Kassa (kr)": 10730.45,
       "Antal Spelade Matcher": 46
     },
     {
@@ -343,85 +343,85 @@
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 554.33,
-      "Nuvarande Kassa (kr)": 10554.33,
+      "Total Vinst/Förlust (kr)": 844.83,
+      "Nuvarande Kassa (kr)": 10844.83,
       "Antal Spelade Matcher": 49
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 503.07,
-      "Nuvarande Kassa (kr)": 10503.07,
+      "Total Vinst/Förlust (kr)": 836.9,
+      "Nuvarande Kassa (kr)": 10836.9,
       "Antal Spelade Matcher": 50
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 785.64,
-      "Nuvarande Kassa (kr)": 10785.64,
+      "Total Vinst/Förlust (kr)": 979.8,
+      "Nuvarande Kassa (kr)": 10979.8,
       "Antal Spelade Matcher": 51
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1108.86,
-      "Nuvarande Kassa (kr)": 11108.86,
+      "Total Vinst/Förlust (kr)": 949.73,
+      "Nuvarande Kassa (kr)": 10949.73,
       "Antal Spelade Matcher": 52
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1011.79,
-      "Nuvarande Kassa (kr)": 11011.79,
+      "Total Vinst/Förlust (kr)": 1020.8,
+      "Nuvarande Kassa (kr)": 11020.8,
       "Antal Spelade Matcher": 53
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 933.34,
-      "Nuvarande Kassa (kr)": 10933.34,
+      "Total Vinst/Förlust (kr)": 1110.39,
+      "Nuvarande Kassa (kr)": 11110.39,
       "Antal Spelade Matcher": 54
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 834.26,
-      "Nuvarande Kassa (kr)": 10834.26,
+      "Total Vinst/Förlust (kr)": 1039.22,
+      "Nuvarande Kassa (kr)": 11039.22,
       "Antal Spelade Matcher": 55
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 763.09,
-      "Nuvarande Kassa (kr)": 10763.09,
+      "Total Vinst/Förlust (kr)": 1095.05,
+      "Nuvarande Kassa (kr)": 11095.05,
       "Antal Spelade Matcher": 56
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 852.68,
-      "Nuvarande Kassa (kr)": 10852.68,
+      "Total Vinst/Förlust (kr)": 1016.6,
+      "Nuvarande Kassa (kr)": 11016.6,
       "Antal Spelade Matcher": 57
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 822.61,
-      "Nuvarande Kassa (kr)": 10822.61,
+      "Total Vinst/Förlust (kr)": 919.53,
+      "Nuvarande Kassa (kr)": 10919.53,
       "Antal Spelade Matcher": 58
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 965.51,
-      "Nuvarande Kassa (kr)": 10965.51,
+      "Total Vinst/Förlust (kr)": 1242.75,
+      "Nuvarande Kassa (kr)": 11242.75,
       "Antal Spelade Matcher": 59
     },
     {
       "Datum": "2026-07-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1021.34,
-      "Nuvarande Kassa (kr)": 11021.34,
+      "Total Vinst/Förlust (kr)": 1143.67,
+      "Nuvarande Kassa (kr)": 11143.67,
       "Antal Spelade Matcher": 60
     },
     {
@@ -455,64 +455,64 @@
     {
       "Datum": "2026-08-02",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1012.94,
-      "Nuvarande Kassa (kr)": 11012.94,
+      "Total Vinst/Förlust (kr)": 1229.64,
+      "Nuvarande Kassa (kr)": 11229.64,
       "Antal Spelade Matcher": 65
     },
     {
       "Datum": "2026-08-02",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1133.08,
-      "Nuvarande Kassa (kr)": 11133.08,
+      "Total Vinst/Förlust (kr)": 1164.73,
+      "Nuvarande Kassa (kr)": 11164.73,
       "Antal Spelade Matcher": 66
     },
     {
       "Datum": "2026-08-02",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1080.16,
-      "Nuvarande Kassa (kr)": 11080.16,
+      "Total Vinst/Förlust (kr)": 1110.5,
+      "Nuvarande Kassa (kr)": 11110.5,
       "Antal Spelade Matcher": 67
     },
     {
       "Datum": "2026-08-02",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1020.8,
-      "Nuvarande Kassa (kr)": 11020.8,
+      "Total Vinst/Förlust (kr)": 1249.05,
+      "Nuvarande Kassa (kr)": 11249.05,
       "Antal Spelade Matcher": 68
     },
     {
       "Datum": "2026-08-02",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1097.14,
-      "Nuvarande Kassa (kr)": 11097.14,
+      "Total Vinst/Förlust (kr)": 1193.02,
+      "Nuvarande Kassa (kr)": 11193.02,
       "Antal Spelade Matcher": 69
     },
     {
       "Datum": "2026-08-02",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1032.23,
-      "Nuvarande Kassa (kr)": 11032.23,
+      "Total Vinst/Förlust (kr)": 1269.36,
+      "Nuvarande Kassa (kr)": 11269.36,
       "Antal Spelade Matcher": 70
     },
     {
       "Datum": "2026-08-02",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 976.2,
-      "Nuvarande Kassa (kr)": 10976.2,
+      "Total Vinst/Förlust (kr)": 1216.44,
+      "Nuvarande Kassa (kr)": 11216.44,
       "Antal Spelade Matcher": 71
     },
     {
       "Datum": "2026-08-02",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1114.75,
-      "Nuvarande Kassa (kr)": 11114.75,
+      "Total Vinst/Förlust (kr)": 1336.58,
+      "Nuvarande Kassa (kr)": 11336.58,
       "Antal Spelade Matcher": 72
     },
     {
       "Datum": "2026-08-02",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1060.52,
-      "Nuvarande Kassa (kr)": 11060.52,
+      "Total Vinst/Förlust (kr)": 1274.47,
+      "Nuvarande Kassa (kr)": 11274.47,
       "Antal Spelade Matcher": 73
     },
     {
@@ -546,36 +546,36 @@
     {
       "Datum": "2026-08-19",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1206.58,
-      "Nuvarande Kassa (kr)": 11206.58,
+      "Total Vinst/Förlust (kr)": 1085.72,
+      "Nuvarande Kassa (kr)": 11085.72,
       "Antal Spelade Matcher": 78
     },
     {
       "Datum": "2026-08-19",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1154.03,
-      "Nuvarande Kassa (kr)": 11154.03,
+      "Total Vinst/Förlust (kr)": 1033.17,
+      "Nuvarande Kassa (kr)": 11033.17,
       "Antal Spelade Matcher": 79
     },
     {
       "Datum": "2026-08-19",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1113.87,
-      "Nuvarande Kassa (kr)": 11113.87,
+      "Total Vinst/Förlust (kr)": 1146.15,
+      "Nuvarande Kassa (kr)": 11146.15,
       "Antal Spelade Matcher": 80
     },
     {
       "Datum": "2026-08-19",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1061.32,
-      "Nuvarande Kassa (kr)": 11061.32,
+      "Total Vinst/Förlust (kr)": 1105.99,
+      "Nuvarande Kassa (kr)": 11105.99,
       "Antal Spelade Matcher": 81
     },
     {
       "Datum": "2026-08-19",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1008.77,
-      "Nuvarande Kassa (kr)": 11008.77,
+      "Total Vinst/Förlust (kr)": 1053.44,
+      "Nuvarande Kassa (kr)": 11053.44,
       "Antal Spelade Matcher": 82
     },
     {
@@ -588,36 +588,36 @@
     {
       "Datum": "2026-08-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1033.93,
-      "Nuvarande Kassa (kr)": 11033.93,
+      "Total Vinst/Förlust (kr)": 1217.34,
+      "Nuvarande Kassa (kr)": 11217.34,
       "Antal Spelade Matcher": 84
     },
     {
       "Datum": "2026-08-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1014.29,
-      "Nuvarande Kassa (kr)": 11014.29,
+      "Total Vinst/Förlust (kr)": 1129.52,
+      "Nuvarande Kassa (kr)": 11129.52,
       "Antal Spelade Matcher": 85
     },
     {
       "Datum": "2026-08-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1003.71,
-      "Nuvarande Kassa (kr)": 11003.71,
+      "Total Vinst/Förlust (kr)": 1266.15,
+      "Nuvarande Kassa (kr)": 11266.15,
       "Antal Spelade Matcher": 86
     },
     {
       "Datum": "2026-08-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 951.16,
-      "Nuvarande Kassa (kr)": 10951.16,
+      "Total Vinst/Förlust (kr)": 1213.6,
+      "Nuvarande Kassa (kr)": 11213.6,
       "Antal Spelade Matcher": 87
     },
     {
       "Datum": "2026-08-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1087.79,
-      "Nuvarande Kassa (kr)": 11087.79,
+      "Total Vinst/Förlust (kr)": 1203.02,
+      "Nuvarande Kassa (kr)": 11203.02,
       "Antal Spelade Matcher": 88
     },
     {
@@ -672,50 +672,50 @@
     {
       "Datum": "2026-08-23",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1094.45,
-      "Nuvarande Kassa (kr)": 11094.45,
+      "Total Vinst/Förlust (kr)": 1058.22,
+      "Nuvarande Kassa (kr)": 11058.22,
       "Antal Spelade Matcher": 96
     },
     {
       "Datum": "2026-08-23",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1085.35,
-      "Nuvarande Kassa (kr)": 11085.35,
+      "Total Vinst/Förlust (kr)": 1005.67,
+      "Nuvarande Kassa (kr)": 11005.67,
       "Antal Spelade Matcher": 97
     },
     {
       "Datum": "2026-08-23",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1079.33,
-      "Nuvarande Kassa (kr)": 11079.33,
+      "Total Vinst/Förlust (kr)": 996.57,
+      "Nuvarande Kassa (kr)": 10996.57,
       "Antal Spelade Matcher": 98
     },
     {
       "Datum": "2026-08-23",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1046.59,
-      "Nuvarande Kassa (kr)": 11046.59,
+      "Total Vinst/Förlust (kr)": 1080.62,
+      "Nuvarande Kassa (kr)": 11080.62,
       "Antal Spelade Matcher": 99
     },
     {
       "Datum": "2026-08-23",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1130.64,
-      "Nuvarande Kassa (kr)": 11130.64,
+      "Total Vinst/Förlust (kr)": 1042.93,
+      "Nuvarande Kassa (kr)": 11042.93,
       "Antal Spelade Matcher": 100
     },
     {
       "Datum": "2026-08-23",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1092.95,
-      "Nuvarande Kassa (kr)": 11092.95,
+      "Total Vinst/Förlust (kr)": 1179.56,
+      "Nuvarande Kassa (kr)": 11179.56,
       "Antal Spelade Matcher": 101
     },
     {
       "Datum": "2026-08-23",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1229.58,
-      "Nuvarande Kassa (kr)": 11229.58,
+      "Total Vinst/Förlust (kr)": 1146.82,
+      "Nuvarande Kassa (kr)": 11146.82,
       "Antal Spelade Matcher": 102
     },
     {
@@ -742,15 +742,15 @@
     {
       "Datum": "2026-08-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1180.41,
-      "Nuvarande Kassa (kr)": 11180.41,
+      "Total Vinst/Förlust (kr)": 1193.15,
+      "Nuvarande Kassa (kr)": 11193.15,
       "Antal Spelade Matcher": 106
     },
     {
       "Datum": "2026-08-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1178.54,
-      "Nuvarande Kassa (kr)": 11178.54,
+      "Total Vinst/Förlust (kr)": 1186.22,
+      "Nuvarande Kassa (kr)": 11186.22,
       "Antal Spelade Matcher": 107
     },
     {
@@ -763,22 +763,22 @@
     {
       "Datum": "2026-08-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1176.73,
-      "Nuvarande Kassa (kr)": 11176.73,
+      "Total Vinst/Förlust (kr)": 1183.5,
+      "Nuvarande Kassa (kr)": 11183.5,
       "Antal Spelade Matcher": 109
     },
     {
       "Datum": "2026-08-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1172.36,
-      "Nuvarande Kassa (kr)": 11172.36,
+      "Total Vinst/Förlust (kr)": 1175.88,
+      "Nuvarande Kassa (kr)": 11175.88,
       "Antal Spelade Matcher": 110
     },
     {
       "Datum": "2026-08-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1185.69,
-      "Nuvarande Kassa (kr)": 11185.69,
+      "Total Vinst/Förlust (kr)": 1171.51,
+      "Nuvarande Kassa (kr)": 11171.51,
       "Antal Spelade Matcher": 111
     },
     {
@@ -791,15 +791,15 @@
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1184.27,
-      "Nuvarande Kassa (kr)": 11184.27,
+      "Total Vinst/Förlust (kr)": 1182.18,
+      "Nuvarande Kassa (kr)": 11182.18,
       "Antal Spelade Matcher": 113
     },
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1181.61,
-      "Nuvarande Kassa (kr)": 11181.61,
+      "Total Vinst/Förlust (kr)": 1181.17,
+      "Nuvarande Kassa (kr)": 11181.17,
       "Antal Spelade Matcher": 114
     },
     {
@@ -812,71 +812,71 @@
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1176.26,
-      "Nuvarande Kassa (kr)": 11176.26,
+      "Total Vinst/Förlust (kr)": 1207.11,
+      "Nuvarande Kassa (kr)": 11207.11,
       "Antal Spelade Matcher": 116
     },
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1169.54,
-      "Nuvarande Kassa (kr)": 11169.54,
+      "Total Vinst/Förlust (kr)": 1200.39,
+      "Nuvarande Kassa (kr)": 11200.39,
       "Antal Spelade Matcher": 117
     },
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1167.56,
-      "Nuvarande Kassa (kr)": 11167.56,
+      "Total Vinst/Förlust (kr)": 1198.41,
+      "Nuvarande Kassa (kr)": 11198.41,
       "Antal Spelade Matcher": 118
     },
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1161.59,
-      "Nuvarande Kassa (kr)": 11161.59,
+      "Total Vinst/Förlust (kr)": 1192.44,
+      "Nuvarande Kassa (kr)": 11192.44,
       "Antal Spelade Matcher": 119
     },
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1161.26,
-      "Nuvarande Kassa (kr)": 11161.26,
+      "Total Vinst/Förlust (kr)": 1192.11,
+      "Nuvarande Kassa (kr)": 11192.11,
       "Antal Spelade Matcher": 120
     },
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1160.3,
-      "Nuvarande Kassa (kr)": 11160.3,
+      "Total Vinst/Förlust (kr)": 1191.15,
+      "Nuvarande Kassa (kr)": 11191.15,
       "Antal Spelade Matcher": 121
     },
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1186.81,
-      "Nuvarande Kassa (kr)": 11186.81,
+      "Total Vinst/Förlust (kr)": 1190.35,
+      "Nuvarande Kassa (kr)": 11190.35,
       "Antal Spelade Matcher": 122
     },
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1186.01,
-      "Nuvarande Kassa (kr)": 11186.01,
+      "Total Vinst/Förlust (kr)": 1209.69,
+      "Nuvarande Kassa (kr)": 11209.69,
       "Antal Spelade Matcher": 123
     },
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1205.35,
-      "Nuvarande Kassa (kr)": 11205.35,
+      "Total Vinst/Förlust (kr)": 1208.94,
+      "Nuvarande Kassa (kr)": 11208.94,
       "Antal Spelade Matcher": 124
     },
     {
       "Datum": "2026-08-30",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1204.6,
-      "Nuvarande Kassa (kr)": 11204.6,
+      "Total Vinst/Förlust (kr)": 1214.74,
+      "Nuvarande Kassa (kr)": 11214.74,
       "Antal Spelade Matcher": 125
     },
     {
@@ -896,71 +896,71 @@
     {
       "Datum": "2026-09-05",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1193.68,
-      "Nuvarande Kassa (kr)": 11193.68,
+      "Total Vinst/Förlust (kr)": 1198.21,
+      "Nuvarande Kassa (kr)": 11198.21,
       "Antal Spelade Matcher": 128
     },
     {
       "Datum": "2026-09-05",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1189.3,
-      "Nuvarande Kassa (kr)": 11189.3,
+      "Total Vinst/Förlust (kr)": 1197.76,
+      "Nuvarande Kassa (kr)": 11197.76,
       "Antal Spelade Matcher": 129
     },
     {
       "Datum": "2026-09-05",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1188.85,
-      "Nuvarande Kassa (kr)": 11188.85,
+      "Total Vinst/Förlust (kr)": 1193.38,
+      "Nuvarande Kassa (kr)": 11193.38,
       "Antal Spelade Matcher": 130
     },
     {
       "Datum": "2026-09-05",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1181.06,
-      "Nuvarande Kassa (kr)": 11181.06,
+      "Total Vinst/Förlust (kr)": 1193.81,
+      "Nuvarande Kassa (kr)": 11193.81,
       "Antal Spelade Matcher": 131
     },
     {
       "Datum": "2026-09-05",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1173.55,
-      "Nuvarande Kassa (kr)": 11173.55,
+      "Total Vinst/Förlust (kr)": 1192.04,
+      "Nuvarande Kassa (kr)": 11192.04,
       "Antal Spelade Matcher": 132
     },
     {
       "Datum": "2026-09-05",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1171.56,
-      "Nuvarande Kassa (kr)": 11171.56,
+      "Total Vinst/Förlust (kr)": 1184.53,
+      "Nuvarande Kassa (kr)": 11184.53,
       "Antal Spelade Matcher": 133
     },
     {
       "Datum": "2026-09-05",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1167.25,
-      "Nuvarande Kassa (kr)": 11167.25,
+      "Total Vinst/Förlust (kr)": 1180.22,
+      "Nuvarande Kassa (kr)": 11180.22,
       "Antal Spelade Matcher": 134
     },
     {
       "Datum": "2026-09-05",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1170.01,
-      "Nuvarande Kassa (kr)": 11170.01,
+      "Total Vinst/Förlust (kr)": 1178.16,
+      "Nuvarande Kassa (kr)": 11178.16,
       "Antal Spelade Matcher": 135
     },
     {
       "Datum": "2026-09-05",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1167.95,
-      "Nuvarande Kassa (kr)": 11167.95,
+      "Total Vinst/Förlust (kr)": 1176.17,
+      "Nuvarande Kassa (kr)": 11176.17,
       "Antal Spelade Matcher": 136
     },
     {
       "Datum": "2026-09-05",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1200.03,
-      "Nuvarande Kassa (kr)": 11200.03,
+      "Total Vinst/Förlust (kr)": 1208.25,
+      "Nuvarande Kassa (kr)": 11208.25,
       "Antal Spelade Matcher": 137
     },
     {
@@ -973,71 +973,71 @@
     {
       "Datum": "2026-09-06",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1197.97,
-      "Nuvarande Kassa (kr)": 11197.97,
+      "Total Vinst/Förlust (kr)": 1193.4,
+      "Nuvarande Kassa (kr)": 11193.4,
       "Antal Spelade Matcher": 139
     },
     {
       "Datum": "2026-09-06",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1201.93,
-      "Nuvarande Kassa (kr)": 11201.93,
+      "Total Vinst/Förlust (kr)": 1187.79,
+      "Nuvarande Kassa (kr)": 11187.79,
       "Antal Spelade Matcher": 140
     },
     {
       "Datum": "2026-09-06",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1202.84,
-      "Nuvarande Kassa (kr)": 11202.84,
+      "Total Vinst/Förlust (kr)": 1203.02,
+      "Nuvarande Kassa (kr)": 11203.02,
       "Antal Spelade Matcher": 141
     },
     {
       "Datum": "2026-09-06",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1209.26,
-      "Nuvarande Kassa (kr)": 11209.26,
+      "Total Vinst/Förlust (kr)": 1200.12,
+      "Nuvarande Kassa (kr)": 11200.12,
       "Antal Spelade Matcher": 142
     },
     {
       "Datum": "2026-09-06",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1206.59,
-      "Nuvarande Kassa (kr)": 11206.59,
+      "Total Vinst/Förlust (kr)": 1206.54,
+      "Nuvarande Kassa (kr)": 11206.54,
       "Antal Spelade Matcher": 143
     },
     {
       "Datum": "2026-09-06",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1199.53,
-      "Nuvarande Kassa (kr)": 11199.53,
+      "Total Vinst/Förlust (kr)": 1207.45,
+      "Nuvarande Kassa (kr)": 11207.45,
       "Antal Spelade Matcher": 144
     },
     {
       "Datum": "2026-09-06",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1197.19,
-      "Nuvarande Kassa (kr)": 11197.19,
+      "Total Vinst/Förlust (kr)": 1211.41,
+      "Nuvarande Kassa (kr)": 11211.41,
       "Antal Spelade Matcher": 145
     },
     {
       "Datum": "2026-09-06",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1191.58,
-      "Nuvarande Kassa (kr)": 11191.58,
+      "Total Vinst/Förlust (kr)": 1204.73,
+      "Nuvarande Kassa (kr)": 11204.73,
       "Antal Spelade Matcher": 146
     },
     {
       "Datum": "2026-09-06",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1206.81,
-      "Nuvarande Kassa (kr)": 11206.81,
+      "Total Vinst/Förlust (kr)": 1202.24,
+      "Nuvarande Kassa (kr)": 11202.24,
       "Antal Spelade Matcher": 147
     },
     {
       "Datum": "2026-09-06",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1200.13,
-      "Nuvarande Kassa (kr)": 11200.13,
+      "Total Vinst/Förlust (kr)": 1199.9,
+      "Nuvarande Kassa (kr)": 11199.9,
       "Antal Spelade Matcher": 148
     },
     {
@@ -1057,29 +1057,29 @@
     {
       "Datum": "2026-09-12",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1214.53,
-      "Nuvarande Kassa (kr)": 11214.53,
+      "Total Vinst/Förlust (kr)": 1183.33,
+      "Nuvarande Kassa (kr)": 11183.33,
       "Antal Spelade Matcher": 151
     },
     {
       "Datum": "2026-09-12",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1209.45,
-      "Nuvarande Kassa (kr)": 11209.45,
+      "Total Vinst/Förlust (kr)": 1178.25,
+      "Nuvarande Kassa (kr)": 11178.25,
       "Antal Spelade Matcher": 152
     },
     {
       "Datum": "2026-09-12",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1249.07,
-      "Nuvarande Kassa (kr)": 11249.07,
+      "Total Vinst/Förlust (kr)": 1204.0,
+      "Nuvarande Kassa (kr)": 11204.0,
       "Antal Spelade Matcher": 153
     },
     {
       "Datum": "2026-09-12",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1238.89,
-      "Nuvarande Kassa (kr)": 11238.89,
+      "Total Vinst/Förlust (kr)": 1193.82,
+      "Nuvarande Kassa (kr)": 11193.82,
       "Antal Spelade Matcher": 154
     },
     {
@@ -1092,106 +1092,106 @@
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1229.33,
-      "Nuvarande Kassa (kr)": 11229.33,
+      "Total Vinst/Förlust (kr)": 1228.39,
+      "Nuvarande Kassa (kr)": 11228.39,
       "Antal Spelade Matcher": 156
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1238.32,
-      "Nuvarande Kassa (kr)": 11238.32,
+      "Total Vinst/Förlust (kr)": 1222.92,
+      "Nuvarande Kassa (kr)": 11222.92,
       "Antal Spelade Matcher": 157
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1232.85,
-      "Nuvarande Kassa (kr)": 11232.85,
+      "Total Vinst/Förlust (kr)": 1215.1,
+      "Nuvarande Kassa (kr)": 11215.1,
       "Antal Spelade Matcher": 158
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1223.45,
-      "Nuvarande Kassa (kr)": 11223.45,
+      "Total Vinst/Förlust (kr)": 1205.7,
+      "Nuvarande Kassa (kr)": 11205.7,
       "Antal Spelade Matcher": 159
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1237.01,
-      "Nuvarande Kassa (kr)": 11237.01,
+      "Total Vinst/Förlust (kr)": 1219.26,
+      "Nuvarande Kassa (kr)": 11219.26,
       "Antal Spelade Matcher": 160
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1235.31,
-      "Nuvarande Kassa (kr)": 11235.31,
+      "Total Vinst/Förlust (kr)": 1217.56,
+      "Nuvarande Kassa (kr)": 11217.56,
       "Antal Spelade Matcher": 161
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1231.95,
-      "Nuvarande Kassa (kr)": 11231.95,
+      "Total Vinst/Förlust (kr)": 1214.2,
+      "Nuvarande Kassa (kr)": 11214.2,
       "Antal Spelade Matcher": 162
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1224.13,
-      "Nuvarande Kassa (kr)": 11224.13,
+      "Total Vinst/Förlust (kr)": 1210.09,
+      "Nuvarande Kassa (kr)": 11210.09,
       "Antal Spelade Matcher": 163
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1212.25,
-      "Nuvarande Kassa (kr)": 11212.25,
+      "Total Vinst/Förlust (kr)": 1195.71,
+      "Nuvarande Kassa (kr)": 11195.71,
       "Antal Spelade Matcher": 164
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1197.87,
-      "Nuvarande Kassa (kr)": 11197.87,
+      "Total Vinst/Förlust (kr)": 1183.83,
+      "Nuvarande Kassa (kr)": 11183.83,
       "Antal Spelade Matcher": 165
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1192.82,
-      "Nuvarande Kassa (kr)": 11192.82,
+      "Total Vinst/Förlust (kr)": 1168.88,
+      "Nuvarande Kassa (kr)": 11168.88,
       "Antal Spelade Matcher": 166
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1217.75,
-      "Nuvarande Kassa (kr)": 11217.75,
+      "Total Vinst/Förlust (kr)": 1164.08,
+      "Nuvarande Kassa (kr)": 11164.08,
       "Antal Spelade Matcher": 167
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1212.75,
-      "Nuvarande Kassa (kr)": 11212.75,
+      "Total Vinst/Förlust (kr)": 1168.92,
+      "Nuvarande Kassa (kr)": 11168.92,
       "Antal Spelade Matcher": 168
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1217.59,
-      "Nuvarande Kassa (kr)": 11217.59,
+      "Total Vinst/Förlust (kr)": 1193.85,
+      "Nuvarande Kassa (kr)": 11193.85,
       "Antal Spelade Matcher": 169
     },
     {
       "Datum": "2026-09-13",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1212.79,
-      "Nuvarande Kassa (kr)": 11212.79,
+      "Total Vinst/Förlust (kr)": 1188.85,
+      "Nuvarande Kassa (kr)": 11188.85,
       "Antal Spelade Matcher": 170
     },
     {
@@ -1204,8 +1204,8 @@
     {
       "Datum": "2026-09-14",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1178.89,
-      "Nuvarande Kassa (kr)": 11178.89,
+      "Total Vinst/Förlust (kr)": 1195.46,
+      "Nuvarande Kassa (kr)": 11195.46,
       "Antal Spelade Matcher": 172
     },
     {
@@ -1260,22 +1260,22 @@
     {
       "Datum": "2026-09-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1256.32,
-      "Nuvarande Kassa (kr)": 11256.32,
+      "Total Vinst/Förlust (kr)": 1268.3,
+      "Nuvarande Kassa (kr)": 11268.3,
       "Antal Spelade Matcher": 180
     },
     {
       "Datum": "2026-09-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1249.74,
-      "Nuvarande Kassa (kr)": 11249.74,
+      "Total Vinst/Förlust (kr)": 1263.73,
+      "Nuvarande Kassa (kr)": 11263.73,
       "Antal Spelade Matcher": 181
     },
     {
       "Datum": "2026-09-20",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1245.63,
-      "Nuvarande Kassa (kr)": 11245.63,
+      "Total Vinst/Förlust (kr)": 1257.15,
+      "Nuvarande Kassa (kr)": 11257.15,
       "Antal Spelade Matcher": 182
     },
     {
@@ -1330,43 +1330,43 @@
     {
       "Datum": "2026-09-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1297.96,
-      "Nuvarande Kassa (kr)": 11297.96,
+      "Total Vinst/Förlust (kr)": 1251.44,
+      "Nuvarande Kassa (kr)": 11251.44,
       "Antal Spelade Matcher": 190
     },
     {
       "Datum": "2026-09-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1283.94,
-      "Nuvarande Kassa (kr)": 11283.94,
+      "Total Vinst/Förlust (kr)": 1250.07,
+      "Nuvarande Kassa (kr)": 11250.07,
       "Antal Spelade Matcher": 191
     },
     {
       "Datum": "2026-09-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1278.52,
-      "Nuvarande Kassa (kr)": 11278.52,
+      "Total Vinst/Förlust (kr)": 1362.23,
+      "Nuvarande Kassa (kr)": 11362.23,
       "Antal Spelade Matcher": 192
     },
     {
       "Datum": "2026-09-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1285.78,
-      "Nuvarande Kassa (kr)": 11285.78,
+      "Total Vinst/Förlust (kr)": 1348.21,
+      "Nuvarande Kassa (kr)": 11348.21,
       "Antal Spelade Matcher": 193
     },
     {
       "Datum": "2026-09-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1397.94,
-      "Nuvarande Kassa (kr)": 11397.94,
+      "Total Vinst/Förlust (kr)": 1342.79,
+      "Nuvarande Kassa (kr)": 11342.79,
       "Antal Spelade Matcher": 194
     },
     {
       "Datum": "2026-09-26",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1396.57,
-      "Nuvarande Kassa (kr)": 11396.57,
+      "Total Vinst/Förlust (kr)": 1385.13,
+      "Nuvarande Kassa (kr)": 11385.13,
       "Antal Spelade Matcher": 195
     },
     {
@@ -1379,57 +1379,57 @@
     {
       "Datum": "2026-09-27",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1389.38,
-      "Nuvarande Kassa (kr)": 11389.38,
+      "Total Vinst/Förlust (kr)": 1348.11,
+      "Nuvarande Kassa (kr)": 11348.11,
       "Antal Spelade Matcher": 197
     },
     {
       "Datum": "2026-09-27",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1385.26,
-      "Nuvarande Kassa (kr)": 11385.26,
+      "Total Vinst/Förlust (kr)": 1318.08,
+      "Nuvarande Kassa (kr)": 11318.08,
       "Antal Spelade Matcher": 198
     },
     {
       "Datum": "2026-09-27",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1437.49,
-      "Nuvarande Kassa (kr)": 11437.49,
+      "Total Vinst/Förlust (kr)": 1304.94,
+      "Nuvarande Kassa (kr)": 11304.94,
       "Antal Spelade Matcher": 199
     },
     {
       "Datum": "2026-09-27",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1424.35,
-      "Nuvarande Kassa (kr)": 11424.35,
+      "Total Vinst/Förlust (kr)": 1310.54,
+      "Nuvarande Kassa (kr)": 11310.54,
       "Antal Spelade Matcher": 200
     },
     {
       "Datum": "2026-09-27",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1394.32,
-      "Nuvarande Kassa (kr)": 11394.32,
+      "Total Vinst/Förlust (kr)": 1280.51,
+      "Nuvarande Kassa (kr)": 11280.51,
       "Antal Spelade Matcher": 201
     },
     {
       "Datum": "2026-09-27",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1399.92,
-      "Nuvarande Kassa (kr)": 11399.92,
+      "Total Vinst/Förlust (kr)": 1275.27,
+      "Nuvarande Kassa (kr)": 11275.27,
       "Antal Spelade Matcher": 202
     },
     {
       "Datum": "2026-09-27",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1369.89,
-      "Nuvarande Kassa (kr)": 11369.89,
+      "Total Vinst/Förlust (kr)": 1327.5,
+      "Nuvarande Kassa (kr)": 11327.5,
       "Antal Spelade Matcher": 203
     },
     {
       "Datum": "2026-09-27",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1325.61,
-      "Nuvarande Kassa (kr)": 11325.61,
+      "Total Vinst/Förlust (kr)": 1323.38,
+      "Nuvarande Kassa (kr)": 11323.38,
       "Antal Spelade Matcher": 204
     },
     {
@@ -1442,22 +1442,22 @@
     {
       "Datum": "2026-10-10",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1364.72,
-      "Nuvarande Kassa (kr)": 11364.72,
+      "Total Vinst/Förlust (kr)": 1318.81,
+      "Nuvarande Kassa (kr)": 11318.81,
       "Antal Spelade Matcher": 206
     },
     {
       "Datum": "2026-10-10",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1358.48,
-      "Nuvarande Kassa (kr)": 11358.48,
+      "Total Vinst/Förlust (kr)": 1312.57,
+      "Nuvarande Kassa (kr)": 11312.57,
       "Antal Spelade Matcher": 207
     },
     {
       "Datum": "2026-10-10",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1353.81,
-      "Nuvarande Kassa (kr)": 11353.81,
+      "Total Vinst/Förlust (kr)": 1307.9,
+      "Nuvarande Kassa (kr)": 11307.9,
       "Antal Spelade Matcher": 208
     },
     {
@@ -1477,22 +1477,22 @@
     {
       "Datum": "2026-10-10",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1351.75,
-      "Nuvarande Kassa (kr)": 11351.75,
+      "Total Vinst/Förlust (kr)": 1331.48,
+      "Nuvarande Kassa (kr)": 11331.48,
       "Antal Spelade Matcher": 211
     },
     {
       "Datum": "2026-10-10",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1345.39,
-      "Nuvarande Kassa (kr)": 11345.39,
+      "Total Vinst/Förlust (kr)": 1344.65,
+      "Nuvarande Kassa (kr)": 11344.65,
       "Antal Spelade Matcher": 212
     },
     {
       "Datum": "2026-10-10",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1338.29,
-      "Nuvarande Kassa (kr)": 11338.29,
+      "Total Vinst/Förlust (kr)": 1344.25,
+      "Nuvarande Kassa (kr)": 11344.25,
       "Antal Spelade Matcher": 213
     },
     {
@@ -1519,15 +1519,15 @@
     {
       "Datum": "2026-10-11",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1396.81,
-      "Nuvarande Kassa (kr)": 11396.81,
+      "Total Vinst/Förlust (kr)": 1369.89,
+      "Nuvarande Kassa (kr)": 11369.89,
       "Antal Spelade Matcher": 217
     },
     {
       "Datum": "2026-10-11",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1386.32,
-      "Nuvarande Kassa (kr)": 11386.32,
+      "Total Vinst/Förlust (kr)": 1395.39,
+      "Nuvarande Kassa (kr)": 11395.39,
       "Antal Spelade Matcher": 218
     },
     {
@@ -1540,36 +1540,36 @@
     {
       "Datum": "2026-10-11",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1400.0,
-      "Nuvarande Kassa (kr)": 11400.0,
+      "Total Vinst/Förlust (kr)": 1386.09,
+      "Nuvarande Kassa (kr)": 11386.09,
       "Antal Spelade Matcher": 220
     },
     {
       "Datum": "2026-10-11",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1398.28,
-      "Nuvarande Kassa (kr)": 11398.28,
+      "Total Vinst/Förlust (kr)": 1401.19,
+      "Nuvarande Kassa (kr)": 11401.19,
       "Antal Spelade Matcher": 221
     },
     {
       "Datum": "2026-10-11",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1385.28,
-      "Nuvarande Kassa (kr)": 11385.28,
+      "Total Vinst/Förlust (kr)": 1399.47,
+      "Nuvarande Kassa (kr)": 11399.47,
       "Antal Spelade Matcher": 222
     },
     {
       "Datum": "2026-10-11",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1378.9,
-      "Nuvarande Kassa (kr)": 11378.9,
+      "Total Vinst/Förlust (kr)": 1386.47,
+      "Nuvarande Kassa (kr)": 11386.47,
       "Antal Spelade Matcher": 223
     },
     {
       "Datum": "2026-10-11",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1375.27,
-      "Nuvarande Kassa (kr)": 11375.27,
+      "Total Vinst/Förlust (kr)": 1380.09,
+      "Nuvarande Kassa (kr)": 11380.09,
       "Antal Spelade Matcher": 224
     },
     {
@@ -1582,8 +1582,8 @@
     {
       "Datum": "2026-10-14",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1372.52,
-      "Nuvarande Kassa (kr)": 11372.52,
+      "Total Vinst/Förlust (kr)": 1379.07,
+      "Nuvarande Kassa (kr)": 11379.07,
       "Antal Spelade Matcher": 226
     },
     {
@@ -1631,78 +1631,78 @@
     {
       "Datum": "2026-10-15",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1399.88,
-      "Nuvarande Kassa (kr)": 11399.88,
+      "Total Vinst/Förlust (kr)": 1399.28,
+      "Nuvarande Kassa (kr)": 11399.28,
       "Antal Spelade Matcher": 233
     },
     {
       "Datum": "2026-10-15",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1396.21,
-      "Nuvarande Kassa (kr)": 11396.21,
+      "Total Vinst/Förlust (kr)": 1424.16,
+      "Nuvarande Kassa (kr)": 11424.16,
       "Antal Spelade Matcher": 234
     },
     {
       "Datum": "2026-10-15",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1393.68,
-      "Nuvarande Kassa (kr)": 11393.68,
+      "Total Vinst/Förlust (kr)": 1414.7,
+      "Nuvarande Kassa (kr)": 11414.7,
       "Antal Spelade Matcher": 235
     },
     {
       "Datum": "2026-10-15",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1474.14,
-      "Nuvarande Kassa (kr)": 11474.14,
+      "Total Vinst/Förlust (kr)": 1399.53,
+      "Nuvarande Kassa (kr)": 11399.53,
       "Antal Spelade Matcher": 236
     },
     {
       "Datum": "2026-10-15",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1477.51,
-      "Nuvarande Kassa (kr)": 11477.51,
+      "Total Vinst/Förlust (kr)": 1389.26,
+      "Nuvarande Kassa (kr)": 11389.26,
       "Antal Spelade Matcher": 237
     },
     {
       "Datum": "2026-10-15",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1502.39,
-      "Nuvarande Kassa (kr)": 11502.39,
+      "Total Vinst/Förlust (kr)": 1375.24,
+      "Nuvarande Kassa (kr)": 11375.24,
       "Antal Spelade Matcher": 238
     },
     {
       "Datum": "2026-10-15",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1496.55,
-      "Nuvarande Kassa (kr)": 11496.55,
+      "Total Vinst/Förlust (kr)": 1369.4,
+      "Nuvarande Kassa (kr)": 11369.4,
       "Antal Spelade Matcher": 239
     },
     {
       "Datum": "2026-10-15",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1482.53,
-      "Nuvarande Kassa (kr)": 11482.53,
+      "Total Vinst/Förlust (kr)": 1352.36,
+      "Nuvarande Kassa (kr)": 11352.36,
       "Antal Spelade Matcher": 240
     },
     {
       "Datum": "2026-10-15",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1472.26,
-      "Nuvarande Kassa (kr)": 11472.26,
+      "Total Vinst/Förlust (kr)": 1355.73,
+      "Nuvarande Kassa (kr)": 11355.73,
       "Antal Spelade Matcher": 241
     },
     {
       "Datum": "2026-10-15",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1457.09,
-      "Nuvarande Kassa (kr)": 11457.09,
+      "Total Vinst/Förlust (kr)": 1352.66,
+      "Nuvarande Kassa (kr)": 11352.66,
       "Antal Spelade Matcher": 242
     },
     {
       "Datum": "2026-10-15",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1447.63,
-      "Nuvarande Kassa (kr)": 11447.63,
+      "Total Vinst/Förlust (kr)": 1433.12,
+      "Nuvarande Kassa (kr)": 11433.12,
       "Antal Spelade Matcher": 243
     },
     {
@@ -1715,36 +1715,36 @@
     {
       "Datum": "2026-10-17",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1426.47,
-      "Nuvarande Kassa (kr)": 11426.47,
+      "Total Vinst/Förlust (kr)": 1429.02,
+      "Nuvarande Kassa (kr)": 11429.02,
       "Antal Spelade Matcher": 245
     },
     {
       "Datum": "2026-10-17",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1425.02,
-      "Nuvarande Kassa (kr)": 11425.02,
+      "Total Vinst/Förlust (kr)": 1431.04,
+      "Nuvarande Kassa (kr)": 11431.04,
       "Antal Spelade Matcher": 246
     },
     {
       "Datum": "2026-10-17",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1423.45,
-      "Nuvarande Kassa (kr)": 11423.45,
+      "Total Vinst/Förlust (kr)": 1430.77,
+      "Nuvarande Kassa (kr)": 11430.77,
       "Antal Spelade Matcher": 247
     },
     {
       "Datum": "2026-10-17",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1425.47,
-      "Nuvarande Kassa (kr)": 11425.47,
+      "Total Vinst/Förlust (kr)": 1429.32,
+      "Nuvarande Kassa (kr)": 11429.32,
       "Antal Spelade Matcher": 248
     },
     {
       "Datum": "2026-10-17",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1420.81,
-      "Nuvarande Kassa (kr)": 11420.81,
+      "Total Vinst/Förlust (kr)": 1425.2,
+      "Nuvarande Kassa (kr)": 11425.2,
       "Antal Spelade Matcher": 249
     },
     {
@@ -1757,36 +1757,36 @@
     {
       "Datum": "2026-10-17",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1419.66,
-      "Nuvarande Kassa (kr)": 11419.66,
+      "Total Vinst/Förlust (kr)": 1418.81,
+      "Nuvarande Kassa (kr)": 11418.81,
       "Antal Spelade Matcher": 251
     },
     {
       "Datum": "2026-10-17",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1417.93,
-      "Nuvarande Kassa (kr)": 11417.93,
+      "Total Vinst/Förlust (kr)": 1412.23,
+      "Nuvarande Kassa (kr)": 11412.23,
       "Antal Spelade Matcher": 252
     },
     {
       "Datum": "2026-10-17",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1407.89,
-      "Nuvarande Kassa (kr)": 11407.89,
+      "Total Vinst/Förlust (kr)": 1410.59,
+      "Nuvarande Kassa (kr)": 11410.59,
       "Antal Spelade Matcher": 253
     },
     {
       "Datum": "2026-10-17",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1401.31,
-      "Nuvarande Kassa (kr)": 11401.31,
+      "Total Vinst/Förlust (kr)": 1403.14,
+      "Nuvarande Kassa (kr)": 11403.14,
       "Antal Spelade Matcher": 254
     },
     {
       "Datum": "2026-10-17",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1399.67,
-      "Nuvarande Kassa (kr)": 11399.67,
+      "Total Vinst/Förlust (kr)": 1402.26,
+      "Nuvarande Kassa (kr)": 11402.26,
       "Antal Spelade Matcher": 255
     },
     {
@@ -1799,29 +1799,29 @@
     {
       "Datum": "2026-10-18",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1389.03,
-      "Nuvarande Kassa (kr)": 11389.03,
+      "Total Vinst/Förlust (kr)": 1389.85,
+      "Nuvarande Kassa (kr)": 11389.85,
       "Antal Spelade Matcher": 257
     },
     {
       "Datum": "2026-10-18",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1384.25,
-      "Nuvarande Kassa (kr)": 11384.25,
+      "Total Vinst/Förlust (kr)": 1385.43,
+      "Nuvarande Kassa (kr)": 11385.43,
       "Antal Spelade Matcher": 258
     },
     {
       "Datum": "2026-10-18",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1381.88,
-      "Nuvarande Kassa (kr)": 11381.88,
+      "Total Vinst/Förlust (kr)": 1400.58,
+      "Nuvarande Kassa (kr)": 11400.58,
       "Antal Spelade Matcher": 259
     },
     {
       "Datum": "2026-10-18",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1377.46,
-      "Nuvarande Kassa (kr)": 11377.46,
+      "Total Vinst/Förlust (kr)": 1395.8,
+      "Nuvarande Kassa (kr)": 11395.8,
       "Antal Spelade Matcher": 260
     },
     {
@@ -1841,43 +1841,43 @@
     {
       "Datum": "2026-10-24",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1397.17,
-      "Nuvarande Kassa (kr)": 11397.17,
+      "Total Vinst/Förlust (kr)": 1389.27,
+      "Nuvarande Kassa (kr)": 11389.27,
       "Antal Spelade Matcher": 263
     },
     {
       "Datum": "2026-10-24",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1386.55,
-      "Nuvarande Kassa (kr)": 11386.55,
+      "Total Vinst/Förlust (kr)": 1387.96,
+      "Nuvarande Kassa (kr)": 11387.96,
       "Antal Spelade Matcher": 264
     },
     {
       "Datum": "2026-10-24",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1398.55,
-      "Nuvarande Kassa (kr)": 11398.55,
+      "Total Vinst/Förlust (kr)": 1381.54,
+      "Nuvarande Kassa (kr)": 11381.54,
       "Antal Spelade Matcher": 265
     },
     {
       "Datum": "2026-10-24",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1410.05,
-      "Nuvarande Kassa (kr)": 11410.05,
+      "Total Vinst/Förlust (kr)": 1393.04,
+      "Nuvarande Kassa (kr)": 11393.04,
       "Antal Spelade Matcher": 266
     },
     {
       "Datum": "2026-10-24",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1403.63,
-      "Nuvarande Kassa (kr)": 11403.63,
+      "Total Vinst/Förlust (kr)": 1382.42,
+      "Nuvarande Kassa (kr)": 11382.42,
       "Antal Spelade Matcher": 267
     },
     {
       "Datum": "2026-10-24",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1402.32,
-      "Nuvarande Kassa (kr)": 11402.32,
+      "Total Vinst/Förlust (kr)": 1388.37,
+      "Nuvarande Kassa (kr)": 11388.37,
       "Antal Spelade Matcher": 268
     },
     {
@@ -1995,22 +1995,22 @@
     {
       "Datum": "2026-10-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1381.31,
-      "Nuvarande Kassa (kr)": 11381.31,
+      "Total Vinst/Förlust (kr)": 1388.89,
+      "Nuvarande Kassa (kr)": 11388.89,
       "Antal Spelade Matcher": 285
     },
     {
       "Datum": "2026-10-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1377.99,
-      "Nuvarande Kassa (kr)": 11377.99,
+      "Total Vinst/Förlust (kr)": 1385.57,
+      "Nuvarande Kassa (kr)": 11385.57,
       "Antal Spelade Matcher": 286
     },
     {
       "Datum": "2026-10-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1429.88,
-      "Nuvarande Kassa (kr)": 11429.88,
+      "Total Vinst/Förlust (kr)": 1437.46,
+      "Nuvarande Kassa (kr)": 11437.46,
       "Antal Spelade Matcher": 287
     },
     {
@@ -2030,43 +2030,43 @@
     {
       "Datum": "2026-10-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1428.75,
-      "Nuvarande Kassa (kr)": 11428.75,
+      "Total Vinst/Förlust (kr)": 1435.76,
+      "Nuvarande Kassa (kr)": 11435.76,
       "Antal Spelade Matcher": 290
     },
     {
       "Datum": "2026-10-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1424.47,
-      "Nuvarande Kassa (kr)": 11424.47,
+      "Total Vinst/Förlust (kr)": 1433.74,
+      "Nuvarande Kassa (kr)": 11433.74,
       "Antal Spelade Matcher": 291
     },
     {
       "Datum": "2026-10-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1420.91,
-      "Nuvarande Kassa (kr)": 11420.91,
+      "Total Vinst/Förlust (kr)": 1418.57,
+      "Nuvarande Kassa (kr)": 11418.57,
       "Antal Spelade Matcher": 292
     },
     {
       "Datum": "2026-10-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1405.74,
-      "Nuvarande Kassa (kr)": 11405.74,
+      "Total Vinst/Förlust (kr)": 1416.16,
+      "Nuvarande Kassa (kr)": 11416.16,
       "Antal Spelade Matcher": 293
     },
     {
       "Datum": "2026-10-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1403.72,
-      "Nuvarande Kassa (kr)": 11403.72,
+      "Total Vinst/Förlust (kr)": 1411.88,
+      "Nuvarande Kassa (kr)": 11411.88,
       "Antal Spelade Matcher": 294
     },
     {
       "Datum": "2026-10-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1402.64,
-      "Nuvarande Kassa (kr)": 11402.64,
+      "Total Vinst/Förlust (kr)": 1403.79,
+      "Nuvarande Kassa (kr)": 11403.79,
       "Antal Spelade Matcher": 295
     },
     {
@@ -2079,50 +2079,50 @@
     {
       "Datum": "2026-10-31",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1397.48,
-      "Nuvarande Kassa (kr)": 11397.48,
+      "Total Vinst/Förlust (kr)": 1410.67,
+      "Nuvarande Kassa (kr)": 11410.67,
       "Antal Spelade Matcher": 297
     },
     {
       "Datum": "2026-10-31",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1389.88,
-      "Nuvarande Kassa (kr)": 11389.88,
+      "Total Vinst/Förlust (kr)": 1407.92,
+      "Nuvarande Kassa (kr)": 11407.92,
       "Antal Spelade Matcher": 298
     },
     {
       "Datum": "2026-10-31",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1445.74,
-      "Nuvarande Kassa (kr)": 11445.74,
+      "Total Vinst/Förlust (kr)": 1463.78,
+      "Nuvarande Kassa (kr)": 11463.78,
       "Antal Spelade Matcher": 299
     },
     {
       "Datum": "2026-10-31",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1439.51,
-      "Nuvarande Kassa (kr)": 11439.51,
+      "Total Vinst/Förlust (kr)": 1456.18,
+      "Nuvarande Kassa (kr)": 11456.18,
       "Antal Spelade Matcher": 300
     },
     {
       "Datum": "2026-10-31",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1438.67,
-      "Nuvarande Kassa (kr)": 11438.67,
+      "Total Vinst/Förlust (kr)": 1455.34,
+      "Nuvarande Kassa (kr)": 11455.34,
       "Antal Spelade Matcher": 301
     },
     {
       "Datum": "2026-10-31",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1435.32,
-      "Nuvarande Kassa (kr)": 11435.32,
+      "Total Vinst/Förlust (kr)": 1451.99,
+      "Nuvarande Kassa (kr)": 11451.99,
       "Antal Spelade Matcher": 302
     },
     {
       "Datum": "2026-10-31",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1449.29,
-      "Nuvarande Kassa (kr)": 11449.29,
+      "Total Vinst/Förlust (kr)": 1445.76,
+      "Nuvarande Kassa (kr)": 11445.76,
       "Antal Spelade Matcher": 303
     },
     {
@@ -2135,22 +2135,22 @@
     {
       "Datum": "2026-11-01",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1457.55,
-      "Nuvarande Kassa (kr)": 11457.55,
+      "Total Vinst/Förlust (kr)": 1448.66,
+      "Nuvarande Kassa (kr)": 11448.66,
       "Antal Spelade Matcher": 305
     },
     {
       "Datum": "2026-11-01",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1457.97,
-      "Nuvarande Kassa (kr)": 11457.97,
+      "Total Vinst/Förlust (kr)": 1446.48,
+      "Nuvarande Kassa (kr)": 11446.48,
       "Antal Spelade Matcher": 306
     },
     {
       "Datum": "2026-11-01",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1445.76,
-      "Nuvarande Kassa (kr)": 11445.76,
+      "Total Vinst/Förlust (kr)": 1446.9,
+      "Nuvarande Kassa (kr)": 11446.9,
       "Antal Spelade Matcher": 307
     },
     {
@@ -2191,43 +2191,43 @@
     {
       "Datum": "2026-11-07",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1415.99,
-      "Nuvarande Kassa (kr)": 11415.99,
+      "Total Vinst/Förlust (kr)": 1394.77,
+      "Nuvarande Kassa (kr)": 11394.77,
       "Antal Spelade Matcher": 313
     },
     {
       "Datum": "2026-11-07",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1400.78,
-      "Nuvarande Kassa (kr)": 11400.78,
+      "Total Vinst/Förlust (kr)": 1403.27,
+      "Nuvarande Kassa (kr)": 11403.27,
       "Antal Spelade Matcher": 314
     },
     {
       "Datum": "2026-11-07",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1386.36,
-      "Nuvarande Kassa (kr)": 11386.36,
+      "Total Vinst/Förlust (kr)": 1392.94,
+      "Nuvarande Kassa (kr)": 11392.94,
       "Antal Spelade Matcher": 315
     },
     {
       "Datum": "2026-11-07",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1371.15,
-      "Nuvarande Kassa (kr)": 11371.15,
+      "Total Vinst/Förlust (kr)": 1377.73,
+      "Nuvarande Kassa (kr)": 11377.73,
       "Antal Spelade Matcher": 316
     },
     {
       "Datum": "2026-11-07",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1355.94,
-      "Nuvarande Kassa (kr)": 11355.94,
+      "Total Vinst/Förlust (kr)": 1363.31,
+      "Nuvarande Kassa (kr)": 11363.31,
       "Antal Spelade Matcher": 317
     },
     {
       "Datum": "2026-11-07",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1343.22,
-      "Nuvarande Kassa (kr)": 11343.22,
+      "Total Vinst/Förlust (kr)": 1348.1,
+      "Nuvarande Kassa (kr)": 11348.1,
       "Antal Spelade Matcher": 318
     },
     {
@@ -2240,50 +2240,50 @@
     {
       "Datum": "2026-11-08",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1332.48,
-      "Nuvarande Kassa (kr)": 11332.48,
+      "Total Vinst/Förlust (kr)": 1317.68,
+      "Nuvarande Kassa (kr)": 11317.68,
       "Antal Spelade Matcher": 320
     },
     {
       "Datum": "2026-11-08",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1316.06,
-      "Nuvarande Kassa (kr)": 11316.06,
+      "Total Vinst/Förlust (kr)": 1322.12,
+      "Nuvarande Kassa (kr)": 11322.12,
       "Antal Spelade Matcher": 321
     },
     {
       "Datum": "2026-11-08",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1302.14,
-      "Nuvarande Kassa (kr)": 11302.14,
+      "Total Vinst/Förlust (kr)": 1316.66,
+      "Nuvarande Kassa (kr)": 11316.66,
       "Antal Spelade Matcher": 322
     },
     {
       "Datum": "2026-11-08",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1296.68,
-      "Nuvarande Kassa (kr)": 11296.68,
+      "Total Vinst/Förlust (kr)": 1328.44,
+      "Nuvarande Kassa (kr)": 11328.44,
       "Antal Spelade Matcher": 323
     },
     {
       "Datum": "2026-11-08",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1308.46,
-      "Nuvarande Kassa (kr)": 11308.46,
+      "Total Vinst/Förlust (kr)": 1325.36,
+      "Nuvarande Kassa (kr)": 11325.36,
       "Antal Spelade Matcher": 324
     },
     {
       "Datum": "2026-11-08",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1312.9,
-      "Nuvarande Kassa (kr)": 11312.9,
+      "Total Vinst/Förlust (kr)": 1311.44,
+      "Nuvarande Kassa (kr)": 11311.44,
       "Antal Spelade Matcher": 325
     },
     {
       "Datum": "2026-11-08",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1297.69,
-      "Nuvarande Kassa (kr)": 11297.69,
+      "Total Vinst/Förlust (kr)": 1295.02,
+      "Nuvarande Kassa (kr)": 11295.02,
       "Antal Spelade Matcher": 326
     },
     {
@@ -2303,8 +2303,8 @@
     {
       "Datum": "2026-11-22",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1285.99,
-      "Nuvarande Kassa (kr)": 11285.99,
+      "Total Vinst/Förlust (kr)": 1272.97,
+      "Nuvarande Kassa (kr)": 11272.97,
       "Antal Spelade Matcher": 329
     },
     {
@@ -2338,8 +2338,8 @@
     {
       "Datum": "2026-11-29",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 1240.72,
-      "Nuvarande Kassa (kr)": 11240.72,
+      "Total Vinst/Förlust (kr)": 1246.93,
+      "Nuvarande Kassa (kr)": 11246.93,
       "Antal Spelade Matcher": 334
     },
     {
@@ -2355,6 +2355,48 @@
       "Total Vinst/Förlust (kr)": 1228.28,
       "Nuvarande Kassa (kr)": 11228.28,
       "Antal Spelade Matcher": 336
+    },
+    {
+      "Datum": "2026-12-06",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": 1248.38,
+      "Nuvarande Kassa (kr)": 11248.38,
+      "Antal Spelade Matcher": 337
+    },
+    {
+      "Datum": "2026-12-06",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": 1246.84,
+      "Nuvarande Kassa (kr)": 11246.84,
+      "Antal Spelade Matcher": 338
+    },
+    {
+      "Datum": "2026-12-06",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": 1255.67,
+      "Nuvarande Kassa (kr)": 11255.67,
+      "Antal Spelade Matcher": 339
+    },
+    {
+      "Datum": "2026-12-06",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": 1248.83,
+      "Nuvarande Kassa (kr)": 11248.83,
+      "Antal Spelade Matcher": 340
+    },
+    {
+      "Datum": "2026-12-06",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": 1245.54,
+      "Nuvarande Kassa (kr)": 11245.54,
+      "Antal Spelade Matcher": 341
+    },
+    {
+      "Datum": "2026-12-06",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": 1265.41,
+      "Nuvarande Kassa (kr)": 11265.41,
+      "Antal Spelade Matcher": 342
     }
   ]
 }
