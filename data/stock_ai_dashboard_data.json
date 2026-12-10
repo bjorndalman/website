@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "summary": {
     "start_capital": 100000.0,
-    "current_bankroll": 103919.69,
-    "total_bankroll": 103919.69,
-    "cash_available": 103919.69,
+    "current_bankroll": 100000.0,
+    "total_bankroll": 100000.0,
+    "cash_available": 100000.0,
     "invested": 0.0,
-    "net_profit": 3919.69,
-    "profit_sek": 3919.69,
-    "profit_pct": 3.92,
-    "return_pct": 3.92,
+    "net_profit": 0.0,
+    "profit_sek": 0.0,
+    "profit_pct": 0.0,
+    "return_pct": 0.0,
     "max_drawdown_pct": -20.41,
-    "sharpe_ratio": 0.42
+    "sharpe_ratio": 0.26
   },
   "history": [
     {
@@ -101,8 +101,8 @@
     },
     {
       "date": "2026-01-09",
-      "bankroll": 104410.91,
-      "profit": 4410.91
+      "bankroll": 104410.9,
+      "profit": 4410.9
     },
     {
       "date": "2026-01-12",
@@ -1266,240 +1266,245 @@
     },
     {
       "date": "2026-12-09",
-      "bankroll": 103919.69,
-      "profit": 3919.69
+      "bankroll": 104095.02,
+      "profit": 4095.02
+    },
+    {
+      "date": "2026-12-10",
+      "bankroll": 100000.0,
+      "profit": 0.0
     }
   ],
   "latest_trades_and_forecasts": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "ABB.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 842.0,
-      "kalman_value": 847.85,
+      "price": 837.4,
+      "kalman_value": 849.96,
       "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.55%). Standard quantitative Kalman analysis applied."
+      "argument": "Low daily volatility (-0.73%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "ALFA.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 557.6,
-      "kalman_value": 558.59,
+      "price": 557.2,
+      "kalman_value": 557.83,
       "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.07%). Standard quantitative Kalman analysis applied."
+      "argument": "Low daily volatility (0.91%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "ASSA-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 409.4,
-      "kalman_value": 410.39,
+      "price": 409.6,
+      "kalman_value": 409.73,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (-0.22%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-10",
+      "stock": "AZN.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 1955.5,
+      "kalman_value": 1955.87,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (0.31%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-10",
+      "stock": "ATCO-A.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 191.5,
+      "kalman_value": 193.41,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (-0.18%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-10",
+      "stock": "BOL.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 474.3,
+      "kalman_value": 491.57,
+      "ai_investment": 0.0,
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+    },
+    {
+      "date": "2026-12-10",
+      "stock": "ELUX-B.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 27.82,
+      "kalman_value": 28.52,
+      "ai_investment": 0.0,
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+    },
+    {
+      "date": "2026-12-10",
+      "stock": "ERIC-B.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 108.15,
+      "kalman_value": 107.93,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (0.05%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-10",
+      "stock": "ESSITY-B.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 295.1,
+      "kalman_value": 294.33,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (-0.54%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-10",
+      "stock": "EVO.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 890.6,
+      "kalman_value": 884.84,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (-0.27%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-10",
+      "stock": "GETI-B.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 291.7,
+      "kalman_value": 287.73,
+      "ai_investment": 0.0,
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+    },
+    {
+      "date": "2026-12-10",
+      "stock": "HEXA-B.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 110.85,
+      "kalman_value": 111.01,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (0.09%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-10",
+      "stock": "HM-B.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 176.75,
+      "kalman_value": 179.35,
+      "ai_investment": 0.0,
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+    },
+    {
+      "date": "2026-12-10",
+      "stock": "INVE-B.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 419.35,
+      "kalman_value": 418.73,
       "ai_investment": 0.0,
       "argument": "Low daily volatility (-0.05%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-09",
-      "stock": "AZN.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 1950.0,
-      "kalman_value": 1957.39,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.28%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-09",
-      "stock": "ATCO-A.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 191.0,
-      "kalman_value": 192.69,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.26%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-09",
-      "stock": "BOL.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 471.8,
-      "kalman_value": 484.4,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.53%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-09",
-      "stock": "ELUX-B.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 28.01,
-      "kalman_value": 28.26,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.68%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-09",
-      "stock": "ERIC-B.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 107.75,
-      "kalman_value": 107.99,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.37%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-09",
-      "stock": "ESSITY-B.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 292.7,
-      "kalman_value": 293.93,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.81%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-09",
-      "stock": "EVO.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 895.8,
-      "kalman_value": 889.45,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.58%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-09",
-      "stock": "GETI-B.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 289.3,
-      "kalman_value": 288.8,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.82%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-09",
-      "stock": "HEXA-B.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 110.45,
-      "kalman_value": 111.06,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.36%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-09",
-      "stock": "HM-B.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 176.15,
-      "kalman_value": 177.98,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.34%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-09",
-      "stock": "INVE-B.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 417.55,
-      "kalman_value": 418.34,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.43%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "KINV-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 74.56,
-      "kalman_value": 73.62,
+      "price": 72.5,
+      "kalman_value": 72.7,
       "ai_investment": 0.0,
-      "argument": "Sharp positive movement indicates increased short-term volatility alongside strong momentum. (Q: 1.60x, R: 0.80x)"
+      "argument": "Low daily volatility (0.55%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "NDA-SE.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 183.1,
-      "kalman_value": 181.68,
+      "price": 181.0,
+      "kalman_value": 180.85,
       "ai_investment": 0.0,
-      "argument": "Moderate gain with steady market conditions and clear trend quality. (Q: 1.00x, R: 0.90x)"
+      "argument": "Low daily volatility (0.22%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "SAND.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 348.4,
-      "kalman_value": 346.44,
+      "price": 345.0,
+      "kalman_value": 344.52,
       "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.99%). Standard quantitative Kalman analysis applied."
+      "argument": "Low daily volatility (0.38%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "SCA-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 109.65,
-      "kalman_value": 110.71,
+      "price": 111.65,
+      "kalman_value": 111.46,
       "ai_investment": 0.0,
-      "argument": "Moderate pull-back reflects increased selling pressure under baseline measurement noise. (Q: 1.20x, R: 1.00x)"
+      "argument": "Low daily volatility (-0.8%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "SEB-A.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 213.9,
-      "kalman_value": 212.03,
+      "price": 211.2,
+      "kalman_value": 210.96,
       "ai_investment": 0.0,
-      "argument": "Stable upward movement indicating low volatility noise and reliable signal quality. (Q: 0.90x, R: 0.90x)"
+      "argument": "Low daily volatility (-0.14%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "SKF-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 264.5,
-      "kalman_value": 262.39,
+      "price": 261.6,
+      "kalman_value": 261.17,
       "ai_investment": 0.0,
-      "argument": "Normal market performance with balanced volatility and signal reliability. (Q: 1.00x, R: 1.00x)"
+      "argument": "Low daily volatility (0.85%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "SWED-A.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 414.4,
-      "kalman_value": 412.14,
+      "price": 411.0,
+      "kalman_value": 410.65,
       "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.83%). Standard quantitative Kalman analysis applied."
+      "argument": "Low daily volatility (-0.07%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "TELIA.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 51.18,
-      "kalman_value": 51.38,
+      "price": 51.54,
+      "kalman_value": 51.43,
       "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.7%). Standard quantitative Kalman analysis applied."
+      "argument": "Low daily volatility (-0.27%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "stock": "VOLV-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 348.7,
-      "kalman_value": 347.25,
+      "price": 343.2,
+      "kalman_value": 344.75,
       "ai_investment": 0.0,
-      "argument": "Solid daily gain supporting a clear high-quality upward trend. (Q: 1.10x, R: 0.80x)"
+      "argument": "Low daily volatility (-0.84%). Standard quantitative Kalman analysis applied."
     }
   ]
 }
