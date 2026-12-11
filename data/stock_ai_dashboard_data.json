@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "summary": {
     "start_capital": 100000.0,
     "current_bankroll": 100000.0,
@@ -71,8 +71,8 @@
     },
     {
       "date": "2025-12-30",
-      "bankroll": 101446.96,
-      "profit": 1446.96
+      "bankroll": 101446.95,
+      "profit": 1446.95
     },
     {
       "date": "2026-01-02",
@@ -441,13 +441,13 @@
     },
     {
       "date": "2026-04-20",
-      "bankroll": 105755.0,
-      "profit": 5755.0
+      "bankroll": 105754.99,
+      "profit": 5754.99
     },
     {
       "date": "2026-04-21",
-      "bankroll": 104406.57,
-      "profit": 4406.57
+      "bankroll": 104406.58,
+      "profit": 4406.58
     },
     {
       "date": "2026-04-22",
@@ -1266,13 +1266,18 @@
     },
     {
       "date": "2026-12-10",
+      "bankroll": 104565.11,
+      "profit": 4565.11
+    },
+    {
+      "date": "2026-12-11",
       "bankroll": 100000.0,
       "profit": 0.0
     }
   ],
   "latest_trades_and_forecasts": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "ABB.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1282,7 +1287,7 @@
       "argument": "Low daily volatility (0.55%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "ALFA.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1292,7 +1297,7 @@
       "argument": "Low daily volatility (0.07%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "ASSA-B.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1302,7 +1307,7 @@
       "argument": "Low daily volatility (-0.05%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "AZN.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1312,7 +1317,7 @@
       "argument": "Low daily volatility (-0.28%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "ATCO-A.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1322,7 +1327,7 @@
       "argument": "Low daily volatility (-0.26%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "BOL.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1332,7 +1337,7 @@
       "argument": "Low daily volatility (-0.53%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "ELUX-B.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1342,7 +1347,7 @@
       "argument": "Low daily volatility (0.68%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "ERIC-B.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1352,7 +1357,7 @@
       "argument": "Low daily volatility (-0.37%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "ESSITY-B.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1362,7 +1367,7 @@
       "argument": "Low daily volatility (-0.81%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "EVO.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1372,7 +1377,7 @@
       "argument": "Low daily volatility (0.58%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "GETI-B.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1382,7 +1387,7 @@
       "argument": "Low daily volatility (-0.82%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "HEXA-B.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1392,7 +1397,7 @@
       "argument": "Low daily volatility (-0.36%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "HM-B.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1402,7 +1407,7 @@
       "argument": "Low daily volatility (-0.34%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "INVE-B.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1412,27 +1417,27 @@
       "argument": "Low daily volatility (-0.43%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "KINV-B.ST",
       "action": "HOLD",
       "status": "HOLD",
       "price": 74.56,
       "kalman_value": 73.62,
       "ai_investment": 0.0,
-      "argument": "Sharp positive movement signals elevated process noise alongside strong directional momentum. (Q: 1.60x, R: 0.80x)"
+      "argument": "Sharp price advance indicates strong momentum with elevated daily volatility. (Q: 1.60x, R: 0.80x)"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "NDA-SE.ST",
       "action": "HOLD",
       "status": "HOLD",
       "price": 183.1,
       "kalman_value": 181.68,
       "ai_investment": 0.0,
-      "argument": "Moderate positive gains reflect normal trading conditions with reliable signal quality. (Q: 1.00x, R: 0.90x)"
+      "argument": "Steady moderate gains reflect stable trading conditions and reliable price signal. (Q: 1.00x, R: 0.90x)"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "SAND.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1442,37 +1447,37 @@
       "argument": "Low daily volatility (0.99%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "SCA-B.ST",
       "action": "HOLD",
       "status": "HOLD",
       "price": 109.65,
       "kalman_value": 110.77,
       "ai_investment": 0.0,
-      "argument": "Notable daily decline introduces downside risk and moderate measurement noise. (Q: 1.40x, R: 1.20x)"
+      "argument": "Daily pullback introduces minor short-term uncertainty and higher noise level. (Q: 1.40x, R: 1.20x)"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "SEB-A.ST",
       "action": "HOLD",
       "status": "HOLD",
       "price": 213.9,
       "kalman_value": 212.05,
       "ai_investment": 0.0,
-      "argument": "Steady upward movement under normal volatility with high signal quality. (Q: 1.00x, R: 0.90x)"
+      "argument": "Consistent positive performance under standard market conditions with low noise. (Q: 1.00x, R: 0.90x)"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "SKF-B.ST",
       "action": "HOLD",
       "status": "HOLD",
       "price": 264.5,
-      "kalman_value": 262.46,
+      "kalman_value": 262.48,
       "ai_investment": 0.0,
-      "argument": "Stable positive performance indicating low process noise and clear trend. (Q: 0.90x, R: 0.90x)"
+      "argument": "Modest price increase indicates stable market behavior and clear trend quality. (Q: 1.00x, R: 0.90x)"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "SWED-A.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1482,7 +1487,7 @@
       "argument": "Low daily volatility (0.83%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "TELIA.ST",
       "action": "HOLD",
       "status": "HOLD",
@@ -1492,14 +1497,14 @@
       "argument": "Low daily volatility (-0.7%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "stock": "VOLV-B.ST",
       "action": "HOLD",
       "status": "HOLD",
       "price": 348.7,
-      "kalman_value": 347.26,
+      "kalman_value": 347.25,
       "ai_investment": 0.0,
-      "argument": "Solid gain confirms a clear upward trend with slightly higher activity. (Q: 1.20x, R: 0.80x)"
+      "argument": "Solid upward trajectory confirms strong signal quality and steady momentum. (Q: 1.10x, R: 0.80x)"
     }
   ]
 }
