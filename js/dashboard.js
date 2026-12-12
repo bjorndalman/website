@@ -201,7 +201,7 @@ async function loadFootballAIDashboard() {
     const isEnglish = isEnglishPage();
 
     try {
-        const res = await fetch(`${pathPrefix}data/football_ai_dashboard_data.json?t=${Date.now()}`, { cache: 'no-store' });
+        const res = await fetch(`${pathPrefix}${dataFolder}football_ai_dashboard_data.json?t=${Date.now()}`, { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP Error ${res.status}: Kunde inte hämta football_ai_dashboard_data.json`);
         
         const data = await res.json();
