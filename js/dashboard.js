@@ -197,6 +197,7 @@ async function loadFootballAIDashboard() {
     if (!profitElem && !bankrollElem && !betsBody && !syncElem && !chartCanvas) return;
 
     const pathPrefix = getPathPrefix();
+    const dataFolder = getFootballDataFolder();
     const isEnglish = isEnglishPage();
 
     try {
