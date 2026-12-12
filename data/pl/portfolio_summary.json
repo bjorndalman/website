@@ -1,1 +1,15 @@
-{"last_sync":"","current_bankroll":10000.0,"net_profit":0.0,"total_trades":0,"history":[]}
+{
+  "last_sync": "2026-12-12",
+  "current_bankroll": 10000.0,
+  "net_profit": 0.0,
+  "total_trades": 0,
+  "history": [
+    {
+      "Datum": "2026-12-12",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": 0.0,
+      "Nuvarande Kassa (kr)": 10000.0,
+      "Antal Spelade Matcher": 0
+    }
+  ]
+}
