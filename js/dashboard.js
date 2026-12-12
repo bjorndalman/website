@@ -299,7 +299,7 @@ async function loadKalmanRankings() {
     const pathPrefix = getPathPrefix();
 
     try {
-        const response = await fetch(`${pathPrefix}data/top_bottom_teams.json?t=${Date.now()}`, { cache: 'no-store' });
+        const response = await fetch(`${pathPrefix}${getFootballDataFolder()}top_bottom_teams.json?t=${Date.now()}`, { cache: 'no-store' });
         if (!response.ok) return;
         
         const data = await response.json();
