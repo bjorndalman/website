@@ -261,7 +261,7 @@ async function loadFootballAIDashboard() {
             renderFootballChart(historyData);
         } else if (typeof loadAndRenderChart === 'function') {
             const canvasId = chartCanvas ? chartCanvas.id : 'bot-profit-chart';
-            loadAndRenderChart(canvasId, `${pathPrefix}data/football_ai_dashboard_data.json`);
+            loadAndRenderChart(canvasId, `${pathPrefix}${dataFolder}football_ai_dashboard_data.json`);
         }
 
     } catch (err) {
