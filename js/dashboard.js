@@ -15,9 +15,15 @@ function getPathPrefix() {
     return isSwedish ? "../" : "./";
 }
 
+function getFootballDataFolder() {
+    const isPL = window.location.pathname.toLowerCase().includes('premier-league');
+    return isPL ? 'data/pl/' : 'data/';
+}
+
 function isEnglishPage() {
     return window.location.pathname.toLowerCase().includes('/en/') || document.documentElement.lang === 'en';
 }
+
 
 async function loadPortfolioData() {
     const pathPrefix = getPathPrefix();
