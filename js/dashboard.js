@@ -271,7 +271,7 @@ async function loadFootballAIDashboard() {
 
 // stats.json intakt för fotbolls- och pipelinesidan
 async function loadPipelineStatus() {
-    const syncEl = document.getElementById('mls-last-sync') || document.getElementById('bot-last-sync');
+    const syncEl = document.getElementById('pl-last-sync') || document.getElementById('mls-last-sync') || document.getElementById('bot-last-sync');
     if (!syncEl) return;
 
     const pathPrefix = getPathPrefix();
