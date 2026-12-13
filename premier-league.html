@@ -188,35 +188,45 @@
     <main class="max-w-5xl mx-auto px-6 py-16 space-y-16">
 
         <!-- BILD-BANNER (PREMIER LEAGUE ANALYTICS) -->
-        <section class="fade-in">
-            <div class="relative w-full h-[380px] md:h-[420px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 dark:border-slate-800 flex flex-col justify-between p-6 md:p-10">
-                <img src="images/pl-stadium" alt="Premier League Stadium" class="absolute inset-0 w-full h-full object-cover">
-                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-purple-950/40 to-black/40"></div>
-                <div class="relative z-10"></div>
+<section aria-labelledby="pl-banner-heading" class="fade-in">
+    <div class="relative w-full h-[380px] md:h-[420px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-900 flex flex-col justify-between p-6 md:p-10">
+        
+        <!-- Optimerad bakgrundsbild med WebP och JPG-fallback -->
+        <picture>
+            <source srcset="images/pl-stadium.webp" type="image/webp">
+            <img 
+                src="images/pl-stadium.jpg" 
+                alt="Premier League fotbollsarena belyst under kvällsmatch" 
+                width="1600" 
+                height="900"
+                fetchpriority="high"
+                decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center"
+            >
+        </picture>
 
-                <div class="relative z-10 text-center my-auto">
-                    <h2 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight drop-shadow-md">
-                        Premier League Analytics
-                    </h2>
-                    <p class="text-base md:text-xl text-slate-100 font-medium mt-2 drop-shadow">
-                        Enhanced AI system for high-precision match predictive modeling.
-                    </p>
-                </div>
+        <!-- Mörk toning för garanterad textkontrast (aria-hidden döljer den för skärmläsare) -->
+        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-purple-950/45 to-black/40"></div>
 
-                <div class="relative z-10 flex justify-end">
-                    <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white/90 dark:bg-slate-900/90 backdrop-blur-md text-xs font-medium text-slate-700 dark:text-slate-300 border border-white/20 shadow-lg">
-                        <span class="flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-semibold">
-                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                            Pipeline Active
-                        </span>
-                        <span class="text-slate-300 dark:text-slate-600">•</span>
-                        <span>Last Sync: <strong id="mls-last-sync" class="text-slate-900 dark:text-white">Loading...</strong></span>
-                        <span class="text-slate-300 dark:text-slate-600">•</span>
-                        <span>Next Matchday: <strong id="mls-next-matchday" class="text-slate-900 dark:text-white">Loading...</strong></span>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <!-- Tom övre behållare för centrering (kan användas för ev. badge/tagg) -->
+        <div class="relative z-10"></div>
+
+        <!-- Huvudinnehåll -->
+        <div class="relative z-10 text-center my-auto max-w-3xl mx-auto">
+            <h2 id="pl-banner-heading" class="text-4xl md:text-6xl font-extrabold text-white tracking-tight drop-shadow-md">
+                Premier League Analytics
+            </h2>
+            <p class="text-base md:text-xl text-slate-100 font-medium mt-3 drop-shadow">
+                Enhanced AI system for high-precision match predictive modeling.
+            </p>
+        </div>
+
+        <!-- Tom nedre behållare för balans -->
+        <div class="relative z-10"></div>
+        
+    </div>
+</section>
+
 
         <!-- ANNOUNCEMENT -->
         <section class="fade-in">
