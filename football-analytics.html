@@ -168,45 +168,46 @@
     <!-- HUVUDINNEHÅLL -->
     <main class="max-w-5xl mx-auto px-6 py-16 space-y-16">
 
-        <!-- BILD-BANNER (MLS SOCCER ANALYTICS) -->
-        <section aria-labelledby="pl-banner-heading" class="fade-in">
-            <div class="relative w-full h-[380px] md:h-[420px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-900 flex flex-col justify-between p-6 md:p-10">
-                
-                <!-- Optimerad bakgrundsbild med WebP och JPG-fallback -->
-                <picture>
-                    <source srcset="images/mls-stadium.webp" type="image/webp">
-                    <img 
-                        src="images/mls-stadium.jpg" 
-                        alt="Premier League fotbollsarena belyst under kvällsmatch" 
-                        width="1600" 
-                        height="900"
-                        fetchpriority="high"
-                        decoding="async"
-                        class="absolute inset-0 w-full h-full object-cover object-center"
-                    >
-                </picture>
+        <!-- BILD-BANNER (MLS FOOTBALL ANALYTICS) -->
+<section aria-labelledby="mls-banner-heading" class="fade-in">
+    <div class="relative w-full h-[380px] md:h-[420px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-900 flex flex-col justify-between p-6 md:p-10">
         
-                <!-- Mörk toning för garanterad textkontrast (aria-hidden döljer den för skärmläsare) -->
-                <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-purple-950/45 to-black/40"></div>
+        <!-- Optimerad bakgrundsbild med WebP och JPG-fallback -->
+        <picture>
+            <source srcset="images/mls-stadium.webp" type="image/webp">
+            <img 
+                src="images/mls-stadium.jpg" 
+                alt="Major League Soccer fotbollsarena belyst under kvällsmatch" 
+                width="1600" 
+                height="900"
+                fetchpriority="high"
+                decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center"
+            >
+        </picture>
+
+        <!-- Mörk toning för garanterad textkontrast -->
+        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-blue-950/45 to-black/40"></div>
+
+        <!-- Tom övre behållare för centrering -->
+        <div class="relative z-10"></div>
+
+        <!-- Huvudinnehåll -->
+        <div class="relative z-10 text-center my-auto max-w-3xl mx-auto">
+            <h2 id="mls-banner-heading" class="text-4xl md:text-6xl font-extrabold text-white tracking-tight drop-shadow-md">
+                MLS Football Analytics
+            </h2>
+            <p class="text-base md:text-xl text-slate-100 font-medium mt-3 drop-shadow">
+                Enhanced AI system for high-precision match predictive modeling.
+            </p>
+        </div>
+
+        <!-- Tom nedre behållare för balans -->
+        <div class="relative z-10"></div>
         
-                <!-- Tom övre behållare för centrering (kan användas för ev. badge/tagg) -->
-                <div class="relative z-10"></div>
-        
-                <!-- Huvudinnehåll -->
-                <div class="relative z-10 text-center my-auto max-w-3xl mx-auto">
-                    <h2 id="pl-banner-heading" class="text-4xl md:text-6xl font-extrabold text-white tracking-tight drop-shadow-md">
-                        Premier League Analytics
-                    </h2>
-                    <p class="text-base md:text-xl text-slate-100 font-medium mt-3 drop-shadow">
-                        Enhanced AI system for high-precision match predictive modeling.
-                    </p>
-                </div>
-        
-                <!-- Tom nedre behållare för balans -->
-                <div class="relative z-10"></div>
-                
-            </div>
-        </section>
+    </div>
+</section>
+
 
         <!-- ANNOUNCEMENT -->
         <section class="fade-in">
