@@ -190,8 +190,8 @@ async function loadFootballAIDashboard() {
     const bankrollElem = document.getElementById('bot-bankroll') || document.getElementById('mls-bankroll') || document.getElementById('football-bankroll');
     const returnElem = document.getElementById('bot-return-pct') || document.getElementById('mls-return-pct') || document.getElementById('football-return-pct');
     const betsBody = document.getElementById('bot-bets-body') || document.getElementById('mls-bets-body') || document.getElementById('football-bets-body');
-    const syncElem = document.getElementById('mls-last-sync') || document.getElementById('bot-last-sync') || document.getElementById('football-last-sync');
-    const nextMatchdayElem = document.getElementById('mls-next-matchday') || document.getElementById('bot-next-matchday');
+    const syncElem = document.getElementById('pl-last-sync') || document.getElementById('mls-last-sync') || document.getElementById('bot-last-sync') || document.getElementById('football-last-sync');
+    const nextMatchdayElem = document.getElementById('pl-next-matchday') || document.getElementById('mls-next-matchday') || document.getElementById('bot-next-matchday');
     const chartCanvas = document.getElementById('bot-profit-chart') || document.getElementById('football-profit-chart') || document.getElementById('mls-profit-chart');
 
     if (!profitElem && !bankrollElem && !betsBody && !syncElem && !chartCanvas) return;
