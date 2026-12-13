@@ -1,71 +1,80 @@
 {
-  "updated_at": "2026-12-12 20:50",
+  "updated_at": "2026-12-13 07:54",
   "summary": {
     "current_bankroll": 10000.0,
     "profit_sek": 0.0,
     "profit_pct": 0.0,
     "next_matchday": "2026-12-13",
-    "last_sync": "2026-12-12 20:50"
+    "last_sync": "2026-12-13 07:54"
   },
   "latest_bets": [
     {
       "date": "2026-12-13",
       "match": "arsenal vs bournemouth",
       "prediction": "Away",
-      "odds": 5.56,
+      "odds": 5.34,
       "stake": 26.67,
-      "status": "Placerat",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.36)"
-    },
-    {
-      "date": "2026-12-13",
-      "match": "brighton vs everton",
-      "prediction": "Away",
-      "odds": 4.82,
-      "stake": 14.88,
-      "status": "Placerat",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.3)"
-    },
-    {
-      "date": "2026-12-13",
-      "match": "sunderland vs nott'm forest",
-      "prediction": "Home",
-      "odds": 3.87,
-      "stake": 22.13,
       "status": "Placerat",
       "reasoning": "Kalman AI EV-spel (Prob: 0.38)"
     },
     {
       "date": "2026-12-13",
-      "match": "sunderland vs nott'm forest",
-      "prediction": "Away",
-      "odds": 2.18,
-      "stake": 3.89,
+      "match": "brighton vs everton",
+      "prediction": "Home",
+      "odds": 1.8,
+      "stake": 18.31,
       "status": "Placerat",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.47)"
+      "reasoning": "Kalman AI EV-spel (Prob: 0.62)"
     },
     {
       "date": "2026-12-13",
-      "match": "crystal palace vs man united",
+      "match": "brighton vs everton",
+      "prediction": "Away",
+      "odds": 4.68,
+      "stake": 5.31,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.24)"
+    },
+    {
+      "date": "2026-12-13",
+      "match": "sunderland vs nott'm forest",
       "prediction": "Home",
-      "odds": 3.12,
-      "stake": 3.12,
+      "odds": 3.93,
+      "stake": 14.91,
       "status": "Placerat",
       "reasoning": "Kalman AI EV-spel (Prob: 0.34)"
     },
     {
       "date": "2026-12-13",
-      "match": "crystal palace vs man united",
+      "match": "sunderland vs nott'm forest",
       "prediction": "Away",
       "odds": 2.19,
-      "stake": 16.21,
+      "stake": 12.29,
       "status": "Placerat",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.52)"
+      "reasoning": "Kalman AI EV-spel (Prob: 0.51)"
+    },
+    {
+      "date": "2026-12-13",
+      "match": "crystal palace vs man united",
+      "prediction": "Home",
+      "odds": 3.24,
+      "stake": 1.98,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.32)"
+    },
+    {
+      "date": "2026-12-13",
+      "match": "crystal palace vs man united",
+      "prediction": "Away",
+      "odds": 2.16,
+      "stake": 16.3,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.53)"
     }
   ],
   "history": [
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "profit": 10000.0
     }
   ]
