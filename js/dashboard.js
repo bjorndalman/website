@@ -292,7 +292,7 @@ async function loadPipelineStatus() {
 async function loadKalmanRankings() {
     const topContainer = document.getElementById('top-teams');
     const bottomContainer = document.getElementById('bottom-teams');
-    const nextMatchdayEl = document.getElementById('mls-next-matchday') || document.getElementById('bot-next-matchday');
+    const nextMatchdayEl = document.getElementById('pl-next-matchday') || document.getElementById('mls-next-matchday') || document.getElementById('bot-next-matchday');
 
     if (!topContainer && !bottomContainer && !nextMatchdayEl) return;
 
