@@ -196,7 +196,7 @@
             <source srcset="images/pl-stadium.webp" type="image/webp">
             <img 
                 src="images/pl-stadium.jpg" 
-                alt="Premier League fotbollsarena belyst under kvällsmatch" 
+                alt="Premier League Stadium" 
                 width="1600" 
                 height="900"
                 fetchpriority="high"
@@ -205,10 +205,10 @@
             >
         </picture>
 
-        <!-- Mörk toning för garanterad textkontrast (aria-hidden döljer den för skärmläsare) -->
+        <!-- Mörk toning för garanterad textkontrast -->
         <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-purple-950/45 to-black/40"></div>
 
-        <!-- Tom övre behållare för centrering (kan användas för ev. badge/tagg) -->
+        <!-- Tom övre behållare för vertikal balans -->
         <div class="relative z-10"></div>
 
         <!-- Huvudinnehåll -->
@@ -216,16 +216,28 @@
             <h2 id="pl-banner-heading" class="text-4xl md:text-6xl font-extrabold text-white tracking-tight drop-shadow-md">
                 Premier League Analytics
             </h2>
-            <p class="text-base md:text-xl text-slate-100 font-medium mt-3 drop-shadow">
+            <p class="text-base md:text-xl text-slate-100 font-medium mt-2 drop-shadow">
                 Enhanced AI system for high-precision match predictive modeling.
             </p>
         </div>
 
-        <!-- Tom nedre behållare för balans -->
-        <div class="relative z-10"></div>
-        
+        <!-- Status-bar med JavaScript-krokar -->
+        <div class="relative z-10 flex justify-center md:justify-end">
+            <div class="inline-flex flex-wrap items-center justify-center gap-2 sm:gap-3 px-4 py-2 rounded-full bg-white/90 dark:bg-slate-900/90 backdrop-blur-md text-xs font-medium text-slate-700 dark:text-slate-300 border border-white/20 shadow-lg">
+                <span class="flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-semibold">
+                    <span aria-hidden="true" class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                    Pipeline Active
+                </span>
+                <span aria-hidden="true" class="text-slate-300 dark:text-slate-600">•</span>
+                <span>Last Sync: <strong id="pl-last-sync" class="text-slate-900 dark:text-white">Loading...</strong></span>
+                <span aria-hidden="true" class="text-slate-300 dark:text-slate-600">•</span>
+                <span>Next Matchday: <strong id="pl-next-matchday" class="text-slate-900 dark:text-white">Loading...</strong></span>
+            </div>
+        </div>
+
     </div>
 </section>
+
 
 
         <!-- ANNOUNCEMENT -->
