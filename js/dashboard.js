@@ -185,6 +185,11 @@ async function fetchStockStats() {
     return;
 }
 
+function getFootballFilePrefix() {
+    const isPL = window.location.pathname.toLowerCase().includes('premier-league');
+    return isPL ? 'pl_' : '';
+}
+
 async function loadFootballAIDashboard() {
     const profitElem = document.getElementById('bot-profit') || document.getElementById('mls-profit') || document.getElementById('football-profit');
     const bankrollElem = document.getElementById('bot-bankroll') || document.getElementById('mls-bankroll') || document.getElementById('football-bankroll');
@@ -198,11 +203,13 @@ async function loadFootballAIDashboard() {
 
     const pathPrefix = getPathPrefix();
     const dataFolder = getFootballDataFolder();
+    const filePrefix = getFootballFilePrefix();
+    const dashboardFile = filePrefix === 'pl_' ? 'pl_ai_dashboard_data.json' : 'football_ai_dashboard_data.json';
     const isEnglish = isEnglishPage();
 
     try {
-        const res = await fetch(`${pathPrefix}${dataFolder}football_ai_dashboard_data.json?t=${Date.now()}`, { cache: 'no-store' });
-        if (!res.ok) throw new Error(`HTTP Error ${res.status}: Kunde inte hämta football_ai_dashboard_data.json`);
+        const res = await fetch(`${pathPrefix}${dataFolder}${dashboardFile}?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP Error ${res.status}: Kunde inte hämta ${dashboardFile}`);
         
         const data = await res.json();
 
@@ -237,20 +244,19 @@ async function loadFootballAIDashboard() {
         if (betsBody && data.latest_bets) {
             if (data.latest_bets.length === 0) {
                 const emptyBetsMsg = isEnglish ? "No active bets registered yet." : "Inga aktiva spel registrerade ännu.";
-                betsBody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-slate-500">${emptyBetsMsg}</td></tr>`;
+                betsBody.innerHTML = '<tr><td colspan="6" class="py-6 text-center text-slate-500">' + emptyBetsMsg + '</td></tr>';
             } else {
                 betsBody.innerHTML = '';
                 data.latest_bets.slice().reverse().forEach(row => {
                     const tr = document.createElement('tr');
                     tr.className = "hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors";
-                    tr.innerHTML = `
-                        <td class="py-3.5 px-4 text-xs font-medium text-slate-600 dark:text-slate-400 whitespace-nowrap">${row.date || '-'}</td>
-                        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white">${row.match || '-'}</td>
-                        <td class="py-3.5 px-4 text-slate-700 dark:text-slate-300 whitespace-nowrap">${row.prediction || '-'}</td>
-                        <td class="py-3.5 px-4 text-slate-700 dark:text-slate-300 whitespace-nowrap">${row.odds || '-'}</td>
-                        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white whitespace-nowrap">${row.stake ? row.stake + ' SEK' : '-'}</td>
-                        <td class="py-3.5 px-4 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">${row.reasoning || '-'}</td>
-                    `;
+                    tr.innerHTML =
+                        '<td class="py-3.5 px-4 text-xs font-medium text-slate-600 dark:text-slate-400 whitespace-nowrap">' + (row.date || '-') + '</td>' +
+                        '<td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white">' + (row.match || '-') + '</td>' +
+                        '<td class="py-3.5 px-4 text-slate-700 dark:text-slate-300 whitespace-nowrap">' + (row.prediction || '-') + '</td>' +
+                        '<td class="py-3.5 px-4 text-slate-700 dark:text-slate-300 whitespace-nowrap">' + (row.odds || '-') + '</td>' +
+                        '<td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white whitespace-nowrap">' + (row.stake ? row.stake + ' SEK' : '-') + '</td>' +
+                        '<td class="py-3.5 px-4 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">' + (row.reasoning || '-') + '</td>';
                     betsBody.appendChild(tr);
                 });
             }
@@ -261,7 +267,7 @@ async function loadFootballAIDashboard() {
             renderFootballChart(historyData);
         } else if (typeof loadAndRenderChart === 'function') {
             const canvasId = chartCanvas ? chartCanvas.id : 'bot-profit-chart';
-            loadAndRenderChart(canvasId, `${pathPrefix}${dataFolder}football_ai_dashboard_data.json`);
+            loadAndRenderChart(canvasId, `${pathPrefix}${dataFolder}${dashboardFile}`);
         }
 
     } catch (err) {
@@ -269,15 +275,15 @@ async function loadFootballAIDashboard() {
     }
 }
 
-// stats.json intakt för fotbolls- och pipelinesidan
 async function loadPipelineStatus() {
     const syncEl = document.getElementById('pl-last-sync') || document.getElementById('mls-last-sync') || document.getElementById('bot-last-sync');
     if (!syncEl) return;
 
     const pathPrefix = getPathPrefix();
+    const filePrefix = getFootballFilePrefix();
 
     try {
-        const response = await fetch(`${pathPrefix}${getFootballDataFolder()}stats.json?t=${Date.now()}`, { cache: 'no-store' });
+        const response = await fetch(`${pathPrefix}${getFootballDataFolder()}${filePrefix}stats.json?t=${Date.now()}`, { cache: 'no-store' });
         if (!response.ok) return;
         const data = await response.json();
 
@@ -297,9 +303,10 @@ async function loadKalmanRankings() {
     if (!topContainer && !bottomContainer && !nextMatchdayEl) return;
 
     const pathPrefix = getPathPrefix();
+    const filePrefix = getFootballFilePrefix();
 
     try {
-        const response = await fetch(`${pathPrefix}${getFootballDataFolder()}top_bottom_teams.json?t=${Date.now()}`, { cache: 'no-store' });
+        const response = await fetch(`${pathPrefix}${getFootballDataFolder()}${filePrefix}top_bottom_teams.json?t=${Date.now()}`, { cache: 'no-store' });
         if (!response.ok) return;
         
         const data = await response.json();
@@ -312,31 +319,31 @@ async function loadKalmanRankings() {
         const bottom5 = data.bottom5 || [];
 
         if (topContainer && top5.length > 0) {
-            topContainer.innerHTML = top5.map(team => `
-                <tr class="hover:bg-emerald-100/50 dark:hover:bg-emerald-900/30 transition">
-                    <td class="py-2.5 font-medium text-slate-800 dark:text-slate-200">
-                        <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 mr-2">#${team.rank}</span>
-                        ${team.name}
-                    </td>
-                    <td class="py-2.5 text-right font-mono font-bold text-emerald-700 dark:text-emerald-400">
-                        ${team.strength > 0 ? '+' : ''}${team.strength.toFixed(4)}
-                    </td>
-                </tr>
-            `).join('');
+            topContainer.innerHTML = top5.map(team =>
+                '<tr class="hover:bg-emerald-100/50 dark:hover:bg-emerald-900/30 transition">' +
+                    '<td class="py-2.5 font-medium text-slate-800 dark:text-slate-200">' +
+                        '<span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 mr-2">#' + team.rank + '</span>' +
+                        team.name +
+                    '</td>' +
+                    '<td class="py-2.5 text-right font-mono font-bold text-emerald-700 dark:text-emerald-400">' +
+                        (team.strength > 0 ? '+' : '') + team.strength.toFixed(4) +
+                    '</td>' +
+                '</tr>'
+            ).join('');
         }
 
         if (bottomContainer && bottom5.length > 0) {
-            bottomContainer.innerHTML = bottom5.map(team => `
-                <tr class="hover:bg-rose-100/50 dark:hover:bg-rose-900/30 transition">
-                    <td class="py-2.5 font-medium text-slate-800 dark:text-slate-200">
-                        <span class="text-xs font-bold text-rose-600 dark:text-rose-400 mr-2">#${team.rank}</span>
-                        ${team.name}
-                    </td>
-                    <td class="py-2.5 text-right font-mono font-bold text-rose-700 dark:text-rose-400">
-                        ${team.strength > 0 ? '+' : ''}${team.strength.toFixed(4)}
-                    </td>
-                </tr>
-            `).join('');
+            bottomContainer.innerHTML = bottom5.map(team =>
+                '<tr class="hover:bg-rose-100/50 dark:hover:bg-rose-900/30 transition">' +
+                    '<td class="py-2.5 font-medium text-slate-800 dark:text-slate-200">' +
+                        '<span class="text-xs font-bold text-rose-600 dark:text-rose-400 mr-2">#' + team.rank + '</span>' +
+                        team.name +
+                    '</td>' +
+                    '<td class="py-2.5 text-right font-mono font-bold text-rose-700 dark:text-rose-400">' +
+                        (team.strength > 0 ? '+' : '') + team.strength.toFixed(4) +
+                    '</td>' +
+                '</tr>'
+            ).join('');
         }
     } catch (error) {
         console.error("Fel vid inläsning av top_bottom_teams.json:", error);
