@@ -276,8 +276,8 @@
     },
     {
       "date": "2026-03-05",
-      "bankroll": 108672.68,
-      "profit": 8672.68
+      "bankroll": 108672.67,
+      "profit": 8672.67
     },
     {
       "date": "2026-03-06",
@@ -391,13 +391,13 @@
     },
     {
       "date": "2026-04-09",
-      "bankroll": 102798.73,
-      "profit": 2798.73
+      "bankroll": 102798.72,
+      "profit": 2798.72
     },
     {
       "date": "2026-04-10",
-      "bankroll": 104211.99,
-      "profit": 4211.99
+      "bankroll": 104212.0,
+      "profit": 4212.0
     },
     {
       "date": "2026-04-13",
@@ -431,8 +431,8 @@
     },
     {
       "date": "2026-04-21",
-      "bankroll": 104406.57,
-      "profit": 4406.57
+      "bankroll": 104406.58,
+      "profit": 4406.58
     },
     {
       "date": "2026-04-22",
@@ -1284,7 +1284,7 @@
       "price": 836.8,
       "kalman_value": 837.4,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Moderate positive movement indicates stable trading under normal market conditions. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1304,7 +1304,7 @@
       "price": 395.4,
       "kalman_value": 401.43,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Minor price decline reflecting standard market fluctuation without major noise. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1314,7 +1314,7 @@
       "price": 1914.5,
       "kalman_value": 1936.46,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Slight downward drift within normal market variation bounds. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1332,9 +1332,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 442.0,
-      "kalman_value": 455.1,
+      "kalman_value": 455.11,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Sharper drop signals increased volatility and short-term price uncertainty. (Q: 1.60x, R: 1.10x)"
     },
     {
       "date": "2026-12-16",
@@ -1424,7 +1424,7 @@
       "price": 72.4,
       "kalman_value": 72.64,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Moderate gain showing typical market activity with low signal noise. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1492,9 +1492,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 51.4,
-      "kalman_value": 51.02,
+      "kalman_value": 51.05,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Solid upward movement confirming a clear positive short-term trend. (Q: 1.10x, R: 0.80x)"
     },
     {
       "date": "2026-12-16",
