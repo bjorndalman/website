@@ -296,8 +296,8 @@
     },
     {
       "date": "2026-03-12",
-      "bankroll": 105016.21,
-      "profit": 5016.21
+      "bankroll": 105016.22,
+      "profit": 5016.22
     },
     {
       "date": "2026-03-13",
@@ -316,8 +316,8 @@
     },
     {
       "date": "2026-03-18",
-      "bankroll": 102190.47,
-      "profit": 2190.47
+      "bankroll": 102190.48,
+      "profit": 2190.48
     },
     {
       "date": "2026-03-19",
@@ -421,8 +421,8 @@
     },
     {
       "date": "2026-04-20",
-      "bankroll": 105755.0,
-      "profit": 5755.0
+      "bankroll": 105754.99,
+      "profit": 5754.99
     },
     {
       "date": "2026-04-21",
@@ -1279,7 +1279,7 @@
       "price": 812.6,
       "kalman_value": 823.37,
       "ai_investment": 0.0,
-      "argument": "Moderate daily drop under normal market conditions. (Q: 1.00x, R: 1.00x)"
+      "argument": "Moderate pullback inline with general market conditions. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1289,7 +1289,7 @@
       "price": 519.6,
       "kalman_value": 529.75,
       "ai_investment": 0.0,
-      "argument": "Typical downward movement with standard noise. (Q: 1.00x, R: 1.00x)"
+      "argument": "Standard downward movement amid broad market weakness. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1297,9 +1297,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 384.4,
-      "kalman_value": 391.8,
+      "kalman_value": 392.12,
       "ai_investment": 0.0,
-      "argument": "Increased downward pressure reflecting clear selling trend. (Q: 1.10x, R: 0.90x)"
+      "argument": "Elevated daily decline reflecting market-wide selling pressure. (Q: 1.10x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1307,9 +1307,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 1855.5,
-      "kalman_value": 1893.24,
+      "kalman_value": 1893.01,
       "ai_investment": 0.0,
-      "argument": "Moderate sell-off without major news noise. (Q: 1.00x, R: 1.00x)"
+      "argument": "Moderate negative movement consistent with overall sector trends. (Q: 1.10x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1329,7 +1329,7 @@
       "price": 428.1,
       "kalman_value": 436.41,
       "ai_investment": 0.0,
-      "argument": "Minor price decline reflecting standard volatility. (Q: 1.00x, R: 1.00x)"
+      "argument": "Minor price drop aligned with normal market volatility. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1339,7 +1339,7 @@
       "price": 27.18,
       "kalman_value": 27.47,
       "ai_investment": 0.0,
-      "argument": "Standard price drop with steady signal quality. (Q: 1.00x, R: 1.00x)"
+      "argument": "Moderate pullback consistent with general market weakness. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1359,7 +1359,7 @@
       "price": 293.2,
       "kalman_value": 293.74,
       "ai_investment": 0.0,
-      "argument": "Stable defensive stock with minor daily pullback. (Q: 0.80x, R: 0.90x)"
+      "argument": "Relatively resilient defensive performance during broad market drop. (Q: 0.90x, R: 0.90x)"
     },
     {
       "date": "2026-12-16",
@@ -1399,7 +1399,7 @@
       "price": 168.95,
       "kalman_value": 170.69,
       "ai_investment": 0.0,
-      "argument": "Regular daily drop within normal volatility parameters. (Q: 1.00x, R: 1.00x)"
+      "argument": "Standard daily loss matching broader market index pullback. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1417,9 +1417,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 72.26,
-      "kalman_value": 72.19,
+      "kalman_value": 72.2,
       "ai_investment": 0.0,
-      "argument": "Counter-trend gain creates potential signal noise. (Q: 1.30x, R: 1.40x)"
+      "argument": "Divergent counter-trend gain creates potential noise against wider market drop. (Q: 1.50x, R: 1.40x)"
     },
     {
       "date": "2026-12-16",
@@ -1429,7 +1429,7 @@
       "price": 173.2,
       "kalman_value": 176.0,
       "ai_investment": 0.0,
-      "argument": "Moderate bank sector decline under steady market noise. (Q: 1.00x, R: 1.00x)"
+      "argument": "Typical daily decline driven by broad financial sector softness. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1447,9 +1447,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 105.3,
-      "kalman_value": 106.95,
+      "kalman_value": 106.94,
       "ai_investment": 0.0,
-      "argument": "Sharp price drop indicates clear negative trend momentum. (Q: 1.50x, R: 0.80x)"
+      "argument": "Significant daily drop indicating stronger short-term downside momentum. (Q: 1.60x, R: 0.80x)"
     },
     {
       "date": "2026-12-16",
@@ -1459,7 +1459,7 @@
       "price": 196.7,
       "kalman_value": 201.07,
       "ai_investment": 0.0,
-      "argument": "Normal daily pullback in line with sector peers. (Q: 1.00x, R: 1.00x)"
+      "argument": "Moderate decline aligned with broader banking sector sell-off. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-16",
@@ -1467,9 +1467,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 257.0,
-      "kalman_value": 260.28,
+      "kalman_value": 260.26,
       "ai_investment": 0.0,
-      "argument": "Mild decline reflecting stable overall price action. (Q: 0.80x, R: 0.90x)"
+      "argument": "Mild pullback showing relative stability compared to peers. (Q: 0.90x, R: 0.90x)"
     },
     {
       "date": "2026-12-16",
@@ -1477,9 +1477,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 380.5,
-      "kalman_value": 390.25,
+      "kalman_value": 390.18,
       "ai_investment": 0.0,
-      "argument": "Strong daily drop confirms high negative trend momentum. (Q: 1.70x, R: 0.80x)"
+      "argument": "Sharpest daily decline showing strong selling pressure and heightened volatility. (Q: 1.80x, R: 0.80x)"
     },
     {
       "date": "2026-12-16",
@@ -1499,7 +1499,7 @@
       "price": 331.1,
       "kalman_value": 337.35,
       "ai_investment": 0.0,
-      "argument": "Moderate downward move under normal market conditions. (Q: 1.00x, R: 1.00x)"
+      "argument": "Moderate daily decline consistent with broader market trend. (Q: 1.00x, R: 1.00x)"
     }
   ]
 }
