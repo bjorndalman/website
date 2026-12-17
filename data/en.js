@@ -18,18 +18,19 @@ const defaultData = {
       school: "Chalmers - University of Gothenburg",
       program: "Further Education 112.5 ECTS",
       years: " - 2026",
-      description: [
-        "Embedded Systems In FPGA 7.5 ECTS",
-        "Digital Electronic Design with VHDL 7.5 ECTS",
-        "Electronic Design 7.5 ECTS",
-        "High Voltage Engineering 7.5 ECTS",
-        "Nuclear Power Safety 7.5 ECTS",
-        "Business Planning for High Growth Startups 7.5 ECTS",
-        "Radiation Physics 7.5 ECTS",
-        "Electrical Measurements Techniques 7.5 ECTS",
-        "C++/C Programming 22.5 ECTS",
-        "Embedded Systems 30 ECTS"
-      ]
+      description: description: [
+      "Embedded Systems In FPGA 7.5 ECTS",
+      "Digital Electronic Design with VHDL 7.5 ECTS",
+      "Electronic Design 7.5 ECTS\nPCB design and schematic capture using CAD",
+      "High Voltage Engineering 7.5 ECTS",
+      "Nuclear Power Safety 7.5 ECTS",
+      "Business Planning for High Growth Startups 7.5 ECTS",
+      "Radiation Physics 7.5 ECTS",
+      "Electrical Measurements Techniques 7.5 ECTS",
+      "C++/C Programming 22.5 ECTS",
+      "Embedded Systems 30 ECTS\nEmbedded development in C, RTOS, and CAN networks"
+    ]
+
     },
     {
       school: "STF Engineer Education AB",
