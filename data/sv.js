@@ -21,14 +21,14 @@ const swedishData = {
       description: [
         "Inbyggda System i FPGA 7.5 hp",
         "Digital Elektronikkonstruktion i VHDL 7.5 hp",
-        "Elektronikkonstruktion 7.5 hp",
+        "Elektronikkonstruktion 7.5 hp<br><em style='opacity: 0.8;'>Kretskortsdesign och schemaritning i CAD</em>",
         "Högspänningsteknik 7.5 hp",
         "Kärnkraftssäkerhet 7.5 hp",
         "Affärsplanering för snabbväxande Startups 7.5 hp",
         "Strålningsfysik 7.5 hp",
         "Elektrisk Mätteknik 7.5 hp",
         "C++/C Programmering 22.5 hp",
-        "Inbyggda system 30 hp"
+        "Inbyggda system 30 hp<br><em style='opacity: 0.8;'>Hårdvarunär utveckling inom C, RTOS och CAN-nätverk</em>"
       ]
     },
     {
