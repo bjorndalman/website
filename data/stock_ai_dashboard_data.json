@@ -1287,9 +1287,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 842.4,
-      "kalman_value": 831.45,
+      "kalman_value": 831.82,
       "ai_investment": 0.0,
-      "argument": "Moderate positive gain under normal market conditions. (Q: 1.00x, R: 1.00x)"
+      "argument": "Steady moderate upward movement indicating stable market conditions. (Q: 0.90x, R: 0.90x)"
     },
     {
       "date": "2026-12-18",
@@ -1307,9 +1307,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 391.0,
-      "kalman_value": 388.93,
+      "kalman_value": 388.95,
       "ai_investment": 0.0,
-      "argument": "Steady positive gain indicating stable market trend. (Q: 0.90x, R: 0.90x)"
+      "argument": "Solid positive movement aligning with broader market strength. (Q: 1.00x, R: 0.90x)"
     },
     {
       "date": "2026-12-18",
@@ -1329,7 +1329,7 @@
       "price": 192.35,
       "kalman_value": 188.55,
       "ai_investment": 0.0,
-      "argument": "Strong positive momentum with clear bullish signal quality. (Q: 1.30x, R: 0.80x)"
+      "argument": "Strong price momentum confirms clear bullish direction. (Q: 1.30x, R: 0.80x)"
     },
     {
       "date": "2026-12-18",
@@ -1349,7 +1349,7 @@
       "price": 28.2,
       "kalman_value": 27.75,
       "ai_investment": 0.0,
-      "argument": "Strong move on a lower-priced stock indicates elevated volatility. (Q: 1.40x, R: 0.80x)"
+      "argument": "Increased daily momentum showing positive trend signal. (Q: 1.40x, R: 0.80x)"
     },
     {
       "date": "2026-12-18",
@@ -1357,9 +1357,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 109.25,
-      "kalman_value": 107.24,
+      "kalman_value": 107.21,
       "ai_investment": 0.0,
-      "argument": "Sharp daily gain shows increased volatility and strong trend move. (Q: 1.70x, R: 0.80x)"
+      "argument": "Sharp upward price movement indicates strong trend and elevated volatility. (Q: 1.50x, R: 0.80x)"
     },
     {
       "date": "2026-12-18",
@@ -1419,7 +1419,7 @@
       "price": 415.75,
       "kalman_value": 410.75,
       "ai_investment": 0.0,
-      "argument": "Low volatility gain reflects stable underlying portfolio conditions. (Q: 0.80x, R: 0.90x)"
+      "argument": "Stable low-volatility gain reflecting broad market positivity. (Q: 0.80x, R: 0.90x)"
     },
     {
       "date": "2026-12-18",
@@ -1427,9 +1427,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 76.22,
-      "kalman_value": 74.39,
+      "kalman_value": 74.47,
       "ai_investment": 0.0,
-      "argument": "Moderate price increase under standard market conditions. (Q: 1.10x, R: 1.00x)"
+      "argument": "Moderate upward trend consistent with positive sector momentum. (Q: 1.10x, R: 0.90x)"
     },
     {
       "date": "2026-12-18",
@@ -1467,9 +1467,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 201.2,
-      "kalman_value": 199.57,
+      "kalman_value": 199.58,
       "ai_investment": 0.0,
-      "argument": "Consistent positive performance reflecting steady banking sector trend. (Q: 0.90x, R: 0.90x)"
+      "argument": "Controlled bullish movement showing good signal reliability. (Q: 1.00x, R: 0.90x)"
     },
     {
       "date": "2026-12-18",
@@ -1477,9 +1477,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 267.1,
-      "kalman_value": 263.31,
+      "kalman_value": 263.49,
       "ai_investment": 0.0,
-      "argument": "Solid upward movement with good signal reliability. (Q: 1.10x, R: 0.90x)"
+      "argument": "Solid gains reflecting strong industrial momentum. (Q: 1.10x, R: 0.80x)"
     },
     {
       "date": "2026-12-18",
@@ -1487,9 +1487,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 387.9,
-      "kalman_value": 385.63,
+      "kalman_value": 385.61,
       "ai_investment": 0.0,
-      "argument": "Strong positive movement displaying solid upward trend signal. (Q: 1.40x, R: 0.80x)"
+      "argument": "Strong price appreciation with clear directional signal quality. (Q: 1.30x, R: 0.80x)"
     },
     {
       "date": "2026-12-18",
@@ -1509,7 +1509,7 @@
       "price": 335.1,
       "kalman_value": 334.21,
       "ai_investment": 0.0,
-      "argument": "Steady gain supporting a stable bullish trajectory. (Q: 0.90x, R: 0.90x)"
+      "argument": "Steady upward trajectory aligning with overall market trend. (Q: 1.00x, R: 0.90x)"
     }
   ]
 }
