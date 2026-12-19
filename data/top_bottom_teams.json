@@ -1,58 +1,58 @@
 {
-  "last_sync": "2026-12-19 16:39",
+  "last_sync": "2026-12-19 20:57",
   "next_matchday": "2026-12-19",
   "top5": [
     {
       "rank": 1,
       "name": "vancouver whitecaps",
-      "strength": 0.5634
+      "strength": 0.4157
     },
     {
       "rank": 2,
       "name": "columbus crew",
-      "strength": 0.3295
+      "strength": 0.3001
     },
     {
       "rank": 3,
-      "name": "inter miami",
-      "strength": 0.2781
+      "name": "charlotte",
+      "strength": 0.233
     },
     {
       "rank": 4,
-      "name": "charlotte",
-      "strength": 0.2367
+      "name": "inter miami",
+      "strength": 0.121
     },
     {
       "rank": 5,
       "name": "philadelphia union",
-      "strength": 0.1757
+      "strength": 0.1197
     }
   ],
   "bottom5": [
     {
       "rank": 22,
       "name": "cf montreal",
-      "strength": -0.5793
+      "strength": -0.4008
     },
     {
       "rank": 21,
       "name": "dc united",
-      "strength": -0.5298
+      "strength": -0.3475
     },
     {
       "rank": 20,
       "name": "austin fc",
-      "strength": -0.4117
+      "strength": -0.263
     },
     {
       "rank": 19,
-      "name": "atlanta utd",
-      "strength": -0.2591
+      "name": "portland timbers",
+      "strength": -0.1653
     },
     {
       "rank": 18,
-      "name": "portland timbers",
-      "strength": -0.246
+      "name": "st. louis city",
+      "strength": -0.1553
     }
   ]
 }
