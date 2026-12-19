@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 14:58",
+  "updated_at": "2026-12-19 22:04",
   "summary": {
     "current_bankroll": 10000.0,
     "profit_sek": 0.0,
     "profit_pct": 0.0,
-    "next_matchday": "2026-12-19",
-    "last_sync": "2026-12-19 14:58"
+    "next_matchday": "2026-12-20",
+    "last_sync": "2026-12-19 22:04"
   },
   "latest_bets": [
     {
@@ -88,6 +88,15 @@
       "stake": 25.21,
       "status": "Placerat",
       "reasoning": "Kalman AI EV-spel (Prob: 0.43)"
+    },
+    {
+      "date": "2026-12-20",
+      "match": "arsenal vs man united",
+      "prediction": "Away",
+      "odds": 7.32,
+      "stake": 0.94,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.14)"
     }
   ],
   "history": [
