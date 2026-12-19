@@ -1,16 +1,98 @@
 {
-  "updated_at": "2026-12-15 06:33",
+  "updated_at": "2026-12-19 02:02",
   "summary": {
     "current_bankroll": 10000.0,
     "profit_sek": 0.0,
     "profit_pct": 0.0,
     "next_matchday": "2026-12-19",
-    "last_sync": "2026-12-15 06:33"
+    "last_sync": "2026-12-19 02:02"
   },
-  "latest_bets": [],
+  "latest_bets": [
+    {
+      "date": "2026-12-19",
+      "match": "brentford vs newcastle",
+      "prediction": "Home",
+      "odds": 1.91,
+      "stake": 26.26,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.62)"
+    },
+    {
+      "date": "2026-12-19",
+      "match": "leeds vs fulham",
+      "prediction": "Away",
+      "odds": 4.5,
+      "stake": 21.65,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.35)"
+    },
+    {
+      "date": "2026-12-19",
+      "match": "liverpool vs tottenham",
+      "prediction": "Away",
+      "odds": 4.11,
+      "stake": 26.67,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.42)"
+    },
+    {
+      "date": "2026-12-20",
+      "match": "brighton vs ipswich",
+      "prediction": "Away",
+      "odds": 9.76,
+      "stake": 5.83,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.14)"
+    },
+    {
+      "date": "2026-12-20",
+      "match": "sunderland vs crystal palace",
+      "prediction": "Home",
+      "odds": 2.37,
+      "stake": 26.67,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.58)"
+    },
+    {
+      "date": "2026-12-20",
+      "match": "nott'm forest vs everton",
+      "prediction": "Home",
+      "odds": 2.16,
+      "stake": 13.69,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.52)"
+    },
+    {
+      "date": "2026-12-20",
+      "match": "nott'm forest vs everton",
+      "prediction": "Away",
+      "odds": 3.64,
+      "stake": 16.78,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.37)"
+    },
+    {
+      "date": "2026-12-20",
+      "match": "arsenal vs man united",
+      "prediction": "Home",
+      "odds": 1.39,
+      "stake": 14.29,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.75)"
+    },
+    {
+      "date": "2026-12-21",
+      "match": "chelsea vs aston villa",
+      "prediction": "Away",
+      "odds": 3.37,
+      "stake": 25.21,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.43)"
+    }
+  ],
   "history": [
     {
-      "date": "2026-12-14 00:00",
+      "date": "2026-12-19",
       "profit": 10000.0
     }
   ]
