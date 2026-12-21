@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 22:19",
+  "updated_at": "2026-12-21 02:00",
   "summary": {
     "current_bankroll": 10000.0,
     "profit_sek": 0.0,
     "profit_pct": 0.0,
     "next_matchday": "2026-12-21",
-    "last_sync": "2026-12-20 22:19"
+    "last_sync": "2026-12-21 02:00"
   },
   "latest_bets": [
     {
@@ -101,7 +101,7 @@
   ],
   "history": [
     {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "profit": 10000.0
     }
   ]
