@@ -190,6 +190,31 @@ function getFootballFilePrefix() {
     return isPL ? 'pl_' : '';
 }
 
+function updateOffseasonBanner(isOffseason, isEnglish) {
+    const existingBanner = document.getElementById('mls-offseason-banner');
+    if (!isOffseason) {
+        if (existingBanner) existingBanner.remove();
+        return;
+    }
+    if (existingBanner) return;
+
+    const profitElem = document.getElementById('bot-profit') || document.getElementById('mls-profit') || document.getElementById('football-profit');
+    const targetCardGrid = profitElem ? profitElem.closest('.grid') : null;
+    if (!targetCardGrid || !targetCardGrid.parentNode) return;
+
+    const banner = document.createElement('div');
+    banner.id = 'mls-offseason-banner';
+    banner.className = "mb-6 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-900 dark:text-amber-200 flex items-start gap-3 shadow-sm";
+
+    const title = isEnglish ? "MLS Off-Season Pause" : "MLS Säsongsuppehåll";
+    const desc = isEnglish
+        ? "The 2026 MLS season has concluded. Historical profit curves and rankings remain frozen at final season values, and live predictions will automatically resume when the 2027 season kicks off in February."
+        : "MLS-säsongen 2026 är avslutad. Kapitalkurvan och lagrankingen visar slutresultatet för säsongen, och nya analyser samt spel startar automatiskt igen vid säsongsstarten i februari.";
+
+    banner.innerHTML = '<span class="text-xl mt-0.5">⏸️</span><div class="text-sm"><strong class="font-bold text-amber-700 dark:text-amber-400 block mb-0.5">' + title + '</strong><span>' + desc + '</span></div>';
+    targetCardGrid.parentNode.insertBefore(banner, targetCardGrid);
+}
+
 async function loadFootballAIDashboard() {
     const profitElem = document.getElementById('bot-profit') || document.getElementById('mls-profit') || document.getElementById('football-profit');
     const bankrollElem = document.getElementById('bot-bankroll') || document.getElementById('mls-bankroll') || document.getElementById('football-bankroll');
@@ -210,15 +235,22 @@ async function loadFootballAIDashboard() {
     try {
         const res = await fetch(`${pathPrefix}${dataFolder}${dashboardFile}?t=${Date.now()}`, { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP Error ${res.status}: Kunde inte hämta ${dashboardFile}`);
-        
+
         const data = await res.json();
 
         if (syncElem && (data.updated_at || data.summary?.last_sync)) {
             syncElem.innerText = data.updated_at || data.summary.last_sync;
         }
 
-        if (nextMatchdayElem && data.summary?.next_matchday) {
-            nextMatchdayElem.innerText = data.summary.next_matchday;
+        const nextMatchdayRaw = data.summary?.next_matchday;
+        const isOffseason = filePrefix === '' && nextMatchdayRaw === 'OFFSEASON';
+
+        updateOffseasonBanner(isOffseason, isEnglish);
+
+        if (nextMatchdayElem && nextMatchdayRaw) {
+            nextMatchdayElem.innerText = isOffseason
+                ? (isEnglish ? "Off-season (Resumes Feb)" : "Säsongsuppehåll (Startar i feb)")
+                : nextMatchdayRaw;
         }
 
         if (data.summary) {
@@ -277,10 +309,12 @@ async function loadFootballAIDashboard() {
 
 async function loadPipelineStatus() {
     const syncEl = document.getElementById('pl-last-sync') || document.getElementById('mls-last-sync') || document.getElementById('bot-last-sync');
-    if (!syncEl) return;
+    const nextEl = document.getElementById('pl-next-matchday') || document.getElementById('mls-next-matchday') || document.getElementById('bot-next-matchday');
+    if (!syncEl && !nextEl) return;
 
     const pathPrefix = getPathPrefix();
     const filePrefix = getFootballFilePrefix();
+    const isEnglish = isEnglishPage();
 
     try {
         const response = await fetch(`${pathPrefix}${getFootballDataFolder()}${filePrefix}stats.json?t=${Date.now()}`, { cache: 'no-store' });
@@ -290,10 +324,17 @@ async function loadPipelineStatus() {
         if (syncEl && data.last_sync) {
             syncEl.textContent = data.last_sync;
         }
+        if (nextEl && data.next_matchday) {
+            const isOffseason = filePrefix === '' && data.next_matchday === 'OFFSEASON';
+            nextEl.textContent = isOffseason
+                ? (isEnglish ? "Off-season (Resumes Feb)" : "Säsongsuppehåll (Startar i feb)")
+                : data.next_matchday;
+        }
     } catch (error) {
         console.error("Fel vid inläsning av stats.json:", error);
     }
 }
+
 
 async function loadKalmanRankings() {
     const topContainer = document.getElementById('top-teams');
