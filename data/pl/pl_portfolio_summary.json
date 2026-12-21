@@ -1,15 +1,71 @@
 {
-  "last_sync": "2026-12-21",
-  "current_bankroll": 10000.0,
-  "net_profit": 0.0,
-  "total_trades": 0,
+  "last_sync": "2026-12-20",
+  "current_bankroll": 9896.65,
+  "net_profit": -103.35,
+  "total_trades": 9,
   "history": [
     {
-      "Datum": "2026-12-21",
+      "Datum": "2026-12-19",
       "Startkassa (kr)": 10000.0,
-      "Total Vinst/Förlust (kr)": 0.0,
-      "Nuvarande Kassa (kr)": 10000.0,
-      "Antal Spelade Matcher": 0
+      "Total Vinst/Förlust (kr)": -26.26,
+      "Nuvarande Kassa (kr)": 9973.74,
+      "Antal Spelade Matcher": 1
+    },
+    {
+      "Datum": "2026-12-19",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": -47.91,
+      "Nuvarande Kassa (kr)": 9952.09,
+      "Antal Spelade Matcher": 2
+    },
+    {
+      "Datum": "2026-12-19",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": -74.58,
+      "Nuvarande Kassa (kr)": 9925.42,
+      "Antal Spelade Matcher": 3
+    },
+    {
+      "Datum": "2026-12-20",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": -80.41,
+      "Nuvarande Kassa (kr)": 9919.59,
+      "Antal Spelade Matcher": 4
+    },
+    {
+      "Datum": "2026-12-20",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": -107.08,
+      "Nuvarande Kassa (kr)": 9892.92,
+      "Antal Spelade Matcher": 5
+    },
+    {
+      "Datum": "2026-12-20",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": -91.2,
+      "Nuvarande Kassa (kr)": 9908.8,
+      "Antal Spelade Matcher": 6
+    },
+    {
+      "Datum": "2026-12-20",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": -107.98,
+      "Nuvarande Kassa (kr)": 9892.02,
+      "Antal Spelade Matcher": 7
+    },
+    {
+      "Datum": "2026-12-20",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": -102.41,
+      "Nuvarande Kassa (kr)": 9897.59,
+      "Antal Spelade Matcher": 8
+    },
+    {
+      "Datum": "2026-12-20",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": -103.35,
+      "Nuvarande Kassa (kr)": 9896.65,
+      "Antal Spelade Matcher": 9
     }
   ]
 }

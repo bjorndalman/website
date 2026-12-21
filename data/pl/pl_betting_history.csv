@@ -1,11 +1,11 @@
 Datum,Match,Spel,AI Sannolikhet,Vårt Odds,Marknadsodds,Rek. Insats (kr),Status,Netto (kr)
-2026-12-19,brentford vs newcastle,Home,0.62,1.62,1.91,26.26,Placerat,0.0
-2026-12-19,leeds vs fulham,Away,0.35,2.87,4.5,21.65,Placerat,0.0
-2026-12-19,liverpool vs tottenham,Away,0.42,2.37,4.11,26.67,Placerat,0.0
-2026-12-20,brighton vs ipswich,Away,0.14,7.06,9.76,5.83,Placerat,0.0
-2026-12-20,sunderland vs crystal palace,Home,0.58,1.72,2.37,26.67,Placerat,0.0
-2026-12-20,nott'm forest vs everton,Home,0.52,1.93,2.16,13.69,Placerat,0.0
-2026-12-20,nott'm forest vs everton,Away,0.37,2.73,3.64,16.78,Placerat,0.0
-2026-12-20,arsenal vs man united,Home,0.75,1.33,1.39,14.29,Placerat,0.0
+2026-12-19,brentford vs newcastle,Home,0.62,1.62,1.91,26.26,Förlust,-26.26
+2026-12-19,leeds vs fulham,Away,0.35,2.87,4.5,21.65,Förlust,-21.65
+2026-12-19,liverpool vs tottenham,Away,0.42,2.37,4.11,26.67,Förlust,-26.67
+2026-12-20,brighton vs ipswich,Away,0.14,7.06,9.76,5.83,Förlust,-5.83
+2026-12-20,sunderland vs crystal palace,Home,0.58,1.72,2.37,26.67,Förlust,-26.67
+2026-12-20,nott'm forest vs everton,Home,0.52,1.93,2.16,13.69,Vinst,15.88
+2026-12-20,nott'm forest vs everton,Away,0.37,2.73,3.64,16.78,Förlust,-16.78
+2026-12-20,arsenal vs man united,Home,0.75,1.33,1.39,14.29,Vinst,5.57
 2026-12-21,chelsea vs aston villa,Away,0.43,2.33,3.37,25.21,Placerat,0.0
-2026-12-20,arsenal vs man united,Away,0.14,7.01,7.32,0.94,Placerat,0.0
+2026-12-20,arsenal vs man united,Away,0.14,7.01,7.32,0.94,Förlust,-0.94
