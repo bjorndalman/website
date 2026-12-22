@@ -1,1258 +1,1258 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "summary": {
     "start_capital": 100000.0,
-    "current_bankroll": 100000.0,
-    "total_bankroll": 100000.0,
-    "cash_available": 100000.0,
+    "current_bankroll": 103449.0,
+    "total_bankroll": 103449.0,
+    "cash_available": 103449.0,
     "invested": 0.0,
-    "net_profit": 0.0,
-    "profit_sek": 0.0,
-    "profit_pct": 0.0,
-    "return_pct": 0.0,
-    "max_drawdown_pct": -17.34,
-    "sharpe_ratio": 0.2
+    "net_profit": 3449.0,
+    "profit_sek": 3449.0,
+    "profit_pct": 3.45,
+    "return_pct": 3.45,
+    "max_drawdown_pct": -20.41,
+    "sharpe_ratio": 0.29
   },
   "history": [
     {
       "date": "2025-12-22",
-      "bankroll": 97980.49,
-      "profit": -2019.51
+      "bankroll": 99367.53,
+      "profit": -632.47
     },
     {
       "date": "2025-12-23",
-      "bankroll": 97907.15,
-      "profit": -2092.85
+      "bankroll": 99369.11,
+      "profit": -630.89
     },
     {
       "date": "2025-12-29",
-      "bankroll": 99252.15,
-      "profit": -747.85
+      "bankroll": 100869.71,
+      "profit": 869.71
     },
     {
       "date": "2025-12-30",
-      "bankroll": 99604.63,
-      "profit": -395.37
+      "bankroll": 101446.95,
+      "profit": 1446.95
     },
     {
       "date": "2026-01-02",
-      "bankroll": 99792.54,
-      "profit": -207.46
+      "bankroll": 101801.99,
+      "profit": 1801.99
     },
     {
       "date": "2026-01-05",
-      "bankroll": 99232.04,
-      "profit": -767.96
+      "bankroll": 101725.6,
+      "profit": 1725.6
     },
     {
       "date": "2026-01-07",
-      "bankroll": 101556.28,
-      "profit": 1556.28
+      "bankroll": 104320.72,
+      "profit": 4320.72
     },
     {
       "date": "2026-01-08",
-      "bankroll": 100093.81,
-      "profit": 93.81
+      "bankroll": 102858.25,
+      "profit": 2858.25
     },
     {
       "date": "2026-01-09",
-      "bankroll": 101047.1,
-      "profit": 1047.1
+      "bankroll": 104410.91,
+      "profit": 4410.91
     },
     {
       "date": "2026-01-12",
-      "bankroll": 100785.88,
-      "profit": 785.88
+      "bankroll": 104443.61,
+      "profit": 4443.61
     },
     {
       "date": "2026-01-13",
-      "bankroll": 101213.14,
-      "profit": 1213.14
+      "bankroll": 104974.6,
+      "profit": 4974.6
     },
     {
       "date": "2026-01-14",
-      "bankroll": 101332.44,
-      "profit": 1332.44
+      "bankroll": 105341.72,
+      "profit": 5341.72
     },
     {
       "date": "2026-01-15",
-      "bankroll": 103761.88,
-      "profit": 3761.88
+      "bankroll": 107915.24,
+      "profit": 7915.24
     },
     {
       "date": "2026-01-16",
-      "bankroll": 103775.33,
-      "profit": 3775.33
+      "bankroll": 107260.16,
+      "profit": 7260.16
     },
     {
       "date": "2026-01-19",
-      "bankroll": 99884.41,
-      "profit": -115.59
+      "bankroll": 103703.51,
+      "profit": 3703.51
     },
     {
       "date": "2026-01-20",
-      "bankroll": 99040.54,
-      "profit": -959.46
+      "bankroll": 103026.77,
+      "profit": 3026.77
     },
     {
       "date": "2026-01-21",
-      "bankroll": 100002.75,
-      "profit": 2.75
+      "bankroll": 104271.37,
+      "profit": 4271.37
     },
     {
       "date": "2026-01-22",
-      "bankroll": 101049.58,
-      "profit": 1049.58
+      "bankroll": 105110.73,
+      "profit": 5110.73
     },
     {
       "date": "2026-01-23",
-      "bankroll": 100865.35,
-      "profit": 865.35
+      "bankroll": 105387.55,
+      "profit": 5387.55
     },
     {
       "date": "2026-01-26",
-      "bankroll": 101121.26,
-      "profit": 1121.26
+      "bankroll": 106404.2,
+      "profit": 6404.2
     },
     {
       "date": "2026-01-27",
-      "bankroll": 100919.92,
-      "profit": 919.92
+      "bankroll": 106001.15,
+      "profit": 6001.15
     },
     {
       "date": "2026-01-28",
-      "bankroll": 101112.3,
-      "profit": 1112.3
+      "bankroll": 106406.77,
+      "profit": 6406.77
     },
     {
       "date": "2026-01-29",
-      "bankroll": 100431.38,
-      "profit": 431.38
+      "bankroll": 106273.35,
+      "profit": 6273.35
     },
     {
       "date": "2026-01-30",
-      "bankroll": 103013.78,
-      "profit": 3013.78
+      "bankroll": 108066.2,
+      "profit": 8066.2
     },
     {
       "date": "2026-02-02",
-      "bankroll": 105435.3,
-      "profit": 5435.3
+      "bankroll": 110516.53,
+      "profit": 10516.53
     },
     {
       "date": "2026-02-03",
-      "bankroll": 106093.58,
-      "profit": 6093.58
+      "bankroll": 112125.73,
+      "profit": 12125.73
     },
     {
       "date": "2026-02-04",
-      "bankroll": 108017.44,
-      "profit": 8017.44
+      "bankroll": 113467.52,
+      "profit": 13467.52
     },
     {
       "date": "2026-02-05",
-      "bankroll": 107652.42,
-      "profit": 7652.42
+      "bankroll": 112330.23,
+      "profit": 12330.23
     },
     {
       "date": "2026-02-06",
-      "bankroll": 108750.81,
-      "profit": 8750.81
+      "bankroll": 113751.36,
+      "profit": 13751.36
     },
     {
       "date": "2026-02-09",
-      "bankroll": 109307.59,
-      "profit": 9307.59
+      "bankroll": 114947.85,
+      "profit": 14947.85
     },
     {
       "date": "2026-02-10",
-      "bankroll": 110685.0,
-      "profit": 10685.0
+      "bankroll": 116227.29,
+      "profit": 16227.29
     },
     {
       "date": "2026-02-11",
-      "bankroll": 110692.2,
-      "profit": 10692.2
+      "bankroll": 116730.12,
+      "profit": 16730.12
     },
     {
       "date": "2026-02-12",
-      "bankroll": 110114.27,
-      "profit": 10114.27
+      "bankroll": 115731.48,
+      "profit": 15731.48
     },
     {
       "date": "2026-02-13",
-      "bankroll": 108333.17,
-      "profit": 8333.17
+      "bankroll": 114065.64,
+      "profit": 14065.64
     },
     {
       "date": "2026-02-16",
-      "bankroll": 107896.54,
-      "profit": 7896.54
+      "bankroll": 113519.51,
+      "profit": 13519.51
     },
     {
       "date": "2026-02-17",
-      "bankroll": 108286.82,
-      "profit": 8286.82
+      "bankroll": 113391.1,
+      "profit": 13391.1
     },
     {
       "date": "2026-02-18",
-      "bankroll": 108267.13,
-      "profit": 8267.13
+      "bankroll": 114207.07,
+      "profit": 14207.07
     },
     {
       "date": "2026-02-19",
-      "bankroll": 108066.43,
-      "profit": 8066.43
+      "bankroll": 113804.66,
+      "profit": 13804.66
     },
     {
       "date": "2026-02-20",
-      "bankroll": 107861.0,
-      "profit": 7861.0
+      "bankroll": 113887.39,
+      "profit": 13887.39
     },
     {
       "date": "2026-02-23",
-      "bankroll": 106972.13,
-      "profit": 6972.13
+      "bankroll": 113355.84,
+      "profit": 13355.84
     },
     {
       "date": "2026-02-24",
-      "bankroll": 108146.62,
-      "profit": 8146.62
+      "bankroll": 115331.41,
+      "profit": 15331.41
     },
     {
       "date": "2026-02-25",
-      "bankroll": 108266.43,
-      "profit": 8266.43
+      "bankroll": 116085.18,
+      "profit": 16085.18
     },
     {
       "date": "2026-02-26",
-      "bankroll": 108867.51,
-      "profit": 8867.51
+      "bankroll": 116023.49,
+      "profit": 16023.49
     },
     {
       "date": "2026-02-27",
-      "bankroll": 109351.49,
-      "profit": 9351.49
+      "bankroll": 117020.4,
+      "profit": 17020.4
     },
     {
       "date": "2026-03-02",
-      "bankroll": 105704.33,
-      "profit": 5704.33
+      "bankroll": 112600.96,
+      "profit": 12600.96
     },
     {
       "date": "2026-03-03",
-      "bankroll": 102183.77,
-      "profit": 2183.77
+      "bankroll": 107927.76,
+      "profit": 7927.76
     },
     {
       "date": "2026-03-04",
-      "bankroll": 103618.9,
-      "profit": 3618.9
+      "bankroll": 109835.48,
+      "profit": 9835.48
     },
     {
       "date": "2026-03-05",
-      "bankroll": 102997.84,
-      "profit": 2997.84
+      "bankroll": 108672.67,
+      "profit": 8672.67
     },
     {
       "date": "2026-03-06",
-      "bankroll": 101330.33,
-      "profit": 1330.33
+      "bankroll": 106474.96,
+      "profit": 6474.96
     },
     {
       "date": "2026-03-09",
-      "bankroll": 97690.74,
-      "profit": -2309.26
+      "bankroll": 102506.87,
+      "profit": 2506.87
     },
     {
       "date": "2026-03-10",
-      "bankroll": 101010.62,
-      "profit": 1010.62
+      "bankroll": 106939.04,
+      "profit": 6939.04
     },
     {
       "date": "2026-03-11",
-      "bankroll": 100017.27,
-      "profit": 17.27
+      "bankroll": 105749.74,
+      "profit": 5749.74
     },
     {
       "date": "2026-03-12",
-      "bankroll": 99502.75,
-      "profit": -497.25
+      "bankroll": 105016.22,
+      "profit": 5016.22
     },
     {
       "date": "2026-03-13",
-      "bankroll": 97480.26,
-      "profit": -2519.74
+      "bankroll": 102446.23,
+      "profit": 2446.23
     },
     {
       "date": "2026-03-16",
-      "bankroll": 97877.05,
-      "profit": -2122.95
+      "bankroll": 102871.84,
+      "profit": 2871.84
     },
     {
       "date": "2026-03-17",
-      "bankroll": 98029.81,
-      "profit": -1970.19
+      "bankroll": 102949.67,
+      "profit": 2949.67
     },
     {
       "date": "2026-03-18",
-      "bankroll": 97576.06,
-      "profit": -2423.94
+      "bankroll": 102190.48,
+      "profit": 2190.48
     },
     {
       "date": "2026-03-19",
-      "bankroll": 93896.66,
-      "profit": -6103.34
+      "bankroll": 96995.36,
+      "profit": -3004.64
     },
     {
       "date": "2026-03-20",
-      "bankroll": 92605.14,
-      "profit": -7394.86
+      "bankroll": 95162.1,
+      "profit": -4837.9
     },
     {
       "date": "2026-03-23",
-      "bankroll": 93797.94,
-      "profit": -6202.06
+      "bankroll": 96954.27,
+      "profit": -3045.73
     },
     {
       "date": "2026-03-24",
-      "bankroll": 94113.64,
-      "profit": -5886.36
+      "bankroll": 97581.18,
+      "profit": -2418.82
     },
     {
       "date": "2026-03-25",
-      "bankroll": 95786.06,
-      "profit": -4213.94
+      "bankroll": 99691.61,
+      "profit": -308.39
     },
     {
       "date": "2026-03-26",
-      "bankroll": 95192.43,
-      "profit": -4807.57
+      "bankroll": 95738.04,
+      "profit": -4261.96
     },
     {
       "date": "2026-03-27",
-      "bankroll": 93745.58,
-      "profit": -6254.42
+      "bankroll": 94219.15,
+      "profit": -5780.85
     },
     {
       "date": "2026-03-30",
-      "bankroll": 93497.18,
-      "profit": -6502.82
+      "bankroll": 93864.13,
+      "profit": -6135.87
     },
     {
       "date": "2026-03-31",
-      "bankroll": 95046.0,
-      "profit": -4954.0
+      "bankroll": 96038.25,
+      "profit": -3961.75
     },
     {
       "date": "2026-04-01",
-      "bankroll": 97805.07,
-      "profit": -2194.93
+      "bankroll": 99612.82,
+      "profit": -387.18
     },
     {
       "date": "2026-04-02",
-      "bankroll": 96517.24,
-      "profit": -3482.76
+      "bankroll": 98002.24,
+      "profit": -1997.76
     },
     {
       "date": "2026-04-07",
-      "bankroll": 96895.26,
-      "profit": -3104.74
+      "bankroll": 98455.19,
+      "profit": -1544.81
     },
     {
       "date": "2026-04-08",
-      "bankroll": 101254.32,
-      "profit": 1254.32
+      "bankroll": 103609.57,
+      "profit": 3609.57
     },
     {
       "date": "2026-04-09",
-      "bankroll": 100460.77,
-      "profit": 460.77
+      "bankroll": 102798.72,
+      "profit": 2798.72
     },
     {
       "date": "2026-04-10",
-      "bankroll": 101545.54,
-      "profit": 1545.54
+      "bankroll": 104212.0,
+      "profit": 4212.0
     },
     {
       "date": "2026-04-13",
-      "bankroll": 100803.77,
-      "profit": 803.77
+      "bankroll": 103475.99,
+      "profit": 3475.99
     },
     {
       "date": "2026-04-14",
-      "bankroll": 102144.11,
-      "profit": 2144.11
+      "bankroll": 105012.28,
+      "profit": 5012.28
     },
     {
       "date": "2026-04-15",
-      "bankroll": 101917.55,
-      "profit": 1917.55
+      "bankroll": 104733.85,
+      "profit": 4733.85
     },
     {
       "date": "2026-04-16",
-      "bankroll": 102867.76,
-      "profit": 2867.76
+      "bankroll": 105609.14,
+      "profit": 5609.14
     },
     {
       "date": "2026-04-17",
-      "bankroll": 104346.72,
-      "profit": 4346.72
+      "bankroll": 107514.57,
+      "profit": 7514.57
     },
     {
       "date": "2026-04-20",
-      "bankroll": 102823.43,
-      "profit": 2823.43
+      "bankroll": 105754.99,
+      "profit": 5754.99
     },
     {
       "date": "2026-04-21",
-      "bankroll": 101832.33,
-      "profit": 1832.33
+      "bankroll": 104406.58,
+      "profit": 4406.58
     },
     {
       "date": "2026-04-22",
-      "bankroll": 101136.79,
-      "profit": 1136.79
+      "bankroll": 103768.67,
+      "profit": 3768.67
     },
     {
       "date": "2026-04-23",
-      "bankroll": 101898.72,
-      "profit": 1898.72
+      "bankroll": 104761.13,
+      "profit": 4761.13
     },
     {
       "date": "2026-04-24",
-      "bankroll": 97108.54,
-      "profit": -2891.46
+      "bankroll": 99406.15,
+      "profit": -593.85
     },
     {
       "date": "2026-04-27",
-      "bankroll": 97117.79,
-      "profit": -2882.21
+      "bankroll": 98914.01,
+      "profit": -1085.99
     },
     {
       "date": "2026-04-28",
-      "bankroll": 96915.46,
-      "profit": -3084.54
+      "bankroll": 98265.03,
+      "profit": -1734.97
     },
     {
       "date": "2026-04-29",
-      "bankroll": 96725.56,
-      "profit": -3274.44
+      "bankroll": 97836.45,
+      "profit": -2163.55
     },
     {
       "date": "2026-04-30",
-      "bankroll": 97455.9,
-      "profit": -2544.1
+      "bankroll": 98599.21,
+      "profit": -1400.79
     },
     {
       "date": "2026-05-04",
-      "bankroll": 97001.43,
-      "profit": -2998.57
+      "bankroll": 98041.6,
+      "profit": -1958.4
     },
     {
       "date": "2026-05-05",
-      "bankroll": 98351.8,
-      "profit": -1648.2
+      "bankroll": 99786.83,
+      "profit": -213.17
     },
     {
       "date": "2026-05-06",
-      "bankroll": 102058.78,
-      "profit": 2058.78
+      "bankroll": 104536.92,
+      "profit": 4536.92
     },
     {
       "date": "2026-05-07",
-      "bankroll": 100271.56,
-      "profit": 271.56
+      "bankroll": 103009.01,
+      "profit": 3009.01
     },
     {
       "date": "2026-05-08",
-      "bankroll": 99100.35,
-      "profit": -899.65
+      "bankroll": 101207.22,
+      "profit": 1207.22
     },
     {
       "date": "2026-05-11",
-      "bankroll": 98302.13,
-      "profit": -1697.87
+      "bankroll": 100915.82,
+      "profit": 915.82
     },
     {
       "date": "2026-05-12",
-      "bankroll": 97068.67,
-      "profit": -2931.33
+      "bankroll": 99446.62,
+      "profit": -553.38
     },
     {
       "date": "2026-05-13",
-      "bankroll": 96949.2,
-      "profit": -3050.8
+      "bankroll": 100022.57,
+      "profit": 22.57
     },
     {
       "date": "2026-05-15",
-      "bankroll": 96572.48,
-      "profit": -3427.52
+      "bankroll": 98750.07,
+      "profit": -1249.93
     },
     {
       "date": "2026-05-18",
-      "bankroll": 97669.7,
-      "profit": -2330.3
+      "bankroll": 99540.83,
+      "profit": -459.17
     },
     {
       "date": "2026-05-19",
-      "bankroll": 91503.56,
-      "profit": -8496.44
+      "bankroll": 93138.96,
+      "profit": -6861.04
     },
     {
       "date": "2026-05-20",
-      "bankroll": 92450.53,
-      "profit": -7549.47
+      "bankroll": 94834.38,
+      "profit": -5165.62
     },
     {
       "date": "2026-05-21",
-      "bankroll": 93155.97,
-      "profit": -6844.03
+      "bankroll": 95828.6,
+      "profit": -4171.4
     },
     {
       "date": "2026-05-22",
-      "bankroll": 94462.16,
-      "profit": -5537.84
+      "bankroll": 97240.87,
+      "profit": -2759.13
     },
     {
       "date": "2026-05-25",
-      "bankroll": 96269.81,
-      "profit": -3730.19
+      "bankroll": 99690.88,
+      "profit": -309.12
     },
     {
       "date": "2026-05-26",
-      "bankroll": 95392.1,
-      "profit": -4607.9
+      "bankroll": 98907.47,
+      "profit": -1092.53
     },
     {
       "date": "2026-05-27",
-      "bankroll": 94952.02,
-      "profit": -5047.98
+      "bankroll": 98432.03,
+      "profit": -1567.97
     },
     {
       "date": "2026-05-28",
-      "bankroll": 93621.72,
-      "profit": -6378.28
+      "bankroll": 97502.47,
+      "profit": -2497.53
     },
     {
       "date": "2026-05-29",
-      "bankroll": 93994.92,
-      "profit": -6005.08
+      "bankroll": 97958.19,
+      "profit": -2041.81
     },
     {
       "date": "2026-06-01",
-      "bankroll": 92783.68,
-      "profit": -7216.32
+      "bankroll": 96646.75,
+      "profit": -3353.25
     },
     {
       "date": "2026-06-02",
-      "bankroll": 95023.32,
-      "profit": -4976.68
+      "bankroll": 99640.75,
+      "profit": -359.25
     },
     {
       "date": "2026-06-03",
-      "bankroll": 95416.57,
-      "profit": -4583.43
+      "bankroll": 99527.17,
+      "profit": -472.83
     },
     {
       "date": "2026-06-04",
-      "bankroll": 96043.71,
-      "profit": -3956.29
+      "bankroll": 99830.17,
+      "profit": -169.83
     },
     {
       "date": "2026-06-05",
-      "bankroll": 95826.88,
-      "profit": -4173.12
+      "bankroll": 98894.35,
+      "profit": -1105.65
     },
     {
       "date": "2026-06-08",
-      "bankroll": 95381.19,
-      "profit": -4618.81
+      "bankroll": 98254.19,
+      "profit": -1745.81
     },
     {
       "date": "2026-06-09",
-      "bankroll": 94116.02,
-      "profit": -5883.98
+      "bankroll": 96305.39,
+      "profit": -3694.61
     },
     {
       "date": "2026-06-10",
-      "bankroll": 93212.63,
-      "profit": -6787.37
+      "bankroll": 95001.26,
+      "profit": -4998.74
     },
     {
       "date": "2026-06-11",
-      "bankroll": 93850.99,
-      "profit": -6149.01
+      "bankroll": 96063.94,
+      "profit": -3936.06
     },
     {
       "date": "2026-06-12",
-      "bankroll": 95532.5,
-      "profit": -4467.5
+      "bankroll": 98252.27,
+      "profit": -1747.73
     },
     {
       "date": "2026-06-15",
-      "bankroll": 95551.04,
-      "profit": -4448.96
+      "bankroll": 99384.65,
+      "profit": -615.35
     },
     {
       "date": "2026-06-16",
-      "bankroll": 95208.86,
-      "profit": -4791.14
+      "bankroll": 99189.81,
+      "profit": -810.19
     },
     {
       "date": "2026-06-17",
-      "bankroll": 95431.12,
-      "profit": -4568.88
+      "bankroll": 99636.01,
+      "profit": -363.99
     },
     {
       "date": "2026-06-18",
-      "bankroll": 96325.8,
-      "profit": -3674.2
+      "bankroll": 100088.69,
+      "profit": 88.69
     },
     {
       "date": "2026-06-22",
-      "bankroll": 96436.45,
-      "profit": -3563.55
+      "bankroll": 100158.09,
+      "profit": 158.09
     },
     {
       "date": "2026-06-23",
-      "bankroll": 94826.3,
-      "profit": -5173.7
+      "bankroll": 98029.32,
+      "profit": -1970.68
     },
     {
       "date": "2026-06-24",
-      "bankroll": 95102.67,
-      "profit": -4897.33
+      "bankroll": 97728.15,
+      "profit": -2271.85
     },
     {
       "date": "2026-06-25",
-      "bankroll": 96353.38,
-      "profit": -3646.62
+      "bankroll": 99308.88,
+      "profit": -691.12
     },
     {
       "date": "2026-06-26",
-      "bankroll": 95062.25,
-      "profit": -4937.75
+      "bankroll": 97882.21,
+      "profit": -2117.79
     },
     {
       "date": "2026-06-29",
-      "bankroll": 95415.95,
-      "profit": -4584.05
+      "bankroll": 98141.62,
+      "profit": -1858.38
     },
     {
       "date": "2026-06-30",
-      "bankroll": 96647.18,
-      "profit": -3352.82
+      "bankroll": 99755.91,
+      "profit": -244.09
     },
     {
       "date": "2026-07-01",
-      "bankroll": 95931.94,
-      "profit": -4068.06
+      "bankroll": 98869.76,
+      "profit": -1130.24
     },
     {
       "date": "2026-07-02",
-      "bankroll": 96219.26,
-      "profit": -3780.74
+      "bankroll": 98691.52,
+      "profit": -1308.48
     },
     {
       "date": "2026-07-03",
-      "bankroll": 97624.97,
-      "profit": -2375.03
+      "bankroll": 100167.94,
+      "profit": 167.94
     },
     {
       "date": "2026-07-06",
-      "bankroll": 96677.61,
-      "profit": -3322.39
+      "bankroll": 99356.13,
+      "profit": -643.87
     },
     {
       "date": "2026-07-07",
-      "bankroll": 95415.22,
-      "profit": -4584.78
+      "bankroll": 97946.41,
+      "profit": -2053.59
     },
     {
       "date": "2026-07-08",
-      "bankroll": 92895.52,
-      "profit": -7104.48
+      "bankroll": 94622.26,
+      "profit": -5377.74
     },
     {
       "date": "2026-07-09",
-      "bankroll": 94636.9,
-      "profit": -5363.1
+      "bankroll": 97014.86,
+      "profit": -2985.14
     },
     {
       "date": "2026-07-10",
-      "bankroll": 94587.27,
-      "profit": -5412.73
+      "bankroll": 96906.3,
+      "profit": -3093.7
     },
     {
       "date": "2026-07-13",
-      "bankroll": 95042.94,
-      "profit": -4957.06
+      "bankroll": 97185.17,
+      "profit": -2814.83
     },
     {
       "date": "2026-07-14",
-      "bankroll": 94383.78,
-      "profit": -5616.22
+      "bankroll": 97044.62,
+      "profit": -2955.38
     },
     {
       "date": "2026-07-15",
-      "bankroll": 94124.24,
-      "profit": -5875.76
+      "bankroll": 96390.22,
+      "profit": -3609.78
     },
     {
       "date": "2026-07-16",
-      "bankroll": 93490.06,
-      "profit": -6509.94
+      "bankroll": 95614.61,
+      "profit": -4385.39
     },
     {
       "date": "2026-07-17",
-      "bankroll": 92482.54,
-      "profit": -7517.46
+      "bankroll": 94341.89,
+      "profit": -5658.11
     },
     {
       "date": "2026-07-20",
-      "bankroll": 91993.4,
-      "profit": -8006.6
+      "bankroll": 93894.0,
+      "profit": -6106.0
     },
     {
       "date": "2026-07-21",
-      "bankroll": 92289.87,
-      "profit": -7710.13
+      "bankroll": 93335.93,
+      "profit": -6664.07
     },
     {
       "date": "2026-07-22",
-      "bankroll": 93341.61,
-      "profit": -6658.39
+      "bankroll": 94962.28,
+      "profit": -5037.72
     },
     {
       "date": "2026-07-23",
-      "bankroll": 92332.43,
-      "profit": -7667.57
+      "bankroll": 93337.24,
+      "profit": -6662.76
     },
     {
       "date": "2026-07-24",
-      "bankroll": 93389.27,
-      "profit": -6610.73
+      "bankroll": 94570.88,
+      "profit": -5429.12
     },
     {
       "date": "2026-07-27",
-      "bankroll": 94723.46,
-      "profit": -5276.54
+      "bankroll": 95684.07,
+      "profit": -4315.93
     },
     {
       "date": "2026-07-28",
-      "bankroll": 95209.16,
-      "profit": -4790.84
+      "bankroll": 95922.25,
+      "profit": -4077.75
     },
     {
       "date": "2026-07-29",
-      "bankroll": 96679.95,
-      "profit": -3320.05
+      "bankroll": 97325.27,
+      "profit": -2674.73
     },
     {
       "date": "2026-07-30",
-      "bankroll": 96772.4,
-      "profit": -3227.6
+      "bankroll": 97733.01,
+      "profit": -2266.99
     },
     {
       "date": "2026-07-31",
-      "bankroll": 96625.72,
-      "profit": -3374.28
+      "bankroll": 97671.79,
+      "profit": -2328.21
     },
     {
       "date": "2026-08-03",
-      "bankroll": 97887.05,
-      "profit": -2112.95
+      "bankroll": 98903.65,
+      "profit": -1096.35
     },
     {
       "date": "2026-08-04",
-      "bankroll": 99642.09,
-      "profit": -357.91
+      "bankroll": 101365.89,
+      "profit": 1365.89
     },
     {
       "date": "2026-08-05",
-      "bankroll": 99672.01,
-      "profit": -327.99
+      "bankroll": 101761.2,
+      "profit": 1761.2
     },
     {
       "date": "2026-08-06",
-      "bankroll": 99621.04,
-      "profit": -378.96
+      "bankroll": 101592.36,
+      "profit": 1592.36
     },
     {
       "date": "2026-08-07",
-      "bankroll": 99376.87,
-      "profit": -623.13
+      "bankroll": 101707.68,
+      "profit": 1707.68
     },
     {
       "date": "2026-08-10",
-      "bankroll": 99078.98,
-      "profit": -921.02
+      "bankroll": 101592.49,
+      "profit": 1592.49
     },
     {
       "date": "2026-08-11",
-      "bankroll": 98921.79,
-      "profit": -1078.21
+      "bankroll": 101529.59,
+      "profit": 1529.59
     },
     {
       "date": "2026-08-12",
-      "bankroll": 98380.27,
-      "profit": -1619.73
+      "bankroll": 101259.16,
+      "profit": 1259.16
     },
     {
       "date": "2026-08-13",
-      "bankroll": 98415.55,
-      "profit": -1584.45
+      "bankroll": 100964.41,
+      "profit": 964.41
     },
     {
       "date": "2026-08-14",
-      "bankroll": 98456.71,
-      "profit": -1543.29
+      "bankroll": 100923.07,
+      "profit": 923.07
     },
     {
       "date": "2026-08-17",
-      "bankroll": 97949.84,
-      "profit": -2050.16
+      "bankroll": 100545.85,
+      "profit": 545.85
     },
     {
       "date": "2026-08-18",
-      "bankroll": 97587.5,
-      "profit": -2412.5
+      "bankroll": 99853.48,
+      "profit": -146.52
     },
     {
       "date": "2026-08-19",
-      "bankroll": 97986.16,
-      "profit": -2013.84
+      "bankroll": 100723.61,
+      "profit": 723.61
     },
     {
       "date": "2026-08-20",
-      "bankroll": 98607.98,
-      "profit": -1392.02
+      "bankroll": 101498.66,
+      "profit": 1498.66
     },
     {
       "date": "2026-08-21",
-      "bankroll": 99991.68,
-      "profit": -8.32
+      "bankroll": 103654.38,
+      "profit": 3654.38
     },
     {
       "date": "2026-08-24",
-      "bankroll": 100268.16,
-      "profit": 268.16
+      "bankroll": 104036.95,
+      "profit": 4036.95
     },
     {
       "date": "2026-08-25",
-      "bankroll": 101502.1,
-      "profit": 1502.1
+      "bankroll": 105435.89,
+      "profit": 5435.89
     },
     {
       "date": "2026-08-26",
-      "bankroll": 101061.0,
-      "profit": 1061.0
+      "bankroll": 105248.21,
+      "profit": 5248.21
     },
     {
       "date": "2026-08-27",
-      "bankroll": 101075.41,
-      "profit": 1075.41
+      "bankroll": 104773.47,
+      "profit": 4773.47
     },
     {
       "date": "2026-08-28",
-      "bankroll": 101540.22,
-      "profit": 1540.22
+      "bankroll": 105426.87,
+      "profit": 5426.87
     },
     {
       "date": "2026-08-31",
-      "bankroll": 100588.95,
-      "profit": 588.95
+      "bankroll": 104222.19,
+      "profit": 4222.19
     },
     {
       "date": "2026-09-01",
-      "bankroll": 99018.58,
-      "profit": -981.42
+      "bankroll": 102256.97,
+      "profit": 2256.97
     },
     {
       "date": "2026-09-02",
-      "bankroll": 98451.43,
-      "profit": -1548.57
+      "bankroll": 101442.3,
+      "profit": 1442.3
     },
     {
       "date": "2026-09-03",
-      "bankroll": 99746.65,
-      "profit": -253.35
+      "bankroll": 102931.99,
+      "profit": 2931.99
     },
     {
       "date": "2026-09-04",
-      "bankroll": 100190.78,
-      "profit": 190.78
+      "bankroll": 103323.09,
+      "profit": 3323.09
     },
     {
       "date": "2026-09-07",
-      "bankroll": 100423.99,
-      "profit": 423.99
+      "bankroll": 103627.02,
+      "profit": 3627.02
     },
     {
       "date": "2026-09-08",
-      "bankroll": 100794.19,
-      "profit": 794.19
+      "bankroll": 105022.65,
+      "profit": 5022.65
     },
     {
       "date": "2026-09-09",
-      "bankroll": 99398.97,
-      "profit": -601.03
+      "bankroll": 103226.69,
+      "profit": 3226.69
     },
     {
       "date": "2026-09-10",
-      "bankroll": 98166.5,
-      "profit": -1833.5
+      "bankroll": 101275.23,
+      "profit": 1275.23
     },
     {
       "date": "2026-09-11",
-      "bankroll": 98828.52,
-      "profit": -1171.48
+      "bankroll": 102031.54,
+      "profit": 2031.54
     },
     {
       "date": "2026-09-14",
-      "bankroll": 97653.38,
-      "profit": -2346.62
+      "bankroll": 100137.42,
+      "profit": 137.42
     },
     {
       "date": "2026-09-15",
-      "bankroll": 97522.12,
-      "profit": -2477.88
+      "bankroll": 99699.7,
+      "profit": -300.3
     },
     {
       "date": "2026-09-16",
-      "bankroll": 98446.48,
-      "profit": -1553.52
+      "bankroll": 100836.23,
+      "profit": 836.23
     },
     {
       "date": "2026-09-17",
-      "bankroll": 99212.07,
-      "profit": -787.93
+      "bankroll": 102102.75,
+      "profit": 2102.75
     },
     {
       "date": "2026-09-18",
-      "bankroll": 97586.91,
-      "profit": -2413.09
+      "bankroll": 100241.86,
+      "profit": 241.86
     },
     {
       "date": "2026-09-21",
-      "bankroll": 98850.46,
-      "profit": -1149.54
+      "bankroll": 101599.69,
+      "profit": 1599.69
     },
     {
       "date": "2026-09-22",
-      "bankroll": 100325.94,
-      "profit": 325.94
+      "bankroll": 103216.62,
+      "profit": 3216.62
     },
     {
       "date": "2026-09-23",
-      "bankroll": 99458.36,
-      "profit": -541.64
+      "bankroll": 102030.8,
+      "profit": 2030.8
     },
     {
       "date": "2026-09-24",
-      "bankroll": 97824.98,
-      "profit": -2175.02
+      "bankroll": 100085.07,
+      "profit": 85.07
     },
     {
       "date": "2026-09-25",
-      "bankroll": 98541.31,
-      "profit": -1458.69
+      "bankroll": 100889.8,
+      "profit": 889.8
     },
     {
       "date": "2026-09-28",
-      "bankroll": 98292.88,
-      "profit": -1707.12
+      "bankroll": 100275.98,
+      "profit": 275.98
     },
     {
       "date": "2026-09-29",
-      "bankroll": 98103.98,
-      "profit": -1896.02
+      "bankroll": 99981.01,
+      "profit": -18.99
     },
     {
       "date": "2026-09-30",
-      "bankroll": 97857.75,
-      "profit": -2142.25
+      "bankroll": 99988.19,
+      "profit": -11.81
     },
     {
       "date": "2026-10-01",
-      "bankroll": 96276.59,
-      "profit": -3723.41
+      "bankroll": 98035.75,
+      "profit": -1964.25
     },
     {
       "date": "2026-10-02",
-      "bankroll": 97283.34,
-      "profit": -2716.66
+      "bankroll": 99590.58,
+      "profit": -409.42
     },
     {
       "date": "2026-10-05",
-      "bankroll": 97255.38,
-      "profit": -2744.62
+      "bankroll": 99692.28,
+      "profit": -307.72
     },
     {
       "date": "2026-10-06",
-      "bankroll": 98329.15,
-      "profit": -1670.85
+      "bankroll": 100854.44,
+      "profit": 854.44
     },
     {
       "date": "2026-10-07",
-      "bankroll": 97357.37,
-      "profit": -2642.63
+      "bankroll": 99835.51,
+      "profit": -164.49
     },
     {
       "date": "2026-10-08",
-      "bankroll": 96656.11,
-      "profit": -3343.89
+      "bankroll": 99016.39,
+      "profit": -983.61
     },
     {
       "date": "2026-10-09",
-      "bankroll": 98571.21,
-      "profit": -1428.79
+      "bankroll": 101662.26,
+      "profit": 1662.26
     },
     {
       "date": "2026-10-12",
-      "bankroll": 99123.22,
-      "profit": -876.78
+      "bankroll": 102279.1,
+      "profit": 2279.1
     },
     {
       "date": "2026-10-13",
-      "bankroll": 99893.54,
-      "profit": -106.46
+      "bankroll": 103031.73,
+      "profit": 3031.73
     },
     {
       "date": "2026-10-14",
-      "bankroll": 99891.15,
-      "profit": -108.85
+      "bankroll": 102593.25,
+      "profit": 2593.25
     },
     {
       "date": "2026-10-15",
-      "bankroll": 98510.4,
-      "profit": -1489.6
+      "bankroll": 101071.05,
+      "profit": 1071.05
     },
     {
       "date": "2026-10-16",
-      "bankroll": 99699.37,
-      "profit": -300.63
+      "bankroll": 102419.14,
+      "profit": 2419.14
     },
     {
       "date": "2026-10-19",
-      "bankroll": 99070.78,
-      "profit": -929.22
+      "bankroll": 101236.58,
+      "profit": 1236.58
     },
     {
       "date": "2026-10-20",
-      "bankroll": 98580.63,
-      "profit": -1419.37
+      "bankroll": 100705.18,
+      "profit": 705.18
     },
     {
       "date": "2026-10-21",
-      "bankroll": 98796.65,
-      "profit": -1203.35
+      "bankroll": 100773.86,
+      "profit": 773.86
     },
     {
       "date": "2026-10-22",
-      "bankroll": 96376.1,
-      "profit": -3623.9
+      "bankroll": 97451.63,
+      "profit": -2548.37
     },
     {
       "date": "2026-10-23",
-      "bankroll": 97777.27,
-      "profit": -2222.73
+      "bankroll": 99011.92,
+      "profit": -988.08
     },
     {
       "date": "2026-10-26",
-      "bankroll": 99101.63,
-      "profit": -898.37
+      "bankroll": 100683.99,
+      "profit": 683.99
     },
     {
       "date": "2026-10-27",
-      "bankroll": 99762.61,
-      "profit": -237.39
+      "bankroll": 101716.25,
+      "profit": 1716.25
     },
     {
       "date": "2026-10-28",
-      "bankroll": 100436.45,
-      "profit": 436.45
+      "bankroll": 102136.68,
+      "profit": 2136.68
     },
     {
       "date": "2026-10-29",
-      "bankroll": 100958.81,
-      "profit": 958.81
+      "bankroll": 102947.81,
+      "profit": 2947.81
     },
     {
       "date": "2026-10-30",
-      "bankroll": 101053.06,
-      "profit": 1053.06
+      "bankroll": 102779.8,
+      "profit": 2779.8
     },
     {
       "date": "2026-11-02",
-      "bankroll": 102033.42,
-      "profit": 2033.42
+      "bankroll": 104234.58,
+      "profit": 4234.58
     },
     {
       "date": "2026-11-03",
-      "bankroll": 102078.88,
-      "profit": 2078.88
+      "bankroll": 103773.22,
+      "profit": 3773.22
     },
     {
       "date": "2026-11-04",
-      "bankroll": 103477.66,
-      "profit": 3477.66
+      "bankroll": 105543.27,
+      "profit": 5543.27
     },
     {
       "date": "2026-11-05",
-      "bankroll": 103325.0,
-      "profit": 3325.0
+      "bankroll": 105278.64,
+      "profit": 5278.64
     },
     {
       "date": "2026-11-06",
-      "bankroll": 102173.32,
-      "profit": 2173.32
+      "bankroll": 104003.2,
+      "profit": 4003.2
     },
     {
       "date": "2026-11-09",
-      "bankroll": 103080.26,
-      "profit": 3080.26
+      "bankroll": 105393.39,
+      "profit": 5393.39
     },
     {
       "date": "2026-11-10",
-      "bankroll": 103587.44,
-      "profit": 3587.44
+      "bankroll": 105765.03,
+      "profit": 5765.03
     },
     {
       "date": "2026-11-11",
-      "bankroll": 104279.63,
-      "profit": 4279.63
+      "bankroll": 106651.69,
+      "profit": 6651.69
     },
     {
       "date": "2026-11-12",
-      "bankroll": 104428.63,
-      "profit": 4428.63
+      "bankroll": 106435.31,
+      "profit": 6435.31
     },
     {
       "date": "2026-11-13",
-      "bankroll": 104602.76,
-      "profit": 4602.76
+      "bankroll": 106344.24,
+      "profit": 6344.24
     },
     {
       "date": "2026-11-16",
-      "bankroll": 104025.68,
-      "profit": 4025.68
+      "bankroll": 105407.66,
+      "profit": 5407.66
     },
     {
       "date": "2026-11-17",
-      "bankroll": 102189.35,
-      "profit": 2189.35
+      "bankroll": 103335.6,
+      "profit": 3335.6
     },
     {
       "date": "2026-11-18",
-      "bankroll": 101223.37,
-      "profit": 1223.37
+      "bankroll": 101809.75,
+      "profit": 1809.75
     },
     {
       "date": "2026-11-19",
-      "bankroll": 101381.22,
-      "profit": 1381.22
+      "bankroll": 101970.56,
+      "profit": 1970.56
     },
     {
       "date": "2026-11-20",
-      "bankroll": 98707.55,
-      "profit": -1292.45
+      "bankroll": 98860.78,
+      "profit": -1139.22
     },
     {
       "date": "2026-11-23",
-      "bankroll": 101283.3,
-      "profit": 1283.3
+      "bankroll": 102146.67,
+      "profit": 2146.67
     },
     {
       "date": "2026-11-24",
-      "bankroll": 99842.58,
-      "profit": -157.42
+      "bankroll": 100104.84,
+      "profit": 104.84
     },
     {
       "date": "2026-11-25",
-      "bankroll": 99306.15,
-      "profit": -693.85
+      "bankroll": 99477.05,
+      "profit": -522.95
     },
     {
       "date": "2026-11-26",
-      "bankroll": 101468.62,
-      "profit": 1468.62
+      "bankroll": 102096.26,
+      "profit": 2096.26
     },
     {
       "date": "2026-11-27",
-      "bankroll": 102615.99,
-      "profit": 2615.99
+      "bankroll": 103732.77,
+      "profit": 3732.77
     },
     {
       "date": "2026-11-30",
-      "bankroll": 102348.98,
-      "profit": 2348.98
+      "bankroll": 103842.94,
+      "profit": 3842.94
     },
     {
       "date": "2026-12-01",
-      "bankroll": 102500.49,
-      "profit": 2500.49
+      "bankroll": 104065.17,
+      "profit": 4065.17
     },
     {
       "date": "2026-12-02",
-      "bankroll": 103011.94,
-      "profit": 3011.94
+      "bankroll": 104771.1,
+      "profit": 4771.1
     },
     {
       "date": "2026-12-03",
-      "bankroll": 103790.26,
-      "profit": 3790.26
+      "bankroll": 105608.35,
+      "profit": 5608.35
     },
     {
       "date": "2026-12-04",
-      "bankroll": 103405.38,
-      "profit": 3405.38
+      "bankroll": 105126.24,
+      "profit": 5126.24
     },
     {
       "date": "2026-12-07",
-      "bankroll": 103511.08,
-      "profit": 3511.08
+      "bankroll": 105167.11,
+      "profit": 5167.11
     },
     {
       "date": "2026-12-08",
-      "bankroll": 103122.62,
-      "profit": 3122.62
+      "bankroll": 104095.02,
+      "profit": 4095.02
     },
     {
       "date": "2026-12-09",
-      "bankroll": 103666.37,
-      "profit": 3666.37
+      "bankroll": 104565.11,
+      "profit": 4565.11
     },
     {
       "date": "2026-12-10",
-      "bankroll": 102078.48,
-      "profit": 2078.48
+      "bankroll": 102576.46,
+      "profit": 2576.46
     },
     {
       "date": "2026-12-11",
-      "bankroll": 101382.06,
-      "profit": 1382.06
+      "bankroll": 101747.44,
+      "profit": 1747.44
     },
     {
       "date": "2026-12-14",
-      "bankroll": 101936.59,
-      "profit": 1936.59
+      "bankroll": 101957.22,
+      "profit": 1957.22
     },
     {
       "date": "2026-12-15",
-      "bankroll": 100571.74,
-      "profit": 571.74
+      "bankroll": 100330.11,
+      "profit": 330.11
     },
     {
       "date": "2026-12-16",
-      "bankroll": 99879.3,
-      "profit": -120.7
+      "bankroll": 99490.34,
+      "profit": -509.66
     },
     {
       "date": "2026-12-17",
-      "bankroll": 101446.36,
-      "profit": 1446.36
+      "bankroll": 101475.83,
+      "profit": 1475.83
     },
     {
       "date": "2026-12-18",
@@ -1261,238 +1261,243 @@
     },
     {
       "date": "2026-12-21",
-      "bankroll": 100000.0,
-      "profit": 0.0
+      "bankroll": 103303.85,
+      "profit": 3303.85
+    },
+    {
+      "date": "2026-12-22",
+      "bankroll": 103449.0,
+      "profit": 3449.0
     }
   ],
   "latest_trades_and_forecasts": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "ABB.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 842.4,
-      "kalman_value": 831.45,
+      "price": 841.0,
+      "kalman_value": 837.17,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Low daily volatility (0.07%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "ALFA.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 535.6,
-      "kalman_value": 530.29,
+      "price": 541.6,
+      "kalman_value": 535.13,
       "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.9%). Standard quantitative Kalman analysis applied."
+      "argument": "Low daily volatility (0.89%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "ASSA-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 391.0,
-      "kalman_value": 388.86,
+      "price": 397.2,
+      "kalman_value": 392.16,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Low daily volatility (0.99%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "AZN.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 1844.5,
-      "kalman_value": 1858.19,
+      "price": 1834.5,
+      "kalman_value": 1836.4,
       "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.08%). Standard quantitative Kalman analysis applied."
+      "argument": "Low daily volatility (0.16%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "ATCO-A.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 192.35,
-      "kalman_value": 188.11,
+      "price": 192.7,
+      "kalman_value": 191.48,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Low daily volatility (-0.95%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "BOL.ST",
-      "action": "CLOSED",
-      "status": "CLOSED",
-      "price": 441.3,
-      "kalman_value": 436.4,
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 446.5,
+      "kalman_value": 440.26,
       "ai_investment": 0.0,
-      "argument": "STOP-LOSS: Avkastning -7.6%, Z-Score 1.41 (Low daily volatility (-0.23%). Standard quantitative Kalman analysis applied.)"
+      "argument": "Low daily volatility (0.43%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "ELUX-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 28.2,
-      "kalman_value": 27.69,
+      "price": 27.65,
+      "kalman_value": 27.62,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Low daily volatility (0.14%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "ERIC-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 109.25,
-      "kalman_value": 106.94,
+      "price": 109.95,
+      "kalman_value": 109.05,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Low daily volatility (-0.45%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "ESSITY-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 291.2,
-      "kalman_value": 292.2,
+      "price": 290.6,
+      "kalman_value": 290.69,
       "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.03%). Standard quantitative Kalman analysis applied."
+      "argument": "Low daily volatility (0.52%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "EVO.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 904.2,
-      "kalman_value": 896.98,
+      "price": 904.8,
+      "kalman_value": 902.51,
       "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.87%). Standard quantitative Kalman analysis applied."
+      "argument": "Low daily volatility (0.22%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "GETI-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 291.1,
-      "kalman_value": 289.4,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.31%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-21",
-      "stock": "HEXA-B.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 107.3,
-      "kalman_value": 106.95,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.19%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-21",
-      "stock": "HM-B.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 170.35,
-      "kalman_value": 169.48,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.92%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-21",
-      "stock": "INVE-B.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 415.75,
-      "kalman_value": 410.61,
-      "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
-    },
-    {
-      "date": "2026-12-21",
-      "stock": "KINV-B.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 76.22,
-      "kalman_value": 74.38,
-      "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
-    },
-    {
-      "date": "2026-12-21",
-      "stock": "NDA-SE.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 175.65,
-      "kalman_value": 175.12,
-      "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.4%). Standard quantitative Kalman analysis applied."
-    },
-    {
-      "date": "2026-12-21",
-      "stock": "SAND.ST",
-      "action": "HOLD",
-      "status": "HOLD",
-      "price": 341.9,
-      "kalman_value": 338.42,
+      "price": 294.7,
+      "kalman_value": 292.76,
       "ai_investment": 0.0,
       "argument": "Low daily volatility (0.44%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
+      "stock": "HEXA-B.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 107.65,
+      "kalman_value": 107.34,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (-0.09%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-22",
+      "stock": "HM-B.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 172.85,
+      "kalman_value": 170.54,
+      "ai_investment": 0.0,
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+    },
+    {
+      "date": "2026-12-22",
+      "stock": "INVE-B.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 421.8,
+      "kalman_value": 416.7,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (0.9%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-22",
+      "stock": "KINV-B.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 77.8,
+      "kalman_value": 76.61,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (0.75%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-22",
+      "stock": "NDA-SE.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 178.85,
+      "kalman_value": 176.68,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (0.96%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-22",
+      "stock": "SAND.ST",
+      "action": "HOLD",
+      "status": "HOLD",
+      "price": 345.4,
+      "kalman_value": 342.54,
+      "ai_investment": 0.0,
+      "argument": "Low daily volatility (0.2%). Standard quantitative Kalman analysis applied."
+    },
+    {
+      "date": "2026-12-22",
       "stock": "SCA-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 104.4,
-      "kalman_value": 105.12,
+      "price": 103.85,
+      "kalman_value": 103.72,
       "ai_investment": 0.0,
-      "argument": "Low daily volatility (-0.14%). Standard quantitative Kalman analysis applied."
+      "argument": "Low daily volatility (0.78%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "SEB-A.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 201.2,
-      "kalman_value": 199.51,
+      "price": 204.4,
+      "kalman_value": 201.35,
       "ai_investment": 0.0,
       "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "SKF-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 267.1,
-      "kalman_value": 263.12,
+      "price": 273.4,
+      "kalman_value": 269.46,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Low daily volatility (0.48%). Standard quantitative Kalman analysis applied."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "SWED-A.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 387.9,
-      "kalman_value": 385.34,
+      "price": 394.2,
+      "kalman_value": 388.12,
       "ai_investment": 0.0,
       "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "TELIA.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 51.8,
-      "kalman_value": 51.48,
+      "price": 52.88,
+      "kalman_value": 52.17,
       "ai_investment": 0.0,
-      "argument": "Low daily volatility (0.82%). Standard quantitative Kalman analysis applied."
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "stock": "VOLV-B.ST",
       "action": "HOLD",
       "status": "HOLD",
-      "price": 335.1,
-      "kalman_value": 334.17,
+      "price": 348.2,
+      "kalman_value": 340.58,
       "ai_investment": 0.0,
       "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     }
