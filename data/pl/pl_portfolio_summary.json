@@ -1,8 +1,8 @@
 {
-  "last_sync": "2026-12-20",
-  "current_bankroll": 9896.65,
-  "net_profit": -103.35,
-  "total_trades": 9,
+  "last_sync": "2026-12-21",
+  "current_bankroll": 9956.4,
+  "net_profit": -43.6,
+  "total_trades": 10,
   "history": [
     {
       "Datum": "2026-12-19",
@@ -66,6 +66,13 @@
       "Total Vinst/Förlust (kr)": -103.35,
       "Nuvarande Kassa (kr)": 9896.65,
       "Antal Spelade Matcher": 9
+    },
+    {
+      "Datum": "2026-12-21",
+      "Startkassa (kr)": 10000.0,
+      "Total Vinst/Förlust (kr)": -43.6,
+      "Nuvarande Kassa (kr)": 9956.4,
+      "Antal Spelade Matcher": 10
     }
   ]
 }

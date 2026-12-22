@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21 18:53",
+  "updated_at": "2026-12-22 01:21",
   "summary": {
-    "current_bankroll": 9896.65,
-    "profit_sek": -103.35,
-    "profit_pct": -1.03,
-    "next_matchday": "2026-12-21",
-    "last_sync": "2026-12-21 18:53"
+    "current_bankroll": 9956.4,
+    "profit_sek": -43.6,
+    "profit_pct": -0.44,
+    "next_matchday": "2026-12-26",
+    "last_sync": "2026-12-22 01:21"
   },
   "latest_bets": [
     {
@@ -86,7 +86,7 @@
       "prediction": "Away",
       "odds": 3.37,
       "stake": 25.21,
-      "status": "Placerat",
+      "status": "Vinst",
       "reasoning": "Kalman AI EV-spel (Prob: 0.43)"
     },
     {
@@ -135,6 +135,10 @@
     {
       "date": "2026-12-20",
       "profit": 9896.65
+    },
+    {
+      "date": "2026-12-21",
+      "profit": 9956.4
     }
   ]
 }
