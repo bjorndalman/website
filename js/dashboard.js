@@ -27,8 +27,10 @@ function isEnglishPage() {
 
 async function loadPortfolioData() {
     const pathPrefix = getPathPrefix();
+    const dataFolder = getFootballDataFolder();
+    const filePrefix = getFootballFilePrefix();
     try {
-        const response = await fetch(`${pathPrefix}data/portfolio_summary.json?t=${Date.now()}`, { cache: 'no-store' });
+        const response = await fetch(`${pathPrefix}${dataFolder}${filePrefix}portfolio_summary.json?t=${Date.now()}`, { cache: 'no-store' });
         if (!response.ok) return;
         const data = await response.json();
 
@@ -45,6 +47,7 @@ async function loadPortfolioData() {
         console.error("Fel vid inläsning av portfolio_summary.json:", error);
     }
 }
+
 
 async function loadStockAIDashboard() {
     const tradesBody = document.getElementById('stock-trades-body');
@@ -282,13 +285,24 @@ async function loadFootballAIDashboard() {
                 data.latest_bets.slice().reverse().forEach(row => {
                     const tr = document.createElement('tr');
                     tr.className = "hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors";
+
+                    let statusBadge = '';
+                    if (row.status) {
+                        const st = String(row.status).toLowerCase();
+                        let badgeCls = 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300';
+                        if (st === 'vinst' || st === 'win') badgeCls = 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-400';
+                        else if (st === 'förlust' || st === 'loss') badgeCls = 'bg-rose-100 text-rose-800 dark:bg-rose-950/60 dark:text-rose-400';
+                        else if (st === 'placerat' || st === 'öppet' || st === 'open') badgeCls = 'bg-blue-100 text-blue-800 dark:bg-blue-950/60 dark:text-blue-400';
+                        statusBadge = `<span class="inline-block px-2 py-0.5 mr-2 rounded text-[11px] font-bold ${badgeCls}">${row.status}</span>`;
+                    }
+
                     tr.innerHTML =
                         '<td class="py-3.5 px-4 text-xs font-medium text-slate-600 dark:text-slate-400 whitespace-nowrap">' + (row.date || '-') + '</td>' +
                         '<td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white">' + (row.match || '-') + '</td>' +
                         '<td class="py-3.5 px-4 text-slate-700 dark:text-slate-300 whitespace-nowrap">' + (row.prediction || '-') + '</td>' +
                         '<td class="py-3.5 px-4 text-slate-700 dark:text-slate-300 whitespace-nowrap">' + (row.odds || '-') + '</td>' +
                         '<td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white whitespace-nowrap">' + (row.stake ? row.stake + ' SEK' : '-') + '</td>' +
-                        '<td class="py-3.5 px-4 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">' + (row.reasoning || '-') + '</td>';
+                        '<td class="py-3.5 px-4 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">' + statusBadge + (row.reasoning || '-') + '</td>';
                     betsBody.appendChild(tr);
                 });
             }
@@ -335,7 +349,6 @@ async function loadPipelineStatus() {
     }
 }
 
-
 async function loadKalmanRankings() {
     const topContainer = document.getElementById('top-teams');
     const bottomContainer = document.getElementById('bottom-teams');
@@ -345,6 +358,7 @@ async function loadKalmanRankings() {
 
     const pathPrefix = getPathPrefix();
     const filePrefix = getFootballFilePrefix();
+    const isEnglish = isEnglishPage();
 
     try {
         const response = await fetch(`${pathPrefix}${getFootballDataFolder()}${filePrefix}top_bottom_teams.json?t=${Date.now()}`, { cache: 'no-store' });
@@ -353,7 +367,10 @@ async function loadKalmanRankings() {
         const data = await response.json();
 
         if (nextMatchdayEl && data.next_matchday) {
-            nextMatchdayEl.textContent = data.next_matchday;
+            const isOffseason = filePrefix === '' && data.next_matchday === 'OFFSEASON';
+            nextMatchdayEl.textContent = isOffseason
+                ? (isEnglish ? "Off-season (Resumes Feb)" : "Säsongsuppehåll (Startar i feb)")
+                : data.next_matchday;
         }
 
         const top5 = data.top5 || [];
@@ -390,6 +407,7 @@ async function loadKalmanRankings() {
         console.error("Fel vid inläsning av top_bottom_teams.json:", error);
     }
 }
+
 
 function parseCSV(text) {
     if (!text) return [];
