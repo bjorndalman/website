@@ -26,8 +26,8 @@
     },
     {
       "date": "2025-12-30",
-      "bankroll": 101446.95,
-      "profit": 1446.95
+      "bankroll": 101446.96,
+      "profit": 1446.96
     },
     {
       "date": "2026-01-02",
@@ -1284,7 +1284,7 @@
       "price": 852.0,
       "kalman_value": 843.21,
       "ai_investment": 0.0,
-      "argument": "Moderate daily gain aligned with broader market upward trend. (Q: 1.00x, R: 0.90x)"
+      "argument": "Moderate price gain reflecting steady market sentiment. (Q: 1.00x, R: 0.90x)"
     },
     {
       "date": "2026-12-24",
@@ -1294,7 +1294,7 @@
       "price": 547.8,
       "kalman_value": 539.6,
       "ai_investment": 0.0,
-      "argument": "Steady daily upside with consistent market buying pressure. (Q: 1.00x, R: 0.90x)"
+      "argument": "Positive movement aligned with broad industrial sector stability. (Q: 1.00x, R: 0.90x)"
     },
     {
       "date": "2026-12-24",
@@ -1302,9 +1302,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 401.1,
-      "kalman_value": 394.93,
+      "kalman_value": 395.18,
       "ai_investment": 0.0,
-      "argument": "Standard positive momentum inline with market movements. (Q: 1.00x, R: 1.00x)"
+      "argument": "Stable price action with mild positive momentum. (Q: 1.00x, R: 0.90x)"
     },
     {
       "date": "2026-12-24",
@@ -1314,7 +1314,7 @@
       "price": 1859.0,
       "kalman_value": 1841.77,
       "ai_investment": 0.0,
-      "argument": "Stable gain reflecting defensive sector stability. (Q: 0.90x, R: 0.90x)"
+      "argument": "Defensive stock showing steady and controlled upward movement. (Q: 0.90x, R: 0.90x)"
     },
     {
       "date": "2026-12-24",
@@ -1322,9 +1322,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 195.65,
-      "kalman_value": 193.38,
+      "kalman_value": 193.36,
       "ai_investment": 0.0,
-      "argument": "Strong daily gain indicating solid bullish momentum. (Q: 1.20x, R: 0.80x)"
+      "argument": "Strong positive gain signaling a solid upward trend. (Q: 1.10x, R: 0.80x)"
     },
     {
       "date": "2026-12-24",
@@ -1334,7 +1334,7 @@
       "price": 449.1,
       "kalman_value": 442.13,
       "ai_investment": 0.0,
-      "argument": "Normal upward price movement matching market trends. (Q: 1.00x, R: 1.00x)"
+      "argument": "Consistent price increase under normal market conditions. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-24",
@@ -1354,7 +1354,7 @@
       "price": 112.75,
       "kalman_value": 110.79,
       "ai_investment": 0.0,
-      "argument": "Sharp positive price movement indicating high volatility and momentum. (Q: 1.60x, R: 0.80x)"
+      "argument": "Sharp daily advance indicates strong momentum with elevated volatility. (Q: 1.60x, R: 0.80x)"
     },
     {
       "date": "2026-12-24",
@@ -1384,7 +1384,7 @@
       "price": 297.5,
       "kalman_value": 294.61,
       "ai_investment": 0.0,
-      "argument": "Moderate positive change within normal market variation. (Q: 1.00x, R: 1.00x)"
+      "argument": "Stable gain within normal daily volatility range. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-24",
@@ -1394,7 +1394,7 @@
       "price": 108.5,
       "kalman_value": 107.62,
       "ai_investment": 0.0,
-      "argument": "Stable daily upside consistent with sector peer performance. (Q: 1.00x, R: 1.00x)"
+      "argument": "Consistent performance with moderate signal quality. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-24",
@@ -1412,9 +1412,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 426.15,
-      "kalman_value": 420.52,
+      "kalman_value": 420.78,
       "ai_investment": 0.0,
-      "argument": "Low volatility positive drift typical for investment holdings. (Q: 0.80x, R: 0.90x)"
+      "argument": "Stable diversified holdings showing low noise and steady growth. (Q: 0.80x, R: 0.80x)"
     },
     {
       "date": "2026-12-24",
@@ -1424,7 +1424,7 @@
       "price": 76.54,
       "kalman_value": 76.8,
       "ai_investment": 0.0,
-      "argument": "Divergent negative return against broad market rally signals uncertainty. (Q: 1.60x, R: 1.50x)"
+      "argument": "Negative price action strongly contradicts broader market positive trend. (Q: 1.70x, R: 1.50x)"
     },
     {
       "date": "2026-12-24",
@@ -1442,9 +1442,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 349.9,
-      "kalman_value": 345.59,
+      "kalman_value": 345.7,
       "ai_investment": 0.0,
-      "argument": "Solid upward movement confirming positive cyclical trend. (Q: 1.10x, R: 0.85x)"
+      "argument": "Solid daily momentum reinforcing a clear short-term trend. (Q: 1.10x, R: 0.80x)"
     },
     {
       "date": "2026-12-24",
@@ -1452,9 +1452,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 105.6,
-      "kalman_value": 104.33,
+      "kalman_value": 104.32,
       "ai_investment": 0.0,
-      "argument": "Strong gain with clear positive signal quality. (Q: 1.20x, R: 0.80x)"
+      "argument": "Strong positive move indicating reliable upward trend quality. (Q: 1.10x, R: 0.80x)"
     },
     {
       "date": "2026-12-24",
@@ -1464,7 +1464,7 @@
       "price": 206.4,
       "kalman_value": 203.07,
       "ai_investment": 0.0,
-      "argument": "Steady financial sector gain with stable trading conditions. (Q: 0.90x, R: 0.90x)"
+      "argument": "Stable banking gain with low noise and normal risk. (Q: 0.90x, R: 0.90x)"
     },
     {
       "date": "2026-12-24",
@@ -1474,7 +1474,7 @@
       "price": 276.1,
       "kalman_value": 272.32,
       "ai_investment": 0.0,
-      "argument": "Moderate gain matching industrial sector baseline. (Q: 1.00x, R: 0.90x)"
+      "argument": "Steady advance reflecting consistent market demand. (Q: 1.00x, R: 0.90x)"
     },
     {
       "date": "2026-12-24",
@@ -1494,7 +1494,7 @@
       "price": 53.48,
       "kalman_value": 52.73,
       "ai_investment": 0.0,
-      "argument": "Low volatility defensive performance with minimal noise. (Q: 0.80x, R: 0.90x)"
+      "argument": "Low volatility defensive movement with strong noise filtering. (Q: 0.80x, R: 0.90x)"
     },
     {
       "date": "2026-12-24",
@@ -1502,9 +1502,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 353.2,
-      "kalman_value": 345.96,
+      "kalman_value": 346.1,
       "ai_investment": 0.0,
-      "argument": "Healthy positive surge reflecting strong industrial demand. (Q: 1.10x, R: 0.85x)"
+      "argument": "Healthy price momentum confirming clear positive signal quality. (Q: 1.00x, R: 0.80x)"
     }
   ]
 }
