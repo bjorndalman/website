@@ -51,8 +51,8 @@
     },
     {
       "date": "2026-01-09",
-      "bankroll": 104410.91,
-      "profit": 4410.91
+      "bankroll": 104410.9,
+      "profit": 4410.9
     },
     {
       "date": "2026-01-12",
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-02-09",
-      "bankroll": 114947.86,
-      "profit": 14947.86
+      "bankroll": 114947.85,
+      "profit": 14947.85
     },
     {
       "date": "2026-02-10",
@@ -271,8 +271,8 @@
     },
     {
       "date": "2026-03-12",
-      "bankroll": 105016.22,
-      "profit": 5016.22
+      "bankroll": 105016.21,
+      "profit": 5016.21
     },
     {
       "date": "2026-03-13",
@@ -291,8 +291,8 @@
     },
     {
       "date": "2026-03-18",
-      "bankroll": 102190.48,
-      "profit": 2190.48
+      "bankroll": 102190.47,
+      "profit": 2190.47
     },
     {
       "date": "2026-03-19",
@@ -361,13 +361,13 @@
     },
     {
       "date": "2026-04-09",
-      "bankroll": 102798.73,
-      "profit": 2798.73
+      "bankroll": 102798.72,
+      "profit": 2798.72
     },
     {
       "date": "2026-04-10",
-      "bankroll": 104211.99,
-      "profit": 4211.99
+      "bankroll": 104212.0,
+      "profit": 4212.0
     },
     {
       "date": "2026-04-13",
@@ -1282,9 +1282,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 852.0,
-      "kalman_value": 843.51,
+      "kalman_value": 842.85,
       "ai_investment": 0.0,
-      "argument": "Stable positive price movement reflecting solid baseline trend. (Q: 0.80x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1292,9 +1292,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 547.8,
-      "kalman_value": 539.88,
+      "kalman_value": 539.26,
       "ai_investment": 0.0,
-      "argument": "Steady market gains with clear positive momentum. (Q: 0.80x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1302,9 +1302,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 401.1,
-      "kalman_value": 395.37,
+      "kalman_value": 394.93,
       "ai_investment": 0.0,
-      "argument": "Consistent modest gains indicating stable market conditions. (Q: 0.80x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1312,9 +1312,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 1859.0,
-      "kalman_value": 1842.47,
+      "kalman_value": 1841.18,
       "ai_investment": 0.0,
-      "argument": "Low volatility steady upward movement. (Q: 0.80x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1322,9 +1322,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 195.65,
-      "kalman_value": 193.36,
+      "kalman_value": 193.13,
       "ai_investment": 0.0,
-      "argument": "Strong positive move confirming robust trend. (Q: 1.10x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1332,9 +1332,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 449.1,
-      "kalman_value": 442.64,
+      "kalman_value": 442.13,
       "ai_investment": 0.0,
-      "argument": "Stable price action aligned with broad market direction. (Q: 0.80x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1352,9 +1352,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 112.75,
-      "kalman_value": 110.79,
+      "kalman_value": 110.52,
       "ai_investment": 0.0,
-      "argument": "Sharp upward price movement indicates heightened activity and trend strength. (Q: 1.60x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1382,9 +1382,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 297.5,
-      "kalman_value": 294.82,
+      "kalman_value": 294.61,
       "ai_investment": 0.0,
-      "argument": "Stable market tracking with steady positive trend. (Q: 0.80x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1392,9 +1392,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 108.5,
-      "kalman_value": 107.69,
+      "kalman_value": 107.62,
       "ai_investment": 0.0,
-      "argument": "Modest positive change reflecting steady baseline conditions. (Q: 0.80x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1412,9 +1412,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 426.15,
-      "kalman_value": 420.78,
+      "kalman_value": 420.36,
       "ai_investment": 0.0,
-      "argument": "Consistent performance aligned with overall index direction. (Q: 0.80x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1422,9 +1422,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 76.54,
-      "kalman_value": 76.8,
+      "kalman_value": 76.77,
       "ai_investment": 0.0,
-      "argument": "Contradictory negative movement against broad market rally implies heightened uncertainty. (Q: 1.80x, R: 1.50x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1442,9 +1442,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 349.9,
-      "kalman_value": 345.64,
+      "kalman_value": 345.27,
       "ai_investment": 0.0,
-      "argument": "Solid positive movement confirming clear upward momentum. (Q: 0.90x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1452,9 +1452,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 105.6,
-      "kalman_value": 104.3,
+      "kalman_value": 104.19,
       "ai_investment": 0.0,
-      "argument": "Steady gain confirming strong market sentiment. (Q: 0.90x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1462,9 +1462,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 206.4,
-      "kalman_value": 203.2,
+      "kalman_value": 202.96,
       "ai_investment": 0.0,
-      "argument": "Stable tracking with low process noise. (Q: 0.80x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1472,9 +1472,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 276.1,
-      "kalman_value": 272.45,
+      "kalman_value": 272.16,
       "ai_investment": 0.0,
-      "argument": "Consistent positive price change with reliable signal. (Q: 0.80x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1492,9 +1492,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 53.48,
-      "kalman_value": 52.76,
+      "kalman_value": 52.71,
       "ai_investment": 0.0,
-      "argument": "Stable low volatility price action confirming steady trend. (Q: 0.70x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-25",
@@ -1502,9 +1502,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 353.2,
-      "kalman_value": 346.04,
+      "kalman_value": 345.44,
       "ai_investment": 0.0,
-      "argument": "Solid positive performance following general market trend. (Q: 0.90x, R: 0.80x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     }
   ]
 }
