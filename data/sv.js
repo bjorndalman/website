@@ -6,7 +6,7 @@ const swedishData = {
     email: "bjorn.k.dahlman@gmail.com",
     presentation: "Högskoleingenjör i elektroteknik med kompetens inom telekom, fordonsindustri och teknisk provning. Erfarenhet av felsökning och systemanalys, kompletterat med fördjupningskurser inom elektronikkonstruktion och högspänningsteknik."
   },
-  skills: ["AutoCAD", "Python", "Matlab", "C/C++", "Visual Studio", "National Instruments", "RF-system", "Inbyggda system", "Fordonsteknik", "Telekommunikation"],
+  skills: ["AutoCAD", "Python", "Matlab", "C/C++", "VHDL / FPGA", "Visual Studio", "National Instruments", "RF-system", "Inbyggda system", "Fordonsteknik", "Telekommunikation"],
   education: [
     {
       school: "Chalmers Tekniska Högskola",
