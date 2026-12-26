@@ -1,11 +1,11 @@
 const defaultData = { 
   profile: {
-    name: "Björn Dahlman",
-    initials: "BD",
-    title: "Electrical Engineer",
-    email: "bjorn.k.dahlman@gmail.com",
-    presentation: "Electrical Engineer (BSc) with expertise in electronic communication, telecom, automotive industry, and technical testing. Experience in troubleshooting, system analysis, and documentation. Brings knowledge from industry and healthcare, combined with advanced coursework in electronic design, high-voltage engineering, and nuclear safety. Structured, analytical, and open to new career opportunities."
-  },
+              name: "Björn Dahlman",
+              initials: "BD",
+              title: "Electrical Engineer",
+              email: "bjorn.k.dahlman@gmail.com",
+              presentation: "Electrical Engineer (B.Sc.) with expertise in telecom, automotive, and technical testing. Skilled in troubleshooting and system analysis, complemented by advanced coursework in electronic design and high-voltage engineering."
+            },
   skills: ["AutoCAD", "Python", "Matlab", "C/C++", "Visual Studio", "National Instruments", "RF Systems", "Embedded Systems", "Automotive Technology", "Telecommunication"],
   education: [
     {
