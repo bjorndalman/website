@@ -35,7 +35,7 @@ const defaultData = {
       school: "STF Engineer Education AB",
       program: "Data Transmission & SDH Specialist",
       years: "",
-      description: "Certified professional with 25 days of specialized technical training in Data Transmission Technology, focusing on the Synchronous Digital Hierarchy (SDH) standard and Marconi transmission systems. Proven expertise in the complete lifecycle of SDH networks, including network principles, operation, maintenance, and complex design. Proficient with specific Marconi platforms (41/51 C, STM-1 MSH 11, MSH63/64) and network management tools (Marconi MV36/38). Strong foundation in Optical Techniques and hands-on experience in measurements and troubleshooting high-capacity data networks. Ready to contribute deep technical knowledge to managing and optimizing critical telecommunications infrastructure."
+      description: "SDH network design, operation, and optical troubleshooting on Marconi transmission systems."
     },
     {
       school: "Lindholmen Vocational High School",
