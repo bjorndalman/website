@@ -19,8 +19,8 @@ const defaultData = {
       program: "Further Education 112.5 ECTS",
       years: " - 2026",
       description: [
-        "Embedded Systems In FPGA 7.5 ECTS",
-        "Digital Electronic Design with VHDL 7.5 ECTS",
+        "Embedded Systems In FPGA 7.5 ECTS<br><em style='opacity: 0.8;'>Embedded systems design with soft CPUs and RTOS</em>",
+        "Digital Electronic Design with VHDL 7.5 ECTS<br><em style='opacity: 0.8;'>Digital hardware design and FPGA programming in VHDL</em>",
         "Electronic Design 7.5 ECTS<br><em style='opacity: 0.8;'>PCB design and schematic capture using CAD</em>",
         "High Voltage Engineering 7.5 ECTS",
         "Nuclear Power Safety 7.5 ECTS",
@@ -31,7 +31,6 @@ const defaultData = {
         "Embedded Systems 30 ECTS<br><em style='opacity: 0.8;'>Low-level development in C, RTOS, and CAN networks</em>"
       ]
     },
-
     {
       school: "STF Engineer Education AB",
       program: "Data Transmission & SDH Specialist",
