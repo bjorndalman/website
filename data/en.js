@@ -6,7 +6,7 @@ const defaultData = {
               email: "bjorn.k.dahlman@gmail.com",
               presentation: "Electrical Engineer (B.Sc.) with expertise in telecom, automotive, and technical testing. Skilled in troubleshooting and system analysis, complemented by advanced coursework in electronic design and high-voltage engineering."
             },
-  skills: ["AutoCAD", "Python", "Matlab", "C/C++", "Visual Studio", "National Instruments", "RF Systems", "Embedded Systems", "Automotive Technology", "Telecommunication"],
+  skills: ["AutoCAD", "Python", "Matlab", "C/C++", "VHDL / FPGA", "Visual Studio", "National Instruments", "RF Systems", "Embedded Systems", "Automotive Technology", "Telecommunications"],
   education: [
     {
       school: "Chalmers University of Technology",
