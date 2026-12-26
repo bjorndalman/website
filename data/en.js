@@ -67,8 +67,8 @@ const defaultData = {
       title: "Instructor",
       company: "The Swedish Home Guard",
       years: "10 years",
-      description: "Instructor with a background in the Swedish Home Guard. Experienced in training units for rapid response and maintaining standards of coordination and precision in the field."
-    }    
+      description: "Swedish Home Guard instructor, experienced in training units for rapid response and field coordination."
+    }
   ],
   freetime: ["Sports", "Outdoor activities", "YouTube: 'Dalmanium'", "Coding"]
 };
