@@ -51,17 +51,17 @@ const defaultData = {
     }
   ],
   experience: [
-    {
+     {
       title: "Employment & Studies",
       company: "Västra Götaland, Sweden",
       years: "2020 - 2026",
-      description: "I focused on professional growth and technical skills in healthcare and engineering. I completed higher education courses in areas like High Voltage Engineering, Electronic Design, and Nuclear Power Safety, enhancing my background in Electrical Engineering. This experience prepares me for advanced roles in embedded systems, energy technology, or startups."
+      description: "Focused on professional growth in engineering and healthcare, completing advanced courses in Electronic Design, High Voltage Engineering, and Nuclear Power Safety."
     },
     {
       title: "Electrical Engineer & Mechanic",
       company: "Scandinavia, Europe",
       years: " - 2020",
-      description: "I have a strong background in engineering, gaining hands-on problem solving skills across various sectors. My early experience includes roles as a mechanic and production worker, focusing on mechanical and automotive work. After completing military ranger training and civil service, I pursued higher education in engineering at Chalmers University of Technology, earning a Bachelor of Science in Electrical Engineering with a specialization in Electronic Communication Systems."
+      description: "Electrical Engineer (B.Sc. from Chalmers) specializing in Electronic Communication Systems, backed by hands-on experience in automotive mechanics, industrial production, and military Ranger training."
     },
     {
       title: "Instructor",
