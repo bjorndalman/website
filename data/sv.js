@@ -22,12 +22,12 @@ const swedishData = {
         "Inbyggda System i FPGA 7.5 hp<br><em style='opacity: 0.8;'>Konstruktion av inbyggda system med mjuka CPU:er och RTOS</em>",
         "Digital Elektronikkonstruktion i VHDL 7.5 hp<br><em style='opacity: 0.8;'>Digital hårdvarukonstruktion och FPGA-programmering i VHDL</em>",
         "Elektronikkonstruktion 7.5 hp<br><em style='opacity: 0.8;'>Kretskortsdesign och schemaritning i CAD</em>",
-        "Högspänningsteknik 7.5 hp",
-        "Kärnkraftssäkerhet 7.5 hp",
-        "Affärsplanering för snabbväxande Startups 7.5 hp",
-        "Strålningsfysik 7.5 hp",
-        "Elektrisk Mätteknik 7.5 hp",
-        "C++/C Programmering 22.5 hp",
+        "Högspänningsteknik 7.5 hp<br><em style='opacity: 0.8;'>Högspänningsprovning, elektrisk fältanalys, isolationskoordinering och ställverkssäkerhet</em>",
+        "Kärnkraftssäkerhet 7.5 hp<br><em style='opacity: 0.8;'>Reaktorfysik, djupförsvar och barriärer, transientanalys samt säkerhetsbedömning</em>",
+        "Affärsplanering för snabbväxande Startups 7.5 hp<br><em style='opacity: 0.8;'>Kommersialisering av startups, kundvärdeskapande, affärsmodellering och riskanalys</em>",
+        "Strålningsfysik 7.5 hp<br><em style='opacity: 0.8;'>Joniserande strålnings växelverkan, detektorprinciper, dosimetri och strålskydd</em>",
+        "Elektrisk Mätteknik 7.5 hp<br><em style='opacity: 0.8;'>Sensorsystem, störningsavkoppling, instrumentförstärkare och signalinsamling med AD-omvandlare</em>",
+        "C++/C Programmering 22.5 hp<br><em style='opacity: 0.8;'>Automatiserade mätsystem, instrumentstyrning, bussprotokoll och DAQ-programmering</em>",
         "Inbyggda system 30 hp<br><em style='opacity: 0.8;'>Hårdvarunära utveckling inom C, RTOS och CAN-nätverk</em>"
       ]
     },
