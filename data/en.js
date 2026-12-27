@@ -24,7 +24,7 @@ const defaultData = {
         "Electronic Design 7.5 ECTS<br><em style='opacity: 0.8;'>PCB design and schematic capture using CAD</em>",
         "High Voltage Engineering 7.5 ECTS<br><em style='opacity: 0.8;'>High-voltage testing, electric field analysis, insulation coordination, and substation safety</em>",
         "Nuclear Power Safety 7.5 ECTS<br><em style='opacity: 0.8;'>Reactor physics, defence-in-depth barriers, transient analysis, and safety assessment</em>",
-        "Business Planning for High Growth Startups 7.5 ECTS",
+        "Business Planning for High Growth Startups 7.5 ECTS<br><em style='opacity: 0.8;'>Startup commercialization, customer value creation, business modeling, and risk assessment</em>",
         "Radiation Physics 7.5 ECTS",
         "Electrical Measurements Techniques 7.5 ECTS",
         "C++/C Programming 22.5 ECTS",
