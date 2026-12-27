@@ -27,7 +27,7 @@ const defaultData = {
         "Business Planning for High Growth Startups 7.5 ECTS<br><em style='opacity: 0.8;'>Startup commercialization, customer value creation, business modeling, and risk assessment</em>",
         "Radiation Physics 7.5 ECTS<br><em style='opacity: 0.8;'>Ionizing radiation interactions, detector principles, dosimetry, and radiation protection</em>",
         "Electrical Measurements Techniques 7.5 ECTS<br><em style='opacity: 0.8;'>Sensor systems, noise decoupling, instrumentation amplifiers, and ADC signal acquisition</em>",
-        "C++/C Programming 22.5 ECTS",
+        "C++/C Programming 22.5 ECTS<br><em style='opacity: 0.8;'>Automated measurement systems, instrument control, bus protocols, and DAQ programming</em>",
         "Embedded Systems 30 ECTS<br><em style='opacity: 0.8;'>Low-level development in C, RTOS, and CAN networks</em>"
       ]
     },
