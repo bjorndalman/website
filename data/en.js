@@ -22,7 +22,7 @@ const defaultData = {
         "Embedded Systems In FPGA 7.5 ECTS<br><em style='opacity: 0.8;'>Embedded systems design with soft CPUs and RTOS</em>",
         "Digital Electronic Design with VHDL 7.5 ECTS<br><em style='opacity: 0.8;'>Digital hardware design and FPGA programming in VHDL</em>",
         "Electronic Design 7.5 ECTS<br><em style='opacity: 0.8;'>PCB design and schematic capture using CAD</em>",
-        "High Voltage Engineering 7.5 ECTS",
+        "High Voltage Engineering 7.5 ECTS<br><em style='opacity: 0.8;'>High-voltage testing, electric field analysis, insulation coordination, and substation safety</em>",
         "Nuclear Power Safety 7.5 ECTS",
         "Business Planning for High Growth Startups 7.5 ECTS",
         "Radiation Physics 7.5 ECTS",
