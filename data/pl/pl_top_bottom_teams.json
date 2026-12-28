@@ -1,58 +1,58 @@
 {
-  "last_sync": "2026-12-28 08:21",
+  "last_sync": "2026-12-28 08:28",
   "next_matchday": "2026-12-29",
   "top5": [
     {
       "rank": 1,
-      "name": "Newcastle",
-      "strength": 1.1008
+      "name": "Aston Villa",
+      "strength": 1.0355
     },
     {
       "rank": 2,
-      "name": "Aston Villa",
-      "strength": 1.0971
+      "name": "Man City",
+      "strength": 0.9714
     },
     {
       "rank": 3,
-      "name": "Man City",
-      "strength": 0.9878
+      "name": "Brighton",
+      "strength": 0.8812
     },
     {
       "rank": 4,
-      "name": "Arsenal",
-      "strength": 0.8494
+      "name": "Newcastle",
+      "strength": 0.7591
     },
     {
       "rank": 5,
-      "name": "Brighton",
-      "strength": 0.7957
+      "name": "Hull",
+      "strength": 0.5509
     }
   ],
   "bottom5": [
     {
       "rank": 20,
       "name": "Coventry",
-      "strength": -1.3561
+      "strength": -1.1063
     },
     {
       "rank": 19,
       "name": "Ipswich",
-      "strength": -1.3101
+      "strength": -0.5736
     },
     {
       "rank": 18,
-      "name": "Crystal Palace",
-      "strength": -0.4402
+      "name": "Everton",
+      "strength": -0.3857
     },
     {
       "rank": 17,
-      "name": "Bournemouth",
-      "strength": -0.4051
+      "name": "Fulham",
+      "strength": -0.3004
     },
     {
       "rank": 16,
-      "name": "Fulham",
-      "strength": -0.404
+      "name": "Brentford",
+      "strength": -0.2009
     }
   ]
 }
