@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30 00:30",
+  "updated_at": "2026-12-30 16:58",
   "summary": {
     "current_bankroll": 9956.4,
     "profit_sek": -43.6,
     "profit_pct": -0.44,
     "next_matchday": "2026-12-30",
-    "last_sync": "2026-12-30 00:30"
+    "last_sync": "2026-12-30 16:58"
   },
   "latest_bets": [
     {
@@ -127,20 +127,6 @@
       "away_team": "Arsenal",
       "home_score": 1,
       "away_score": 1
-    },
-    {
-      "date": "2026-12-27",
-      "home_team": "Man United",
-      "away_team": "Nott'm Forest",
-      "home_score": 2,
-      "away_score": 0
-    },
-    {
-      "date": "2026-12-27",
-      "home_team": "Coventry City",
-      "away_team": "Chelsea",
-      "home_score": 1,
-      "away_score": 3
     }
   ],
   "history": [
