@@ -391,8 +391,8 @@
     },
     {
       "date": "2026-04-21",
-      "bankroll": 104406.57,
-      "profit": 4406.57
+      "bankroll": 104406.58,
+      "profit": 4406.58
     },
     {
       "date": "2026-04-22",
@@ -1349,7 +1349,7 @@
       "price": 27.41,
       "kalman_value": 27.7,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Moderate negative daily move indicates slight increase in short-term uncertainty. (Q: 1.20x, R: 1.00x)"
     },
     {
       "date": "2026-12-31",
@@ -1429,7 +1429,7 @@
       "price": 76.62,
       "kalman_value": 77.28,
       "ai_investment": 0.0,
-      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
+      "argument": "Mild price decline reflecting normal market fluctuation with baseline signal quality. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2026-12-31",
