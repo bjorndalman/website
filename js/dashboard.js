@@ -308,6 +308,22 @@ async function loadFootballAIDashboard() {
             }
         }
 
+        const resultsBody = document.getElementById('pl-recent-results-body');
+        if (resultsBody && data.recent_results) {
+            if (data.recent_results.length === 0) {
+                const emptyResMsg = isEnglish ? "No recent results available." : "Inga senaste resultat tillgängliga.";
+                resultsBody.innerHTML = `<tr><td colspan="3" class="py-4 text-center text-slate-500">${emptyResMsg}</td></tr>`;
+            } else {
+                resultsBody.innerHTML = data.recent_results.map(r => `
+                    <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors">
+                        <td class="py-2.5 px-4 text-xs text-slate-500 whitespace-nowrap">${r.date || '-'}</td>
+                        <td class="py-2.5 px-4 font-medium text-slate-800 dark:text-slate-200">${r.home_team} vs ${r.away_team}</td>
+                        <td class="py-2.5 px-4 text-right font-mono font-bold text-slate-900 dark:text-white">${r.home_score} – ${r.away_score}</td>
+                    </tr>
+                `).join('');
+            }
+        }
+
         const historyData = data.history || data.bankroll_history || data.chart_data || (Array.isArray(data) ? data : null);
         if (historyData && typeof renderFootballChart === 'function') {
             renderFootballChart(historyData);
