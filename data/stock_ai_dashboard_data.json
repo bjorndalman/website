@@ -16,8 +16,8 @@
   "history": [
     {
       "date": "2025-12-30",
-      "bankroll": 101446.95,
-      "profit": 1446.95
+      "bankroll": 101446.96,
+      "profit": 1446.96
     },
     {
       "date": "2026-01-02",
@@ -146,8 +146,8 @@
     },
     {
       "date": "2026-02-09",
-      "bankroll": 114947.85,
-      "profit": 14947.85
+      "bankroll": 114947.86,
+      "profit": 14947.86
     },
     {
       "date": "2026-02-10",
@@ -191,8 +191,8 @@
     },
     {
       "date": "2026-02-20",
-      "bankroll": 113887.39,
-      "profit": 13887.39
+      "bankroll": 113887.4,
+      "profit": 13887.4
     },
     {
       "date": "2026-02-23",
@@ -241,8 +241,8 @@
     },
     {
       "date": "2026-03-06",
-      "bankroll": 106474.95,
-      "profit": 6474.95
+      "bankroll": 106474.96,
+      "profit": 6474.96
     },
     {
       "date": "2026-03-09",
@@ -261,8 +261,8 @@
     },
     {
       "date": "2026-03-12",
-      "bankroll": 105016.22,
-      "profit": 5016.22
+      "bankroll": 105016.21,
+      "profit": 5016.21
     },
     {
       "date": "2026-03-13",
@@ -281,8 +281,8 @@
     },
     {
       "date": "2026-03-18",
-      "bankroll": 102190.48,
-      "profit": 2190.48
+      "bankroll": 102190.47,
+      "profit": 2190.47
     },
     {
       "date": "2026-03-19",
@@ -346,8 +346,8 @@
     },
     {
       "date": "2026-04-08",
-      "bankroll": 103609.56,
-      "profit": 3609.56
+      "bankroll": 103609.57,
+      "profit": 3609.57
     },
     {
       "date": "2026-04-09",
@@ -356,8 +356,8 @@
     },
     {
       "date": "2026-04-10",
-      "bankroll": 104212.0,
-      "profit": 4212.0
+      "bankroll": 104211.99,
+      "profit": 4211.99
     },
     {
       "date": "2026-04-13",
@@ -386,8 +386,8 @@
     },
     {
       "date": "2026-04-20",
-      "bankroll": 105754.99,
-      "profit": 5754.99
+      "bankroll": 105755.0,
+      "profit": 5755.0
     },
     {
       "date": "2026-04-21",
@@ -1349,7 +1349,7 @@
       "price": 27.41,
       "kalman_value": 27.7,
       "ai_investment": 0.0,
-      "argument": "Moderate negative daily change indicates mild downside pressure under typical market conditions. (Q: 1.15x, R: 1.00x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2027-01-01",
@@ -1427,9 +1427,9 @@
       "action": "HOLD",
       "status": "HOLD",
       "price": 76.62,
-      "kalman_value": 77.27,
+      "kalman_value": 77.28,
       "ai_investment": 0.0,
-      "argument": "Slight daily decline reflects ordinary variance without strong trend or high noise. (Q: 1.05x, R: 1.00x)"
+      "argument": "Avvikelse identifierad av AI. (Q: 1.00x, R: 1.00x)"
     },
     {
       "date": "2027-01-01",
