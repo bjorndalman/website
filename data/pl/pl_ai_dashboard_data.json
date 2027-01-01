@@ -1,94 +1,13 @@
 {
-  "updated_at": "2027-01-01 00:24",
+  "updated_at": "2027-01-01 08:34",
   "summary": {
     "current_bankroll": 9956.4,
     "profit_sek": -43.6,
     "profit_pct": -0.44,
     "next_matchday": "2027-01-01",
-    "last_sync": "2027-01-01 00:24"
+    "last_sync": "2027-01-01 08:34"
   },
   "latest_bets": [
-    {
-      "date": "2026-12-19",
-      "match": "brentford vs newcastle",
-      "prediction": "Home",
-      "odds": 1.91,
-      "stake": 26.26,
-      "status": "Förlust",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.62)"
-    },
-    {
-      "date": "2026-12-19",
-      "match": "leeds vs fulham",
-      "prediction": "Away",
-      "odds": 4.5,
-      "stake": 21.65,
-      "status": "Förlust",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.35)"
-    },
-    {
-      "date": "2026-12-19",
-      "match": "liverpool vs tottenham",
-      "prediction": "Away",
-      "odds": 4.11,
-      "stake": 26.67,
-      "status": "Förlust",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.42)"
-    },
-    {
-      "date": "2026-12-20",
-      "match": "brighton vs ipswich",
-      "prediction": "Away",
-      "odds": 9.76,
-      "stake": 5.83,
-      "status": "Förlust",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.14)"
-    },
-    {
-      "date": "2026-12-20",
-      "match": "sunderland vs crystal palace",
-      "prediction": "Home",
-      "odds": 2.37,
-      "stake": 26.67,
-      "status": "Förlust",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.58)"
-    },
-    {
-      "date": "2026-12-20",
-      "match": "nott'm forest vs everton",
-      "prediction": "Home",
-      "odds": 2.16,
-      "stake": 13.69,
-      "status": "Vinst",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.52)"
-    },
-    {
-      "date": "2026-12-20",
-      "match": "nott'm forest vs everton",
-      "prediction": "Away",
-      "odds": 3.64,
-      "stake": 16.78,
-      "status": "Förlust",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.37)"
-    },
-    {
-      "date": "2026-12-20",
-      "match": "arsenal vs man united",
-      "prediction": "Home",
-      "odds": 1.39,
-      "stake": 14.29,
-      "status": "Vinst",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.75)"
-    },
-    {
-      "date": "2026-12-21",
-      "match": "chelsea vs aston villa",
-      "prediction": "Away",
-      "odds": 3.37,
-      "stake": 25.21,
-      "status": "Vinst",
-      "reasoning": "Kalman AI EV-spel (Prob: 0.43)"
-    },
     {
       "date": "2026-12-20",
       "match": "arsenal vs man united",
@@ -97,6 +16,87 @@
       "stake": 0.94,
       "status": "Förlust",
       "reasoning": "Kalman AI EV-spel (Prob: 0.14)"
+    },
+    {
+      "date": "2027-01-01",
+      "match": "leeds vs everton",
+      "prediction": "Home",
+      "odds": 1.89,
+      "stake": 298.69,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.75)"
+    },
+    {
+      "date": "2027-01-02",
+      "match": "brighton vs man united",
+      "prediction": "Away",
+      "odds": 4.09,
+      "stake": 95.17,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.34)"
+    },
+    {
+      "date": "2027-01-02",
+      "match": "brentford vs crystal palace",
+      "prediction": "Home",
+      "odds": 1.62,
+      "stake": 111.02,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.66)"
+    },
+    {
+      "date": "2027-01-02",
+      "match": "liverpool vs coventry city",
+      "prediction": "Away",
+      "odds": 10.72,
+      "stake": 71.77,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.17)"
+    },
+    {
+      "date": "2027-01-02",
+      "match": "nott'm forest vs fulham",
+      "prediction": "Home",
+      "odds": 1.92,
+      "stake": 228.65,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.64)"
+    },
+    {
+      "date": "2027-01-02",
+      "match": "sunderland vs hull city",
+      "prediction": "Away",
+      "odds": 3.8,
+      "stake": 279.06,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.47)"
+    },
+    {
+      "date": "2027-01-02",
+      "match": "bournemouth vs aston villa",
+      "prediction": "Away",
+      "odds": 2.99,
+      "stake": 296.41,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.55)"
+    },
+    {
+      "date": "2027-01-03",
+      "match": "chelsea vs newcastle",
+      "prediction": "Away",
+      "odds": 4.31,
+      "stake": 151.72,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.38)"
+    },
+    {
+      "date": "2027-01-03",
+      "match": "man city vs tottenham",
+      "prediction": "Away",
+      "odds": 4.68,
+      "stake": 148.52,
+      "status": "Placerat",
+      "reasoning": "Kalman AI EV-spel (Prob: 0.37)"
     }
   ],
   "recent_results": [

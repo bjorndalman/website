@@ -1,58 +1,58 @@
 {
-  "last_sync": "2027-01-01 00:24",
+  "last_sync": "2027-01-01 08:34",
   "next_matchday": "2027-01-01",
   "top5": [
     {
       "rank": 1,
       "name": "Leeds",
-      "strength": 1.5332
+      "strength": 1.5146
     },
     {
       "rank": 2,
       "name": "Liverpool",
-      "strength": 1.2501
+      "strength": 1.2031
     },
     {
       "rank": 3,
       "name": "Brighton",
-      "strength": 1.0099
+      "strength": 1.0043
     },
     {
       "rank": 4,
       "name": "Chelsea",
-      "strength": 0.8252
+      "strength": 0.8028
     },
     {
       "rank": 5,
       "name": "Man City",
-      "strength": 0.7331
+      "strength": 0.7239
     }
   ],
   "bottom5": [
     {
       "rank": 20,
       "name": "Ipswich",
-      "strength": -1.4841
+      "strength": -1.4727
     },
     {
       "rank": 19,
       "name": "Coventry",
-      "strength": -1.3007
+      "strength": -1.2718
     },
     {
       "rank": 18,
       "name": "Fulham",
-      "strength": -0.716
+      "strength": -0.693
     },
     {
       "rank": 17,
       "name": "Crystal Palace",
-      "strength": -0.6604
+      "strength": -0.6634
     },
     {
       "rank": 16,
       "name": "Hull",
-      "strength": -0.3427
+      "strength": -0.3106
     }
   ]
 }
